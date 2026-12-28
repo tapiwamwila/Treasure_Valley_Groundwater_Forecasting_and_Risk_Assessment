@@ -1,0 +1,4789 @@
+super_sector,year,period,value
+Construction,2000,M01,36.2
+Construction,2000,M02,36.1
+Construction,2000,M03,36.3
+Construction,2000,M04,36.5
+Construction,2000,M05,36.2
+Construction,2000,M06,36.2
+Construction,2000,M07,36.2
+Construction,2000,M08,36.5
+Construction,2000,M09,36.6
+Construction,2000,M10,36.4
+Construction,2000,M11,36.6
+Construction,2000,M12,36.5
+Construction,2001,M01,38
+Construction,2001,M02,37.8
+Construction,2001,M03,38.3
+Construction,2001,M04,38.4
+Construction,2001,M05,38.5
+Construction,2001,M06,38.5
+Construction,2001,M07,38.4
+Construction,2001,M08,38.6
+Construction,2001,M09,38.2
+Construction,2001,M10,37.5
+Construction,2001,M11,36.8
+Construction,2001,M12,35.8
+Construction,2002,M01,36.3
+Construction,2002,M02,36
+Construction,2002,M03,35.6
+Construction,2002,M04,36
+Construction,2002,M05,36.7
+Construction,2002,M06,36.4
+Construction,2002,M07,36.8
+Construction,2002,M08,36.5
+Construction,2002,M09,36.6
+Construction,2002,M10,37
+Construction,2002,M11,37.1
+Construction,2002,M12,37.4
+Construction,2003,M01,36.9
+Construction,2003,M02,36.9
+Construction,2003,M03,36.3
+Construction,2003,M04,36
+Construction,2003,M05,36.1
+Construction,2003,M06,36.2
+Construction,2003,M07,36.4
+Construction,2003,M08,36.6
+Construction,2003,M09,37.1
+Construction,2003,M10,37.4
+Construction,2003,M11,37.7
+Construction,2003,M12,37.7
+Construction,2004,M01,38.3
+Construction,2004,M02,38.4
+Construction,2004,M03,39
+Construction,2004,M04,39.5
+Construction,2004,M05,39.6
+Construction,2004,M06,39.6
+Construction,2004,M07,39.6
+Construction,2004,M08,40.1
+Construction,2004,M09,40.1
+Construction,2004,M10,40.9
+Construction,2004,M11,41.4
+Construction,2004,M12,42
+Construction,2005,M01,42.6
+Construction,2005,M02,43.1
+Construction,2005,M03,43.6
+Construction,2005,M04,44
+Construction,2005,M05,43.8
+Construction,2005,M06,44.3
+Construction,2005,M07,45.1
+Construction,2005,M08,45.5
+Construction,2005,M09,46.1
+Construction,2005,M10,46.4
+Construction,2005,M11,47.8
+Construction,2005,M12,48
+Construction,2006,M01,49.4
+Construction,2006,M02,50.3
+Construction,2006,M03,51
+Construction,2006,M04,51.7
+Construction,2006,M05,52.3
+Construction,2006,M06,53.3
+Construction,2006,M07,52.9
+Construction,2006,M08,52.9
+Construction,2006,M09,52.6
+Construction,2006,M10,52.4
+Construction,2006,M11,52.5
+Construction,2006,M12,51.9
+Construction,2007,M01,52.5
+Construction,2007,M02,52.8
+Construction,2007,M03,53.2
+Construction,2007,M04,53.3
+Construction,2007,M05,53.1
+Construction,2007,M06,52.9
+Construction,2007,M07,52.4
+Construction,2007,M08,52.4
+Construction,2007,M09,51.3
+Construction,2007,M10,50.5
+Construction,2007,M11,49.9
+Construction,2007,M12,49.3
+Construction,2008,M01,48.4
+Construction,2008,M02,47.1
+Construction,2008,M03,47
+Construction,2008,M04,46.7
+Construction,2008,M05,46.4
+Construction,2008,M06,46
+Construction,2008,M07,45.2
+Construction,2008,M08,44.4
+Construction,2008,M09,43.9
+Construction,2008,M10,42.4
+Construction,2008,M11,41.2
+Construction,2008,M12,40.2
+Construction,2009,M01,38.4
+Construction,2009,M02,36.8
+Construction,2009,M03,35.5
+Construction,2009,M04,34.4
+Construction,2009,M05,34.2
+Construction,2009,M06,33.9
+Construction,2009,M07,33.7
+Construction,2009,M08,33.4
+Construction,2009,M09,33.2
+Construction,2009,M10,32.9
+Construction,2009,M11,32.8
+Construction,2009,M12,32.1
+Construction,2010,M01,31.6
+Construction,2010,M02,32
+Construction,2010,M03,32.2
+Construction,2010,M04,31.7
+Construction,2010,M05,31.4
+Construction,2010,M06,31.1
+Construction,2010,M07,30.9
+Construction,2010,M08,31
+Construction,2010,M09,31.1
+Construction,2010,M10,30.8
+Construction,2010,M11,30.6
+Construction,2010,M12,30.4
+Construction,2011,M01,30.2
+Construction,2011,M02,29.8
+Construction,2011,M03,29.6
+Construction,2011,M04,30
+Construction,2011,M05,30
+Construction,2011,M06,30.1
+Construction,2011,M07,30.4
+Construction,2011,M08,30.3
+Construction,2011,M09,30.3
+Construction,2011,M10,30.8
+Construction,2011,M11,31.8
+Construction,2011,M12,31.9
+Construction,2012,M01,31.5
+Construction,2012,M02,31.3
+Construction,2012,M03,31
+Construction,2012,M04,31
+Construction,2012,M05,31
+Construction,2012,M06,31
+Construction,2012,M07,31.3
+Construction,2012,M08,31.3
+Construction,2012,M09,31.6
+Construction,2012,M10,31.8
+Construction,2012,M11,32.1
+Construction,2012,M12,32.6
+Construction,2013,M01,32.7
+Construction,2013,M02,33.2
+Construction,2013,M03,33.4
+Construction,2013,M04,33.2
+Construction,2013,M05,33.3
+Construction,2013,M06,33.4
+Construction,2013,M07,33.5
+Construction,2013,M08,33.8
+Construction,2013,M09,34.1
+Construction,2013,M10,34.5
+Construction,2013,M11,34.5
+Construction,2013,M12,34.4
+Construction,2014,M01,35.1
+Construction,2014,M02,34.8
+Construction,2014,M03,34.9
+Construction,2014,M04,35.3
+Construction,2014,M05,35.4
+Construction,2014,M06,35.5
+Construction,2014,M07,35.8
+Construction,2014,M08,36.2
+Construction,2014,M09,36.4
+Construction,2014,M10,36.3
+Construction,2014,M11,36.8
+Construction,2014,M12,37.2
+Construction,2015,M01,37.5
+Construction,2015,M02,37.9
+Construction,2015,M03,38.4
+Construction,2015,M04,37.8
+Construction,2015,M05,38
+Construction,2015,M06,37.9
+Construction,2015,M07,38
+Construction,2015,M08,38.1
+Construction,2015,M09,37.8
+Construction,2015,M10,38.5
+Construction,2015,M11,38.8
+Construction,2015,M12,39.3
+Construction,2016,M01,39.8
+Construction,2016,M02,40.3
+Construction,2016,M03,40.8
+Construction,2016,M04,41.1
+Construction,2016,M05,41.2
+Construction,2016,M06,41.3
+Construction,2016,M07,41.9
+Construction,2016,M08,42.1
+Construction,2016,M09,42.5
+Construction,2016,M10,42.3
+Construction,2016,M11,42.9
+Construction,2016,M12,42.9
+Construction,2017,M01,42.9
+Construction,2017,M02,43.1
+Construction,2017,M03,44
+Construction,2017,M04,44.5
+Construction,2017,M05,44.5
+Construction,2017,M06,44.8
+Construction,2017,M07,45.1
+Construction,2017,M08,45.4
+Construction,2017,M09,45.6
+Construction,2017,M10,46.2
+Construction,2017,M11,46.5
+Construction,2017,M12,46.8
+Construction,2018,M01,47.1
+Construction,2018,M02,47.8
+Construction,2018,M03,47.7
+Construction,2018,M04,48
+Construction,2018,M05,48.7
+Construction,2018,M06,49.4
+Construction,2018,M07,49.4
+Construction,2018,M08,49.8
+Construction,2018,M09,50.1
+Construction,2018,M10,50.4
+Construction,2018,M11,50.6
+Construction,2018,M12,50.4
+Construction,2019,M01,51.7
+Construction,2019,M02,51.3
+Construction,2019,M03,51
+Construction,2019,M04,51.9
+Construction,2019,M05,53
+Construction,2019,M06,52.9
+Construction,2019,M07,53.2
+Construction,2019,M08,53.7
+Construction,2019,M09,53.8
+Construction,2019,M10,53.7
+Construction,2019,M11,54.3
+Construction,2019,M12,54.5
+Construction,2020,M01,54.8
+Construction,2020,M02,55
+Construction,2020,M03,55.4
+Construction,2020,M04,53.4
+Construction,2020,M05,55.3
+Construction,2020,M06,55.7
+Construction,2020,M07,55.7
+Construction,2020,M08,56
+Construction,2020,M09,56.5
+Construction,2020,M10,56.7
+Construction,2020,M11,57.4
+Construction,2020,M12,58.1
+Education and Health Services,2000,M01,51.9
+Education and Health Services,2000,M02,52.1
+Education and Health Services,2000,M03,52.4
+Education and Health Services,2000,M04,52.5
+Education and Health Services,2000,M05,52.6
+Education and Health Services,2000,M06,52.7
+Education and Health Services,2000,M07,53.6
+Education and Health Services,2000,M08,53.5
+Education and Health Services,2000,M09,53.9
+Education and Health Services,2000,M10,54.3
+Education and Health Services,2000,M11,54.4
+Education and Health Services,2000,M12,54.9
+Education and Health Services,2001,M01,55.7
+Education and Health Services,2001,M02,56.2
+Education and Health Services,2001,M03,56.4
+Education and Health Services,2001,M04,57
+Education and Health Services,2001,M05,56.8
+Education and Health Services,2001,M06,57.2
+Education and Health Services,2001,M07,57.5
+Education and Health Services,2001,M08,57.9
+Education and Health Services,2001,M09,58.2
+Education and Health Services,2001,M10,58.2
+Education and Health Services,2001,M11,58.6
+Education and Health Services,2001,M12,59.1
+Education and Health Services,2002,M01,59.2
+Education and Health Services,2002,M02,59.3
+Education and Health Services,2002,M03,59.6
+Education and Health Services,2002,M04,59.9
+Education and Health Services,2002,M05,60
+Education and Health Services,2002,M06,60.2
+Education and Health Services,2002,M07,60.4
+Education and Health Services,2002,M08,60.5
+Education and Health Services,2002,M09,60.6
+Education and Health Services,2002,M10,60.8
+Education and Health Services,2002,M11,61
+Education and Health Services,2002,M12,61.1
+Education and Health Services,2003,M01,62.1
+Education and Health Services,2003,M02,62
+Education and Health Services,2003,M03,62
+Education and Health Services,2003,M04,62.4
+Education and Health Services,2003,M05,62.7
+Education and Health Services,2003,M06,62.8
+Education and Health Services,2003,M07,63
+Education and Health Services,2003,M08,63.1
+Education and Health Services,2003,M09,63.4
+Education and Health Services,2003,M10,63.3
+Education and Health Services,2003,M11,63.6
+Education and Health Services,2003,M12,63.6
+Education and Health Services,2004,M01,63.9
+Education and Health Services,2004,M02,64.4
+Education and Health Services,2004,M03,64.8
+Education and Health Services,2004,M04,65.2
+Education and Health Services,2004,M05,65.4
+Education and Health Services,2004,M06,66
+Education and Health Services,2004,M07,65.7
+Education and Health Services,2004,M08,65.9
+Education and Health Services,2004,M09,66.3
+Education and Health Services,2004,M10,67.1
+Education and Health Services,2004,M11,66.9
+Education and Health Services,2004,M12,66.7
+Education and Health Services,2005,M01,67.2
+Education and Health Services,2005,M02,67.3
+Education and Health Services,2005,M03,67.1
+Education and Health Services,2005,M04,67.4
+Education and Health Services,2005,M05,67.4
+Education and Health Services,2005,M06,67.4
+Education and Health Services,2005,M07,67.4
+Education and Health Services,2005,M08,67.8
+Education and Health Services,2005,M09,67.9
+Education and Health Services,2005,M10,67.7
+Education and Health Services,2005,M11,67.7
+Education and Health Services,2005,M12,67.9
+Education and Health Services,2006,M01,68
+Education and Health Services,2006,M02,68.2
+Education and Health Services,2006,M03,68.7
+Education and Health Services,2006,M04,68.8
+Education and Health Services,2006,M05,68.9
+Education and Health Services,2006,M06,68.9
+Education and Health Services,2006,M07,70.5
+Education and Health Services,2006,M08,71.2
+Education and Health Services,2006,M09,71.3
+Education and Health Services,2006,M10,71.3
+Education and Health Services,2006,M11,71.7
+Education and Health Services,2006,M12,71.8
+Education and Health Services,2007,M01,71.8
+Education and Health Services,2007,M02,72
+Education and Health Services,2007,M03,72.1
+Education and Health Services,2007,M04,72.4
+Education and Health Services,2007,M05,73.2
+Education and Health Services,2007,M06,73.8
+Education and Health Services,2007,M07,73.8
+Education and Health Services,2007,M08,74.6
+Education and Health Services,2007,M09,74.1
+Education and Health Services,2007,M10,74.8
+Education and Health Services,2007,M11,75.6
+Education and Health Services,2007,M12,75.7
+Education and Health Services,2008,M01,75.9
+Education and Health Services,2008,M02,76.3
+Education and Health Services,2008,M03,76.7
+Education and Health Services,2008,M04,76.9
+Education and Health Services,2008,M05,77
+Education and Health Services,2008,M06,77.3
+Education and Health Services,2008,M07,77.9
+Education and Health Services,2008,M08,77.6
+Education and Health Services,2008,M09,77.7
+Education and Health Services,2008,M10,78.1
+Education and Health Services,2008,M11,78.2
+Education and Health Services,2008,M12,78.5
+Education and Health Services,2009,M01,78.3
+Education and Health Services,2009,M02,79.3
+Education and Health Services,2009,M03,79.2
+Education and Health Services,2009,M04,79.8
+Education and Health Services,2009,M05,79.9
+Education and Health Services,2009,M06,80.5
+Education and Health Services,2009,M07,80.6
+Education and Health Services,2009,M08,80.7
+Education and Health Services,2009,M09,81.3
+Education and Health Services,2009,M10,81.6
+Education and Health Services,2009,M11,81.9
+Education and Health Services,2009,M12,82
+Education and Health Services,2010,M01,80.3
+Education and Health Services,2010,M02,82
+Education and Health Services,2010,M03,82.5
+Education and Health Services,2010,M04,82.7
+Education and Health Services,2010,M05,83.1
+Education and Health Services,2010,M06,83
+Education and Health Services,2010,M07,83.5
+Education and Health Services,2010,M08,82.9
+Education and Health Services,2010,M09,83.4
+Education and Health Services,2010,M10,84.4
+Education and Health Services,2010,M11,84.7
+Education and Health Services,2010,M12,84.6
+Education and Health Services,2011,M01,85
+Education and Health Services,2011,M02,84.8
+Education and Health Services,2011,M03,85
+Education and Health Services,2011,M04,85.3
+Education and Health Services,2011,M05,85.6
+Education and Health Services,2011,M06,86.2
+Education and Health Services,2011,M07,85.8
+Education and Health Services,2011,M08,85.9
+Education and Health Services,2011,M09,86.4
+Education and Health Services,2011,M10,86.4
+Education and Health Services,2011,M11,86.5
+Education and Health Services,2011,M12,87
+Education and Health Services,2012,M01,86.1
+Education and Health Services,2012,M02,86.4
+Education and Health Services,2012,M03,86.8
+Education and Health Services,2012,M04,86.8
+Education and Health Services,2012,M05,87.3
+Education and Health Services,2012,M06,87.5
+Education and Health Services,2012,M07,87.2
+Education and Health Services,2012,M08,87.7
+Education and Health Services,2012,M09,88.6
+Education and Health Services,2012,M10,88.3
+Education and Health Services,2012,M11,88.4
+Education and Health Services,2012,M12,88.6
+Education and Health Services,2013,M01,88.4
+Education and Health Services,2013,M02,88.9
+Education and Health Services,2013,M03,89.2
+Education and Health Services,2013,M04,89.7
+Education and Health Services,2013,M05,89.8
+Education and Health Services,2013,M06,89.6
+Education and Health Services,2013,M07,90.1
+Education and Health Services,2013,M08,90.7
+Education and Health Services,2013,M09,89.8
+Education and Health Services,2013,M10,91.2
+Education and Health Services,2013,M11,91.5
+Education and Health Services,2013,M12,91.7
+Education and Health Services,2014,M01,92.2
+Education and Health Services,2014,M02,92.2
+Education and Health Services,2014,M03,92.2
+Education and Health Services,2014,M04,92.8
+Education and Health Services,2014,M05,93
+Education and Health Services,2014,M06,92.8
+Education and Health Services,2014,M07,93.3
+Education and Health Services,2014,M08,93.6
+Education and Health Services,2014,M09,93.3
+Education and Health Services,2014,M10,94
+Education and Health Services,2014,M11,93.9
+Education and Health Services,2014,M12,94.4
+Education and Health Services,2015,M01,94.5
+Education and Health Services,2015,M02,94.7
+Education and Health Services,2015,M03,95.1
+Education and Health Services,2015,M04,95.8
+Education and Health Services,2015,M05,95.9
+Education and Health Services,2015,M06,96.5
+Education and Health Services,2015,M07,96.7
+Education and Health Services,2015,M08,96.7
+Education and Health Services,2015,M09,97.4
+Education and Health Services,2015,M10,97.6
+Education and Health Services,2015,M11,97.9
+Education and Health Services,2015,M12,98.4
+Education and Health Services,2016,M01,97.9
+Education and Health Services,2016,M02,98.2
+Education and Health Services,2016,M03,98.6
+Education and Health Services,2016,M04,98.1
+Education and Health Services,2016,M05,98.7
+Education and Health Services,2016,M06,99
+Education and Health Services,2016,M07,99.5
+Education and Health Services,2016,M08,99.8
+Education and Health Services,2016,M09,100.7
+Education and Health Services,2016,M10,100.2
+Education and Health Services,2016,M11,100.6
+Education and Health Services,2016,M12,100.5
+Education and Health Services,2017,M01,101.2
+Education and Health Services,2017,M02,101.5
+Education and Health Services,2017,M03,102.7
+Education and Health Services,2017,M04,101.8
+Education and Health Services,2017,M05,102.2
+Education and Health Services,2017,M06,102.7
+Education and Health Services,2017,M07,102.5
+Education and Health Services,2017,M08,102.9
+Education and Health Services,2017,M09,103.7
+Education and Health Services,2017,M10,103.2
+Education and Health Services,2017,M11,103.3
+Education and Health Services,2017,M12,103.3
+Education and Health Services,2018,M01,104.5
+Education and Health Services,2018,M02,105.1
+Education and Health Services,2018,M03,105.4
+Education and Health Services,2018,M04,105.4
+Education and Health Services,2018,M05,105.9
+Education and Health Services,2018,M06,106.2
+Education and Health Services,2018,M07,106.8
+Education and Health Services,2018,M08,107.2
+Education and Health Services,2018,M09,106.4
+Education and Health Services,2018,M10,108.1
+Education and Health Services,2018,M11,108.1
+Education and Health Services,2018,M12,108.9
+Education and Health Services,2019,M01,109.4
+Education and Health Services,2019,M02,109.8
+Education and Health Services,2019,M03,110.3
+Education and Health Services,2019,M04,111.1
+Education and Health Services,2019,M05,111.3
+Education and Health Services,2019,M06,111.4
+Education and Health Services,2019,M07,111.6
+Education and Health Services,2019,M08,112.3
+Education and Health Services,2019,M09,110.9
+Education and Health Services,2019,M10,113.5
+Education and Health Services,2019,M11,114.3
+Education and Health Services,2019,M12,114.4
+Education and Health Services,2020,M01,114.8
+Education and Health Services,2020,M02,114.9
+Education and Health Services,2020,M03,115
+Education and Health Services,2020,M04,104.7
+Education and Health Services,2020,M05,108.5
+Education and Health Services,2020,M06,111
+Education and Health Services,2020,M07,110.9
+Education and Health Services,2020,M08,113.2
+Education and Health Services,2020,M09,112.4
+Education and Health Services,2020,M10,114.5
+Education and Health Services,2020,M11,115.2
+Education and Health Services,2020,M12,115.9
+Financial Activities,2000,M01,25.2
+Financial Activities,2000,M02,25.3
+Financial Activities,2000,M03,25.1
+Financial Activities,2000,M04,25.3
+Financial Activities,2000,M05,25.2
+Financial Activities,2000,M06,25.3
+Financial Activities,2000,M07,25
+Financial Activities,2000,M08,25.1
+Financial Activities,2000,M09,25.3
+Financial Activities,2000,M10,25.1
+Financial Activities,2000,M11,25.2
+Financial Activities,2000,M12,24.9
+Financial Activities,2001,M01,24.5
+Financial Activities,2001,M02,24.6
+Financial Activities,2001,M03,24.7
+Financial Activities,2001,M04,25
+Financial Activities,2001,M05,24.9
+Financial Activities,2001,M06,25.1
+Financial Activities,2001,M07,25.1
+Financial Activities,2001,M08,25.3
+Financial Activities,2001,M09,25.1
+Financial Activities,2001,M10,25.1
+Financial Activities,2001,M11,25.1
+Financial Activities,2001,M12,25.2
+Financial Activities,2002,M01,25.5
+Financial Activities,2002,M02,25.6
+Financial Activities,2002,M03,25.5
+Financial Activities,2002,M04,25.5
+Financial Activities,2002,M05,25.7
+Financial Activities,2002,M06,25.6
+Financial Activities,2002,M07,26
+Financial Activities,2002,M08,25.9
+Financial Activities,2002,M09,26
+Financial Activities,2002,M10,26.1
+Financial Activities,2002,M11,26.2
+Financial Activities,2002,M12,26.2
+Financial Activities,2003,M01,26.6
+Financial Activities,2003,M02,26.5
+Financial Activities,2003,M03,26.5
+Financial Activities,2003,M04,26.7
+Financial Activities,2003,M05,26.8
+Financial Activities,2003,M06,27
+Financial Activities,2003,M07,27.1
+Financial Activities,2003,M08,27.2
+Financial Activities,2003,M09,27.3
+Financial Activities,2003,M10,27.3
+Financial Activities,2003,M11,27.3
+Financial Activities,2003,M12,27.4
+Financial Activities,2004,M01,27.4
+Financial Activities,2004,M02,27.4
+Financial Activities,2004,M03,27.7
+Financial Activities,2004,M04,27.7
+Financial Activities,2004,M05,27.7
+Financial Activities,2004,M06,27.9
+Financial Activities,2004,M07,27.9
+Financial Activities,2004,M08,27.9
+Financial Activities,2004,M09,28.2
+Financial Activities,2004,M10,28.5
+Financial Activities,2004,M11,28.5
+Financial Activities,2004,M12,28.7
+Financial Activities,2005,M01,28.7
+Financial Activities,2005,M02,29
+Financial Activities,2005,M03,28.7
+Financial Activities,2005,M04,28.9
+Financial Activities,2005,M05,29.1
+Financial Activities,2005,M06,29.4
+Financial Activities,2005,M07,29.7
+Financial Activities,2005,M08,29.9
+Financial Activities,2005,M09,30.3
+Financial Activities,2005,M10,30.5
+Financial Activities,2005,M11,30.7
+Financial Activities,2005,M12,30.7
+Financial Activities,2006,M01,31
+Financial Activities,2006,M02,31.2
+Financial Activities,2006,M03,31.5
+Financial Activities,2006,M04,31.6
+Financial Activities,2006,M05,31.6
+Financial Activities,2006,M06,31.7
+Financial Activities,2006,M07,31.7
+Financial Activities,2006,M08,31.9
+Financial Activities,2006,M09,32
+Financial Activities,2006,M10,32
+Financial Activities,2006,M11,32
+Financial Activities,2006,M12,32.1
+Financial Activities,2007,M01,32.3
+Financial Activities,2007,M02,32.4
+Financial Activities,2007,M03,32.4
+Financial Activities,2007,M04,32.5
+Financial Activities,2007,M05,32.7
+Financial Activities,2007,M06,32.4
+Financial Activities,2007,M07,32.5
+Financial Activities,2007,M08,32.4
+Financial Activities,2007,M09,32.2
+Financial Activities,2007,M10,32.3
+Financial Activities,2007,M11,32.5
+Financial Activities,2007,M12,32.1
+Financial Activities,2008,M01,32.1
+Financial Activities,2008,M02,32.1
+Financial Activities,2008,M03,32.1
+Financial Activities,2008,M04,32
+Financial Activities,2008,M05,31.9
+Financial Activities,2008,M06,31.9
+Financial Activities,2008,M07,31.7
+Financial Activities,2008,M08,31.6
+Financial Activities,2008,M09,31.7
+Financial Activities,2008,M10,31.2
+Financial Activities,2008,M11,30.9
+Financial Activities,2008,M12,30.8
+Financial Activities,2009,M01,30.5
+Financial Activities,2009,M02,30.5
+Financial Activities,2009,M03,30.1
+Financial Activities,2009,M04,30
+Financial Activities,2009,M05,29.7
+Financial Activities,2009,M06,29.5
+Financial Activities,2009,M07,29.1
+Financial Activities,2009,M08,29.2
+Financial Activities,2009,M09,29.1
+Financial Activities,2009,M10,29.2
+Financial Activities,2009,M11,29.2
+Financial Activities,2009,M12,29.2
+Financial Activities,2010,M01,29
+Financial Activities,2010,M02,29
+Financial Activities,2010,M03,29
+Financial Activities,2010,M04,29.1
+Financial Activities,2010,M05,29.1
+Financial Activities,2010,M06,29
+Financial Activities,2010,M07,29.2
+Financial Activities,2010,M08,29.2
+Financial Activities,2010,M09,29
+Financial Activities,2010,M10,29.3
+Financial Activities,2010,M11,29.4
+Financial Activities,2010,M12,29.6
+Financial Activities,2011,M01,29.6
+Financial Activities,2011,M02,29.5
+Financial Activities,2011,M03,29.5
+Financial Activities,2011,M04,29.6
+Financial Activities,2011,M05,29.7
+Financial Activities,2011,M06,29.7
+Financial Activities,2011,M07,30
+Financial Activities,2011,M08,30
+Financial Activities,2011,M09,30.1
+Financial Activities,2011,M10,30.1
+Financial Activities,2011,M11,30.3
+Financial Activities,2011,M12,30.1
+Financial Activities,2012,M01,29.8
+Financial Activities,2012,M02,29.6
+Financial Activities,2012,M03,29.7
+Financial Activities,2012,M04,30.1
+Financial Activities,2012,M05,30
+Financial Activities,2012,M06,30.1
+Financial Activities,2012,M07,30
+Financial Activities,2012,M08,30.2
+Financial Activities,2012,M09,30.2
+Financial Activities,2012,M10,30.4
+Financial Activities,2012,M11,30.5
+Financial Activities,2012,M12,30.6
+Financial Activities,2013,M01,30.4
+Financial Activities,2013,M02,30.5
+Financial Activities,2013,M03,30.7
+Financial Activities,2013,M04,30.6
+Financial Activities,2013,M05,30.9
+Financial Activities,2013,M06,30.8
+Financial Activities,2013,M07,30.6
+Financial Activities,2013,M08,30.9
+Financial Activities,2013,M09,30.7
+Financial Activities,2013,M10,31
+Financial Activities,2013,M11,31.2
+Financial Activities,2013,M12,31.5
+Financial Activities,2014,M01,31.7
+Financial Activities,2014,M02,32.1
+Financial Activities,2014,M03,32.3
+Financial Activities,2014,M04,32.1
+Financial Activities,2014,M05,32.3
+Financial Activities,2014,M06,32.2
+Financial Activities,2014,M07,32.4
+Financial Activities,2014,M08,32.4
+Financial Activities,2014,M09,32.4
+Financial Activities,2014,M10,32.1
+Financial Activities,2014,M11,32.3
+Financial Activities,2014,M12,32.3
+Financial Activities,2015,M01,32.5
+Financial Activities,2015,M02,32.5
+Financial Activities,2015,M03,32.6
+Financial Activities,2015,M04,32.7
+Financial Activities,2015,M05,32.6
+Financial Activities,2015,M06,32.7
+Financial Activities,2015,M07,32.8
+Financial Activities,2015,M08,32.8
+Financial Activities,2015,M09,32.9
+Financial Activities,2015,M10,32.8
+Financial Activities,2015,M11,32.8
+Financial Activities,2015,M12,32.8
+Financial Activities,2016,M01,32.8
+Financial Activities,2016,M02,32.9
+Financial Activities,2016,M03,33
+Financial Activities,2016,M04,33
+Financial Activities,2016,M05,33.1
+Financial Activities,2016,M06,33.4
+Financial Activities,2016,M07,33.5
+Financial Activities,2016,M08,33.6
+Financial Activities,2016,M09,33.8
+Financial Activities,2016,M10,33.9
+Financial Activities,2016,M11,34
+Financial Activities,2016,M12,34.3
+Financial Activities,2017,M01,34.3
+Financial Activities,2017,M02,34.3
+Financial Activities,2017,M03,34.4
+Financial Activities,2017,M04,34.5
+Financial Activities,2017,M05,34.5
+Financial Activities,2017,M06,34.6
+Financial Activities,2017,M07,34.6
+Financial Activities,2017,M08,34.9
+Financial Activities,2017,M09,35
+Financial Activities,2017,M10,35
+Financial Activities,2017,M11,35.1
+Financial Activities,2017,M12,35.3
+Financial Activities,2018,M01,35.3
+Financial Activities,2018,M02,35.3
+Financial Activities,2018,M03,35.5
+Financial Activities,2018,M04,35.8
+Financial Activities,2018,M05,36
+Financial Activities,2018,M06,36.2
+Financial Activities,2018,M07,36.1
+Financial Activities,2018,M08,36.1
+Financial Activities,2018,M09,36.2
+Financial Activities,2018,M10,36.3
+Financial Activities,2018,M11,36.3
+Financial Activities,2018,M12,36.3
+Financial Activities,2019,M01,36.4
+Financial Activities,2019,M02,36.4
+Financial Activities,2019,M03,36.4
+Financial Activities,2019,M04,36.5
+Financial Activities,2019,M05,36.7
+Financial Activities,2019,M06,36.7
+Financial Activities,2019,M07,36.8
+Financial Activities,2019,M08,36.9
+Financial Activities,2019,M09,37
+Financial Activities,2019,M10,37.1
+Financial Activities,2019,M11,37.3
+Financial Activities,2019,M12,37.4
+Financial Activities,2020,M01,37
+Financial Activities,2020,M02,37.2
+Financial Activities,2020,M03,37.2
+Financial Activities,2020,M04,36.5
+Financial Activities,2020,M05,36.9
+Financial Activities,2020,M06,37
+Financial Activities,2020,M07,37.4
+Financial Activities,2020,M08,37.6
+Financial Activities,2020,M09,37.9
+Financial Activities,2020,M10,37.9
+Financial Activities,2020,M11,38.1
+Financial Activities,2020,M12,38.2
+Goods Producing,2000,M01,111
+Goods Producing,2000,M02,110.9
+Goods Producing,2000,M03,111.1
+Goods Producing,2000,M04,111.5
+Goods Producing,2000,M05,111
+Goods Producing,2000,M06,111
+Goods Producing,2000,M07,111
+Goods Producing,2000,M08,111.2
+Goods Producing,2000,M09,111.4
+Goods Producing,2000,M10,111.3
+Goods Producing,2000,M11,112.3
+Goods Producing,2000,M12,112.3
+Goods Producing,2001,M01,113.5
+Goods Producing,2001,M02,113.4
+Goods Producing,2001,M03,113.5
+Goods Producing,2001,M04,112.8
+Goods Producing,2001,M05,112.3
+Goods Producing,2001,M06,112.1
+Goods Producing,2001,M07,111.5
+Goods Producing,2001,M08,111.4
+Goods Producing,2001,M09,110.4
+Goods Producing,2001,M10,108.5
+Goods Producing,2001,M11,106.4
+Goods Producing,2001,M12,105.6
+Goods Producing,2002,M01,105.8
+Goods Producing,2002,M02,105
+Goods Producing,2002,M03,104.5
+Goods Producing,2002,M04,105
+Goods Producing,2002,M05,105.6
+Goods Producing,2002,M06,105.9
+Goods Producing,2002,M07,106.2
+Goods Producing,2002,M08,105.8
+Goods Producing,2002,M09,106.1
+Goods Producing,2002,M10,106.2
+Goods Producing,2002,M11,106.4
+Goods Producing,2002,M12,106.5
+Goods Producing,2003,M01,105.5
+Goods Producing,2003,M02,104.8
+Goods Producing,2003,M03,102.8
+Goods Producing,2003,M04,102.5
+Goods Producing,2003,M05,102
+Goods Producing,2003,M06,102
+Goods Producing,2003,M07,101.4
+Goods Producing,2003,M08,101.3
+Goods Producing,2003,M09,102.2
+Goods Producing,2003,M10,102.8
+Goods Producing,2003,M11,103
+Goods Producing,2003,M12,102.9
+Goods Producing,2004,M01,103.9
+Goods Producing,2004,M02,103.9
+Goods Producing,2004,M03,104.6
+Goods Producing,2004,M04,105.7
+Goods Producing,2004,M05,105.7
+Goods Producing,2004,M06,106
+Goods Producing,2004,M07,105.8
+Goods Producing,2004,M08,106.5
+Goods Producing,2004,M09,106.3
+Goods Producing,2004,M10,107.5
+Goods Producing,2004,M11,108.2
+Goods Producing,2004,M12,108.8
+Goods Producing,2005,M01,109.2
+Goods Producing,2005,M02,109.9
+Goods Producing,2005,M03,110.8
+Goods Producing,2005,M04,111.1
+Goods Producing,2005,M05,111
+Goods Producing,2005,M06,111.1
+Goods Producing,2005,M07,112.4
+Goods Producing,2005,M08,113.3
+Goods Producing,2005,M09,114.3
+Goods Producing,2005,M10,115.1
+Goods Producing,2005,M11,116.4
+Goods Producing,2005,M12,117.8
+Goods Producing,2006,M01,118.8
+Goods Producing,2006,M02,119.9
+Goods Producing,2006,M03,121.2
+Goods Producing,2006,M04,122.2
+Goods Producing,2006,M05,122.6
+Goods Producing,2006,M06,123.8
+Goods Producing,2006,M07,123.7
+Goods Producing,2006,M08,123.5
+Goods Producing,2006,M09,123.6
+Goods Producing,2006,M10,122.8
+Goods Producing,2006,M11,123.2
+Goods Producing,2006,M12,123.1
+Goods Producing,2007,M01,123.8
+Goods Producing,2007,M02,124.5
+Goods Producing,2007,M03,124.9
+Goods Producing,2007,M04,125
+Goods Producing,2007,M05,125
+Goods Producing,2007,M06,124.6
+Goods Producing,2007,M07,123.5
+Goods Producing,2007,M08,122.4
+Goods Producing,2007,M09,121.2
+Goods Producing,2007,M10,119.9
+Goods Producing,2007,M11,119.9
+Goods Producing,2007,M12,119.2
+Goods Producing,2008,M01,118.4
+Goods Producing,2008,M02,116.9
+Goods Producing,2008,M03,116.5
+Goods Producing,2008,M04,115.9
+Goods Producing,2008,M05,115.1
+Goods Producing,2008,M06,114
+Goods Producing,2008,M07,112.9
+Goods Producing,2008,M08,111.4
+Goods Producing,2008,M09,110.6
+Goods Producing,2008,M10,108
+Goods Producing,2008,M11,105.5
+Goods Producing,2008,M12,103.8
+Goods Producing,2009,M01,100.3
+Goods Producing,2009,M02,97.4
+Goods Producing,2009,M03,95.2
+Goods Producing,2009,M04,92.8
+Goods Producing,2009,M05,92.2
+Goods Producing,2009,M06,91.8
+Goods Producing,2009,M07,91.5
+Goods Producing,2009,M08,91.2
+Goods Producing,2009,M09,90.9
+Goods Producing,2009,M10,90.4
+Goods Producing,2009,M11,90.2
+Goods Producing,2009,M12,89.1
+Goods Producing,2010,M01,88.6
+Goods Producing,2010,M02,88.8
+Goods Producing,2010,M03,88.9
+Goods Producing,2010,M04,88.8
+Goods Producing,2010,M05,88.3
+Goods Producing,2010,M06,88.3
+Goods Producing,2010,M07,88.1
+Goods Producing,2010,M08,88.9
+Goods Producing,2010,M09,88.9
+Goods Producing,2010,M10,89.2
+Goods Producing,2010,M11,89.1
+Goods Producing,2010,M12,88.4
+Goods Producing,2011,M01,88.7
+Goods Producing,2011,M02,88.8
+Goods Producing,2011,M03,88.9
+Goods Producing,2011,M04,89.2
+Goods Producing,2011,M05,89.2
+Goods Producing,2011,M06,89.4
+Goods Producing,2011,M07,89.7
+Goods Producing,2011,M08,90.1
+Goods Producing,2011,M09,90.3
+Goods Producing,2011,M10,91.2
+Goods Producing,2011,M11,92.3
+Goods Producing,2011,M12,92.8
+Goods Producing,2012,M01,92.4
+Goods Producing,2012,M02,92.4
+Goods Producing,2012,M03,92.3
+Goods Producing,2012,M04,92.4
+Goods Producing,2012,M05,92.7
+Goods Producing,2012,M06,93.3
+Goods Producing,2012,M07,93.5
+Goods Producing,2012,M08,93.6
+Goods Producing,2012,M09,93.9
+Goods Producing,2012,M10,94.5
+Goods Producing,2012,M11,95.5
+Goods Producing,2012,M12,96
+Goods Producing,2013,M01,96.6
+Goods Producing,2013,M02,97.3
+Goods Producing,2013,M03,98.1
+Goods Producing,2013,M04,98
+Goods Producing,2013,M05,98.3
+Goods Producing,2013,M06,98.2
+Goods Producing,2013,M07,98.3
+Goods Producing,2013,M08,98.6
+Goods Producing,2013,M09,98.7
+Goods Producing,2013,M10,99.2
+Goods Producing,2013,M11,99.5
+Goods Producing,2013,M12,99.5
+Goods Producing,2014,M01,100.2
+Goods Producing,2014,M02,100.1
+Goods Producing,2014,M03,100
+Goods Producing,2014,M04,100.5
+Goods Producing,2014,M05,100.4
+Goods Producing,2014,M06,100.6
+Goods Producing,2014,M07,101.2
+Goods Producing,2014,M08,101.2
+Goods Producing,2014,M09,101.8
+Goods Producing,2014,M10,101.9
+Goods Producing,2014,M11,102.4
+Goods Producing,2014,M12,103.1
+Goods Producing,2015,M01,103.3
+Goods Producing,2015,M02,103.8
+Goods Producing,2015,M03,104.6
+Goods Producing,2015,M04,104.5
+Goods Producing,2015,M05,104.8
+Goods Producing,2015,M06,105
+Goods Producing,2015,M07,105.2
+Goods Producing,2015,M08,105.6
+Goods Producing,2015,M09,105.7
+Goods Producing,2015,M10,106.7
+Goods Producing,2015,M11,107.3
+Goods Producing,2015,M12,107.5
+Goods Producing,2016,M01,108.4
+Goods Producing,2016,M02,109.1
+Goods Producing,2016,M03,110
+Goods Producing,2016,M04,110.6
+Goods Producing,2016,M05,110.4
+Goods Producing,2016,M06,110.3
+Goods Producing,2016,M07,111.4
+Goods Producing,2016,M08,111.8
+Goods Producing,2016,M09,112
+Goods Producing,2016,M10,110.9
+Goods Producing,2016,M11,111.8
+Goods Producing,2016,M12,112.4
+Goods Producing,2017,M01,112.9
+Goods Producing,2017,M02,113.3
+Goods Producing,2017,M03,114.3
+Goods Producing,2017,M04,114.8
+Goods Producing,2017,M05,115.1
+Goods Producing,2017,M06,115.9
+Goods Producing,2017,M07,116.2
+Goods Producing,2017,M08,117.1
+Goods Producing,2017,M09,117.4
+Goods Producing,2017,M10,118.1
+Goods Producing,2017,M11,118.5
+Goods Producing,2017,M12,118.9
+Goods Producing,2018,M01,119.6
+Goods Producing,2018,M02,120.4
+Goods Producing,2018,M03,120.4
+Goods Producing,2018,M04,120.8
+Goods Producing,2018,M05,121.8
+Goods Producing,2018,M06,122.4
+Goods Producing,2018,M07,122.7
+Goods Producing,2018,M08,123.1
+Goods Producing,2018,M09,123.6
+Goods Producing,2018,M10,123.9
+Goods Producing,2018,M11,124.4
+Goods Producing,2018,M12,124.3
+Goods Producing,2019,M01,125.5
+Goods Producing,2019,M02,125
+Goods Producing,2019,M03,124.8
+Goods Producing,2019,M04,125.5
+Goods Producing,2019,M05,126.6
+Goods Producing,2019,M06,126.9
+Goods Producing,2019,M07,127.1
+Goods Producing,2019,M08,127.8
+Goods Producing,2019,M09,127.8
+Goods Producing,2019,M10,127.4
+Goods Producing,2019,M11,128.2
+Goods Producing,2019,M12,128.3
+Goods Producing,2020,M01,128.6
+Goods Producing,2020,M02,129.1
+Goods Producing,2020,M03,129.3
+Goods Producing,2020,M04,123.6
+Goods Producing,2020,M05,126.9
+Goods Producing,2020,M06,127.9
+Goods Producing,2020,M07,128.3
+Goods Producing,2020,M08,129.2
+Goods Producing,2020,M09,130.2
+Goods Producing,2020,M10,131
+Goods Producing,2020,M11,132.3
+Goods Producing,2020,M12,133.5
+Government,2000,M01,107
+Government,2000,M02,107.2
+Government,2000,M03,107.3
+Government,2000,M04,109.6
+Government,2000,M05,112.7
+Government,2000,M06,109.8
+Government,2000,M07,109.2
+Government,2000,M08,109.2
+Government,2000,M09,108.2
+Government,2000,M10,108.2
+Government,2000,M11,108.6
+Government,2000,M12,108.9
+Government,2001,M01,107.8
+Government,2001,M02,109.2
+Government,2001,M03,109.5
+Government,2001,M04,109.8
+Government,2001,M05,110.1
+Government,2001,M06,109.4
+Government,2001,M07,110.4
+Government,2001,M08,110.5
+Government,2001,M09,110.7
+Government,2001,M10,111.3
+Government,2001,M11,111.3
+Government,2001,M12,111.5
+Government,2002,M01,111.9
+Government,2002,M02,111.5
+Government,2002,M03,111.9
+Government,2002,M04,111.7
+Government,2002,M05,112.1
+Government,2002,M06,112.7
+Government,2002,M07,112.1
+Government,2002,M08,111.7
+Government,2002,M09,111.5
+Government,2002,M10,111.9
+Government,2002,M11,112.7
+Government,2002,M12,112.9
+Government,2003,M01,112.9
+Government,2003,M02,112.1
+Government,2003,M03,112.8
+Government,2003,M04,111.7
+Government,2003,M05,113.1
+Government,2003,M06,113.4
+Government,2003,M07,113.2
+Government,2003,M08,112.8
+Government,2003,M09,113.1
+Government,2003,M10,113.4
+Government,2003,M11,113.2
+Government,2003,M12,113.7
+Government,2004,M01,112.8
+Government,2004,M02,113.4
+Government,2004,M03,113.4
+Government,2004,M04,114
+Government,2004,M05,114
+Government,2004,M06,113
+Government,2004,M07,114.2
+Government,2004,M08,114.9
+Government,2004,M09,114.9
+Government,2004,M10,115
+Government,2004,M11,115.2
+Government,2004,M12,115.1
+Government,2005,M01,114.9
+Government,2005,M02,115.1
+Government,2005,M03,115.1
+Government,2005,M04,114.5
+Government,2005,M05,114.5
+Government,2005,M06,114.7
+Government,2005,M07,115.1
+Government,2005,M08,115.1
+Government,2005,M09,116.1
+Government,2005,M10,115.7
+Government,2005,M11,115.8
+Government,2005,M12,115.7
+Government,2006,M01,116.7
+Government,2006,M02,116.4
+Government,2006,M03,116.3
+Government,2006,M04,116.5
+Government,2006,M05,116.3
+Government,2006,M06,115.9
+Government,2006,M07,116.4
+Government,2006,M08,116
+Government,2006,M09,115.8
+Government,2006,M10,116.1
+Government,2006,M11,116
+Government,2006,M12,115.7
+Government,2007,M01,115.7
+Government,2007,M02,115.8
+Government,2007,M03,115.7
+Government,2007,M04,116.2
+Government,2007,M05,116.2
+Government,2007,M06,116.7
+Government,2007,M07,117
+Government,2007,M08,118
+Government,2007,M09,118.2
+Government,2007,M10,117.1
+Government,2007,M11,117.1
+Government,2007,M12,117.7
+Government,2008,M01,118.2
+Government,2008,M02,118.4
+Government,2008,M03,118.6
+Government,2008,M04,118.4
+Government,2008,M05,118.5
+Government,2008,M06,119
+Government,2008,M07,120
+Government,2008,M08,120.1
+Government,2008,M09,120.1
+Government,2008,M10,119.2
+Government,2008,M11,119.8
+Government,2008,M12,120.1
+Government,2009,M01,120.5
+Government,2009,M02,118
+Government,2009,M03,119.6
+Government,2009,M04,120.6
+Government,2009,M05,119.4
+Government,2009,M06,121.1
+Government,2009,M07,119.3
+Government,2009,M08,119.3
+Government,2009,M09,117.6
+Government,2009,M10,119.4
+Government,2009,M11,119.2
+Government,2009,M12,119.3
+Government,2010,M01,117.7
+Government,2010,M02,118.2
+Government,2010,M03,118.9
+Government,2010,M04,119.4
+Government,2010,M05,121.9
+Government,2010,M06,119.3
+Government,2010,M07,119.5
+Government,2010,M08,119
+Government,2010,M09,118
+Government,2010,M10,117.5
+Government,2010,M11,117
+Government,2010,M12,116.8
+Government,2011,M01,116.3
+Government,2011,M02,117.3
+Government,2011,M03,117.4
+Government,2011,M04,117.4
+Government,2011,M05,117.5
+Government,2011,M06,117.3
+Government,2011,M07,118
+Government,2011,M08,118.1
+Government,2011,M09,117.2
+Government,2011,M10,116.7
+Government,2011,M11,116.7
+Government,2011,M12,117.1
+Government,2012,M01,116.3
+Government,2012,M02,116.4
+Government,2012,M03,116
+Government,2012,M04,116.9
+Government,2012,M05,117.2
+Government,2012,M06,117.1
+Government,2012,M07,117.2
+Government,2012,M08,117.2
+Government,2012,M09,117.8
+Government,2012,M10,118.1
+Government,2012,M11,118.2
+Government,2012,M12,118.3
+Government,2013,M01,118.6
+Government,2013,M02,118.3
+Government,2013,M03,118
+Government,2013,M04,117.4
+Government,2013,M05,118
+Government,2013,M06,117.4
+Government,2013,M07,116.6
+Government,2013,M08,116.6
+Government,2013,M09,117
+Government,2013,M10,117.4
+Government,2013,M11,117.4
+Government,2013,M12,117.2
+Government,2014,M01,118
+Government,2014,M02,118
+Government,2014,M03,118.4
+Government,2014,M04,118
+Government,2014,M05,117.4
+Government,2014,M06,117.8
+Government,2014,M07,118.3
+Government,2014,M08,118.6
+Government,2014,M09,118.1
+Government,2014,M10,118.3
+Government,2014,M11,118.6
+Government,2014,M12,118.3
+Government,2015,M01,118.6
+Government,2015,M02,118.4
+Government,2015,M03,118.6
+Government,2015,M04,118.8
+Government,2015,M05,119.5
+Government,2015,M06,119
+Government,2015,M07,119.2
+Government,2015,M08,118.9
+Government,2015,M09,119.5
+Government,2015,M10,119.5
+Government,2015,M11,119.7
+Government,2015,M12,120
+Government,2016,M01,119.8
+Government,2016,M02,120.2
+Government,2016,M03,120.7
+Government,2016,M04,119.8
+Government,2016,M05,120.5
+Government,2016,M06,121.2
+Government,2016,M07,122.2
+Government,2016,M08,122.1
+Government,2016,M09,122.2
+Government,2016,M10,121.7
+Government,2016,M11,121.6
+Government,2016,M12,121.4
+Government,2017,M01,122.9
+Government,2017,M02,121.8
+Government,2017,M03,122.2
+Government,2017,M04,122.7
+Government,2017,M05,123.2
+Government,2017,M06,123.8
+Government,2017,M07,123.2
+Government,2017,M08,123.2
+Government,2017,M09,123.6
+Government,2017,M10,123.7
+Government,2017,M11,123.9
+Government,2017,M12,124.3
+Government,2018,M01,124.2
+Government,2018,M02,124.6
+Government,2018,M03,124.7
+Government,2018,M04,124.8
+Government,2018,M05,124.7
+Government,2018,M06,125.2
+Government,2018,M07,125.2
+Government,2018,M08,125.9
+Government,2018,M09,125.2
+Government,2018,M10,125.5
+Government,2018,M11,125.6
+Government,2018,M12,126.2
+Government,2019,M01,125.4
+Government,2019,M02,126.4
+Government,2019,M03,126.5
+Government,2019,M04,126.5
+Government,2019,M05,126.5
+Government,2019,M06,126.1
+Government,2019,M07,125.9
+Government,2019,M08,126.7
+Government,2019,M09,126.9
+Government,2019,M10,127.3
+Government,2019,M11,127.5
+Government,2019,M12,127.9
+Government,2020,M01,127.4
+Government,2020,M02,127.6
+Government,2020,M03,127.8
+Government,2020,M04,121.8
+Government,2020,M05,118.5
+Government,2020,M06,118.9
+Government,2020,M07,124.3
+Government,2020,M08,125.4
+Government,2020,M09,123.5
+Government,2020,M10,123.1
+Government,2020,M11,123.1
+Government,2020,M12,122.9
+Information,2000,M01,9.5
+Information,2000,M02,9.5
+Information,2000,M03,9.8
+Information,2000,M04,9.4
+Information,2000,M05,9.6
+Information,2000,M06,9.6
+Information,2000,M07,9.7
+Information,2000,M08,9.8
+Information,2000,M09,9.8
+Information,2000,M10,9.8
+Information,2000,M11,9.7
+Information,2000,M12,9.7
+Information,2001,M01,9.8
+Information,2001,M02,9.8
+Information,2001,M03,9.8
+Information,2001,M04,9.6
+Information,2001,M05,9.6
+Information,2001,M06,9.6
+Information,2001,M07,9.6
+Information,2001,M08,9.7
+Information,2001,M09,9.5
+Information,2001,M10,9.5
+Information,2001,M11,9.4
+Information,2001,M12,9.3
+Information,2002,M01,9.4
+Information,2002,M02,9.2
+Information,2002,M03,9.2
+Information,2002,M04,9.2
+Information,2002,M05,9.2
+Information,2002,M06,9.1
+Information,2002,M07,9
+Information,2002,M08,9
+Information,2002,M09,9.1
+Information,2002,M10,9.2
+Information,2002,M11,9.3
+Information,2002,M12,9.2
+Information,2003,M01,9.2
+Information,2003,M02,9.2
+Information,2003,M03,9.2
+Information,2003,M04,9.2
+Information,2003,M05,9.1
+Information,2003,M06,9
+Information,2003,M07,9
+Information,2003,M08,9
+Information,2003,M09,9.1
+Information,2003,M10,9.2
+Information,2003,M11,9.3
+Information,2003,M12,9.2
+Information,2004,M01,9.3
+Information,2004,M02,9.3
+Information,2004,M03,9.4
+Information,2004,M04,9.4
+Information,2004,M05,9.6
+Information,2004,M06,9.8
+Information,2004,M07,9.9
+Information,2004,M08,10.1
+Information,2004,M09,9.9
+Information,2004,M10,10
+Information,2004,M11,9.9
+Information,2004,M12,9.9
+Information,2005,M01,10.1
+Information,2005,M02,10.2
+Information,2005,M03,10.2
+Information,2005,M04,10.3
+Information,2005,M05,10.3
+Information,2005,M06,10.2
+Information,2005,M07,10.4
+Information,2005,M08,10.3
+Information,2005,M09,10.3
+Information,2005,M10,10.6
+Information,2005,M11,10.4
+Information,2005,M12,10.6
+Information,2006,M01,10.4
+Information,2006,M02,10.5
+Information,2006,M03,10.4
+Information,2006,M04,10.5
+Information,2006,M05,10.5
+Information,2006,M06,10.6
+Information,2006,M07,10.6
+Information,2006,M08,10.8
+Information,2006,M09,10.8
+Information,2006,M10,10.7
+Information,2006,M11,10.7
+Information,2006,M12,10.8
+Information,2007,M01,10.7
+Information,2007,M02,10.8
+Information,2007,M03,10.8
+Information,2007,M04,10.8
+Information,2007,M05,10.8
+Information,2007,M06,10.9
+Information,2007,M07,10.8
+Information,2007,M08,10.9
+Information,2007,M09,10.9
+Information,2007,M10,11
+Information,2007,M11,11
+Information,2007,M12,11
+Information,2008,M01,11.1
+Information,2008,M02,11.2
+Information,2008,M03,11.4
+Information,2008,M04,10.9
+Information,2008,M05,11
+Information,2008,M06,10.9
+Information,2008,M07,11.1
+Information,2008,M08,11.3
+Information,2008,M09,11.1
+Information,2008,M10,10.9
+Information,2008,M11,10.7
+Information,2008,M12,10.6
+Information,2009,M01,10.5
+Information,2009,M02,10.5
+Information,2009,M03,10.4
+Information,2009,M04,10.1
+Information,2009,M05,10
+Information,2009,M06,10
+Information,2009,M07,9.9
+Information,2009,M08,9.7
+Information,2009,M09,9.8
+Information,2009,M10,9.9
+Information,2009,M11,9.8
+Information,2009,M12,9.8
+Information,2010,M01,9.9
+Information,2010,M02,9.8
+Information,2010,M03,9.7
+Information,2010,M04,9.7
+Information,2010,M05,9.7
+Information,2010,M06,9.6
+Information,2010,M07,9.6
+Information,2010,M08,9.6
+Information,2010,M09,9.6
+Information,2010,M10,9.4
+Information,2010,M11,9.5
+Information,2010,M12,9.4
+Information,2011,M01,9.5
+Information,2011,M02,9.4
+Information,2011,M03,9.4
+Information,2011,M04,9.5
+Information,2011,M05,9.6
+Information,2011,M06,9.5
+Information,2011,M07,9.5
+Information,2011,M08,9.5
+Information,2011,M09,9.5
+Information,2011,M10,9.5
+Information,2011,M11,9.3
+Information,2011,M12,9.5
+Information,2012,M01,9.5
+Information,2012,M02,9.5
+Information,2012,M03,9.4
+Information,2012,M04,9.4
+Information,2012,M05,9.4
+Information,2012,M06,9.3
+Information,2012,M07,9.4
+Information,2012,M08,9.4
+Information,2012,M09,9.3
+Information,2012,M10,9.4
+Information,2012,M11,9.3
+Information,2012,M12,9.2
+Information,2013,M01,9.2
+Information,2013,M02,9.2
+Information,2013,M03,9.3
+Information,2013,M04,9.5
+Information,2013,M05,9.3
+Information,2013,M06,9.3
+Information,2013,M07,9.3
+Information,2013,M08,9.3
+Information,2013,M09,9.2
+Information,2013,M10,9.2
+Information,2013,M11,9.3
+Information,2013,M12,9.2
+Information,2014,M01,9.2
+Information,2014,M02,9.3
+Information,2014,M03,9.3
+Information,2014,M04,9.3
+Information,2014,M05,9.3
+Information,2014,M06,9.3
+Information,2014,M07,9.3
+Information,2014,M08,9.4
+Information,2014,M09,9.2
+Information,2014,M10,9.3
+Information,2014,M11,9.4
+Information,2014,M12,9.4
+Information,2015,M01,9.2
+Information,2015,M02,9.3
+Information,2015,M03,9.3
+Information,2015,M04,9.2
+Information,2015,M05,9.2
+Information,2015,M06,9.1
+Information,2015,M07,9.1
+Information,2015,M08,9
+Information,2015,M09,9.1
+Information,2015,M10,9.2
+Information,2015,M11,9.1
+Information,2015,M12,9.3
+Information,2016,M01,8.8
+Information,2016,M02,8.8
+Information,2016,M03,8.8
+Information,2016,M04,8.8
+Information,2016,M05,8.8
+Information,2016,M06,8.8
+Information,2016,M07,8.7
+Information,2016,M08,8.8
+Information,2016,M09,8.8
+Information,2016,M10,8.9
+Information,2016,M11,8.8
+Information,2016,M12,8.9
+Information,2017,M01,8.8
+Information,2017,M02,8.8
+Information,2017,M03,8.7
+Information,2017,M04,8.6
+Information,2017,M05,8.6
+Information,2017,M06,8.5
+Information,2017,M07,8.5
+Information,2017,M08,8.5
+Information,2017,M09,8.6
+Information,2017,M10,8.4
+Information,2017,M11,8.5
+Information,2017,M12,8.3
+Information,2018,M01,8.5
+Information,2018,M02,8.5
+Information,2018,M03,8.4
+Information,2018,M04,8.4
+Information,2018,M05,8.3
+Information,2018,M06,8.3
+Information,2018,M07,8.3
+Information,2018,M08,8.2
+Information,2018,M09,8.2
+Information,2018,M10,8.1
+Information,2018,M11,8.2
+Information,2018,M12,8.1
+Information,2019,M01,8.1
+Information,2019,M02,8.2
+Information,2019,M03,8.1
+Information,2019,M04,8.1
+Information,2019,M05,8.1
+Information,2019,M06,8
+Information,2019,M07,8.1
+Information,2019,M08,8.1
+Information,2019,M09,8
+Information,2019,M10,8
+Information,2019,M11,8.1
+Information,2019,M12,8.1
+Information,2020,M01,8.1
+Information,2020,M02,8
+Information,2020,M03,8
+Information,2020,M04,6.8
+Information,2020,M05,7.1
+Information,2020,M06,7.2
+Information,2020,M07,7.3
+Information,2020,M08,7.4
+Information,2020,M09,7.6
+Information,2020,M10,7.5
+Information,2020,M11,7.5
+Information,2020,M12,7.6
+Leisure and Hospitality,2000,M01,51.6
+Leisure and Hospitality,2000,M02,51.8
+Leisure and Hospitality,2000,M03,51.9
+Leisure and Hospitality,2000,M04,52.9
+Leisure and Hospitality,2000,M05,52.1
+Leisure and Hospitality,2000,M06,52.4
+Leisure and Hospitality,2000,M07,52.9
+Leisure and Hospitality,2000,M08,53.1
+Leisure and Hospitality,2000,M09,53.3
+Leisure and Hospitality,2000,M10,52.7
+Leisure and Hospitality,2000,M11,53.1
+Leisure and Hospitality,2000,M12,53
+Leisure and Hospitality,2001,M01,53.1
+Leisure and Hospitality,2001,M02,53.3
+Leisure and Hospitality,2001,M03,53.5
+Leisure and Hospitality,2001,M04,53.2
+Leisure and Hospitality,2001,M05,53.1
+Leisure and Hospitality,2001,M06,53.1
+Leisure and Hospitality,2001,M07,53
+Leisure and Hospitality,2001,M08,52.8
+Leisure and Hospitality,2001,M09,52.7
+Leisure and Hospitality,2001,M10,52.7
+Leisure and Hospitality,2001,M11,53.1
+Leisure and Hospitality,2001,M12,52.9
+Leisure and Hospitality,2002,M01,52.5
+Leisure and Hospitality,2002,M02,52.7
+Leisure and Hospitality,2002,M03,52.5
+Leisure and Hospitality,2002,M04,53
+Leisure and Hospitality,2002,M05,53
+Leisure and Hospitality,2002,M06,53.4
+Leisure and Hospitality,2002,M07,53.4
+Leisure and Hospitality,2002,M08,53.4
+Leisure and Hospitality,2002,M09,53.8
+Leisure and Hospitality,2002,M10,54.4
+Leisure and Hospitality,2002,M11,53.8
+Leisure and Hospitality,2002,M12,53.6
+Leisure and Hospitality,2003,M01,54.3
+Leisure and Hospitality,2003,M02,54
+Leisure and Hospitality,2003,M03,54.2
+Leisure and Hospitality,2003,M04,53.9
+Leisure and Hospitality,2003,M05,54
+Leisure and Hospitality,2003,M06,54.2
+Leisure and Hospitality,2003,M07,54.4
+Leisure and Hospitality,2003,M08,54.7
+Leisure and Hospitality,2003,M09,54.4
+Leisure and Hospitality,2003,M10,54.8
+Leisure and Hospitality,2003,M11,54.8
+Leisure and Hospitality,2003,M12,55.1
+Leisure and Hospitality,2004,M01,55.3
+Leisure and Hospitality,2004,M02,55.6
+Leisure and Hospitality,2004,M03,55.6
+Leisure and Hospitality,2004,M04,55.3
+Leisure and Hospitality,2004,M05,55.6
+Leisure and Hospitality,2004,M06,56.1
+Leisure and Hospitality,2004,M07,55.5
+Leisure and Hospitality,2004,M08,55.7
+Leisure and Hospitality,2004,M09,55.8
+Leisure and Hospitality,2004,M10,55.4
+Leisure and Hospitality,2004,M11,56.1
+Leisure and Hospitality,2004,M12,55.7
+Leisure and Hospitality,2005,M01,57.1
+Leisure and Hospitality,2005,M02,56.2
+Leisure and Hospitality,2005,M03,56.5
+Leisure and Hospitality,2005,M04,56.7
+Leisure and Hospitality,2005,M05,56.8
+Leisure and Hospitality,2005,M06,56.9
+Leisure and Hospitality,2005,M07,57.5
+Leisure and Hospitality,2005,M08,57.4
+Leisure and Hospitality,2005,M09,57.7
+Leisure and Hospitality,2005,M10,57.5
+Leisure and Hospitality,2005,M11,57.9
+Leisure and Hospitality,2005,M12,58.3
+Leisure and Hospitality,2006,M01,59
+Leisure and Hospitality,2006,M02,58.9
+Leisure and Hospitality,2006,M03,59.1
+Leisure and Hospitality,2006,M04,59.6
+Leisure and Hospitality,2006,M05,59.4
+Leisure and Hospitality,2006,M06,59.3
+Leisure and Hospitality,2006,M07,59.5
+Leisure and Hospitality,2006,M08,59.8
+Leisure and Hospitality,2006,M09,60
+Leisure and Hospitality,2006,M10,60.4
+Leisure and Hospitality,2006,M11,60.6
+Leisure and Hospitality,2006,M12,61.5
+Leisure and Hospitality,2007,M01,62.2
+Leisure and Hospitality,2007,M02,62.3
+Leisure and Hospitality,2007,M03,62.8
+Leisure and Hospitality,2007,M04,62.8
+Leisure and Hospitality,2007,M05,63.1
+Leisure and Hospitality,2007,M06,63.6
+Leisure and Hospitality,2007,M07,63.4
+Leisure and Hospitality,2007,M08,63.1
+Leisure and Hospitality,2007,M09,63.6
+Leisure and Hospitality,2007,M10,63.7
+Leisure and Hospitality,2007,M11,64.2
+Leisure and Hospitality,2007,M12,64.3
+Leisure and Hospitality,2008,M01,64.1
+Leisure and Hospitality,2008,M02,64.3
+Leisure and Hospitality,2008,M03,64.2
+Leisure and Hospitality,2008,M04,63.8
+Leisure and Hospitality,2008,M05,64
+Leisure and Hospitality,2008,M06,63.8
+Leisure and Hospitality,2008,M07,63.8
+Leisure and Hospitality,2008,M08,63.4
+Leisure and Hospitality,2008,M09,63.2
+Leisure and Hospitality,2008,M10,61.9
+Leisure and Hospitality,2008,M11,61.4
+Leisure and Hospitality,2008,M12,60.2
+Leisure and Hospitality,2009,M01,60.3
+Leisure and Hospitality,2009,M02,60
+Leisure and Hospitality,2009,M03,59.1
+Leisure and Hospitality,2009,M04,58.3
+Leisure and Hospitality,2009,M05,58.8
+Leisure and Hospitality,2009,M06,58.6
+Leisure and Hospitality,2009,M07,58.6
+Leisure and Hospitality,2009,M08,58.1
+Leisure and Hospitality,2009,M09,57.9
+Leisure and Hospitality,2009,M10,58.1
+Leisure and Hospitality,2009,M11,57.9
+Leisure and Hospitality,2009,M12,58
+Leisure and Hospitality,2010,M01,57.9
+Leisure and Hospitality,2010,M02,57.5
+Leisure and Hospitality,2010,M03,57.4
+Leisure and Hospitality,2010,M04,57.7
+Leisure and Hospitality,2010,M05,57.8
+Leisure and Hospitality,2010,M06,57.8
+Leisure and Hospitality,2010,M07,57.7
+Leisure and Hospitality,2010,M08,58
+Leisure and Hospitality,2010,M09,58.1
+Leisure and Hospitality,2010,M10,58.5
+Leisure and Hospitality,2010,M11,58.4
+Leisure and Hospitality,2010,M12,58.3
+Leisure and Hospitality,2011,M01,58.5
+Leisure and Hospitality,2011,M02,58.3
+Leisure and Hospitality,2011,M03,58.2
+Leisure and Hospitality,2011,M04,59.5
+Leisure and Hospitality,2011,M05,58.6
+Leisure and Hospitality,2011,M06,59.2
+Leisure and Hospitality,2011,M07,59.7
+Leisure and Hospitality,2011,M08,59.8
+Leisure and Hospitality,2011,M09,59.9
+Leisure and Hospitality,2011,M10,59.8
+Leisure and Hospitality,2011,M11,60.2
+Leisure and Hospitality,2011,M12,60
+Leisure and Hospitality,2012,M01,60.1
+Leisure and Hospitality,2012,M02,60.8
+Leisure and Hospitality,2012,M03,60.8
+Leisure and Hospitality,2012,M04,60.8
+Leisure and Hospitality,2012,M05,61.1
+Leisure and Hospitality,2012,M06,60.7
+Leisure and Hospitality,2012,M07,61
+Leisure and Hospitality,2012,M08,61.4
+Leisure and Hospitality,2012,M09,62
+Leisure and Hospitality,2012,M10,61.9
+Leisure and Hospitality,2012,M11,62.1
+Leisure and Hospitality,2012,M12,62.4
+Leisure and Hospitality,2013,M01,62.8
+Leisure and Hospitality,2013,M02,62.7
+Leisure and Hospitality,2013,M03,62.8
+Leisure and Hospitality,2013,M04,63.4
+Leisure and Hospitality,2013,M05,63.3
+Leisure and Hospitality,2013,M06,63.4
+Leisure and Hospitality,2013,M07,63.5
+Leisure and Hospitality,2013,M08,63
+Leisure and Hospitality,2013,M09,63.5
+Leisure and Hospitality,2013,M10,64.8
+Leisure and Hospitality,2013,M11,64.5
+Leisure and Hospitality,2013,M12,64.3
+Leisure and Hospitality,2014,M01,64.7
+Leisure and Hospitality,2014,M02,65.1
+Leisure and Hospitality,2014,M03,65.4
+Leisure and Hospitality,2014,M04,65.4
+Leisure and Hospitality,2014,M05,65.8
+Leisure and Hospitality,2014,M06,66.4
+Leisure and Hospitality,2014,M07,66.2
+Leisure and Hospitality,2014,M08,66.3
+Leisure and Hospitality,2014,M09,65.7
+Leisure and Hospitality,2014,M10,66.4
+Leisure and Hospitality,2014,M11,66.4
+Leisure and Hospitality,2014,M12,66.6
+Leisure and Hospitality,2015,M01,67
+Leisure and Hospitality,2015,M02,66.9
+Leisure and Hospitality,2015,M03,67.5
+Leisure and Hospitality,2015,M04,67
+Leisure and Hospitality,2015,M05,67.9
+Leisure and Hospitality,2015,M06,68
+Leisure and Hospitality,2015,M07,68.6
+Leisure and Hospitality,2015,M08,68.8
+Leisure and Hospitality,2015,M09,69.5
+Leisure and Hospitality,2015,M10,69.6
+Leisure and Hospitality,2015,M11,69.7
+Leisure and Hospitality,2015,M12,70.5
+Leisure and Hospitality,2016,M01,71
+Leisure and Hospitality,2016,M02,71.5
+Leisure and Hospitality,2016,M03,71.5
+Leisure and Hospitality,2016,M04,71.4
+Leisure and Hospitality,2016,M05,71.4
+Leisure and Hospitality,2016,M06,72
+Leisure and Hospitality,2016,M07,72.5
+Leisure and Hospitality,2016,M08,72.8
+Leisure and Hospitality,2016,M09,72.9
+Leisure and Hospitality,2016,M10,73.4
+Leisure and Hospitality,2016,M11,73.7
+Leisure and Hospitality,2016,M12,73.9
+Leisure and Hospitality,2017,M01,73.7
+Leisure and Hospitality,2017,M02,74.3
+Leisure and Hospitality,2017,M03,74.8
+Leisure and Hospitality,2017,M04,74.7
+Leisure and Hospitality,2017,M05,75
+Leisure and Hospitality,2017,M06,75.6
+Leisure and Hospitality,2017,M07,75.4
+Leisure and Hospitality,2017,M08,75.9
+Leisure and Hospitality,2017,M09,76.2
+Leisure and Hospitality,2017,M10,76.2
+Leisure and Hospitality,2017,M11,76.6
+Leisure and Hospitality,2017,M12,77
+Leisure and Hospitality,2018,M01,77.6
+Leisure and Hospitality,2018,M02,77.8
+Leisure and Hospitality,2018,M03,78.3
+Leisure and Hospitality,2018,M04,78.8
+Leisure and Hospitality,2018,M05,79.1
+Leisure and Hospitality,2018,M06,79.6
+Leisure and Hospitality,2018,M07,79.4
+Leisure and Hospitality,2018,M08,79.2
+Leisure and Hospitality,2018,M09,80
+Leisure and Hospitality,2018,M10,80.5
+Leisure and Hospitality,2018,M11,80.7
+Leisure and Hospitality,2018,M12,81.6
+Leisure and Hospitality,2019,M01,81.7
+Leisure and Hospitality,2019,M02,81.9
+Leisure and Hospitality,2019,M03,82.1
+Leisure and Hospitality,2019,M04,82.4
+Leisure and Hospitality,2019,M05,82.7
+Leisure and Hospitality,2019,M06,83
+Leisure and Hospitality,2019,M07,83.4
+Leisure and Hospitality,2019,M08,83.5
+Leisure and Hospitality,2019,M09,83.4
+Leisure and Hospitality,2019,M10,84.2
+Leisure and Hospitality,2019,M11,84.3
+Leisure and Hospitality,2019,M12,84.6
+Leisure and Hospitality,2020,M01,84.7
+Leisure and Hospitality,2020,M02,84.7
+Leisure and Hospitality,2020,M03,84
+Leisure and Hospitality,2020,M04,50.9
+Leisure and Hospitality,2020,M05,62.1
+Leisure and Hospitality,2020,M06,72.6
+Leisure and Hospitality,2020,M07,74.3
+Leisure and Hospitality,2020,M08,76
+Leisure and Hospitality,2020,M09,77.8
+Leisure and Hospitality,2020,M10,78.8
+Leisure and Hospitality,2020,M11,78.7
+Leisure and Hospitality,2020,M12,78.9
+Manufacturing,2000,M01,69.9
+Manufacturing,2000,M02,70
+Manufacturing,2000,M03,70.1
+Manufacturing,2000,M04,70.1
+Manufacturing,2000,M05,70
+Manufacturing,2000,M06,70.1
+Manufacturing,2000,M07,70.2
+Manufacturing,2000,M08,70.2
+Manufacturing,2000,M09,70.2
+Manufacturing,2000,M10,70.4
+Manufacturing,2000,M11,71.2
+Manufacturing,2000,M12,71.3
+Manufacturing,2001,M01,71.1
+Manufacturing,2001,M02,71.2
+Manufacturing,2001,M03,70.9
+Manufacturing,2001,M04,70.3
+Manufacturing,2001,M05,70
+Manufacturing,2001,M06,69.6
+Manufacturing,2001,M07,69
+Manufacturing,2001,M08,68.7
+Manufacturing,2001,M09,68.2
+Manufacturing,2001,M10,67.1
+Manufacturing,2001,M11,65.8
+Manufacturing,2001,M12,65.9
+Manufacturing,2002,M01,65.6
+Manufacturing,2002,M02,65.1
+Manufacturing,2002,M03,65.1
+Manufacturing,2002,M04,65.4
+Manufacturing,2002,M05,65.4
+Manufacturing,2002,M06,65.6
+Manufacturing,2002,M07,65.6
+Manufacturing,2002,M08,65.6
+Manufacturing,2002,M09,65.7
+Manufacturing,2002,M10,65.4
+Manufacturing,2002,M11,65.5
+Manufacturing,2002,M12,65.4
+Manufacturing,2003,M01,64.9
+Manufacturing,2003,M02,64.4
+Manufacturing,2003,M03,63
+Manufacturing,2003,M04,63
+Manufacturing,2003,M05,62.4
+Manufacturing,2003,M06,62.2
+Manufacturing,2003,M07,61.4
+Manufacturing,2003,M08,61
+Manufacturing,2003,M09,61.4
+Manufacturing,2003,M10,61.7
+Manufacturing,2003,M11,61.6
+Manufacturing,2003,M12,61.6
+Manufacturing,2004,M01,61.8
+Manufacturing,2004,M02,61.7
+Manufacturing,2004,M03,61.8
+Manufacturing,2004,M04,62.3
+Manufacturing,2004,M05,62.1
+Manufacturing,2004,M06,62.4
+Manufacturing,2004,M07,62.2
+Manufacturing,2004,M08,62.4
+Manufacturing,2004,M09,62.2
+Manufacturing,2004,M10,62.6
+Manufacturing,2004,M11,62.8
+Manufacturing,2004,M12,62.8
+Manufacturing,2005,M01,62.5
+Manufacturing,2005,M02,62.8
+Manufacturing,2005,M03,63
+Manufacturing,2005,M04,62.9
+Manufacturing,2005,M05,63.1
+Manufacturing,2005,M06,62.8
+Manufacturing,2005,M07,63.3
+Manufacturing,2005,M08,63.7
+Manufacturing,2005,M09,64.1
+Manufacturing,2005,M10,64.5
+Manufacturing,2005,M11,64.5
+Manufacturing,2005,M12,65.6
+Manufacturing,2006,M01,65.3
+Manufacturing,2006,M02,65.5
+Manufacturing,2006,M03,65.8
+Manufacturing,2006,M04,66.1
+Manufacturing,2006,M05,66
+Manufacturing,2006,M06,66.2
+Manufacturing,2006,M07,66.6
+Manufacturing,2006,M08,66.5
+Manufacturing,2006,M09,66.8
+Manufacturing,2006,M10,66.3
+Manufacturing,2006,M11,66.6
+Manufacturing,2006,M12,66.9
+Manufacturing,2007,M01,67
+Manufacturing,2007,M02,67.3
+Manufacturing,2007,M03,67.2
+Manufacturing,2007,M04,67.2
+Manufacturing,2007,M05,67.3
+Manufacturing,2007,M06,67.2
+Manufacturing,2007,M07,66.7
+Manufacturing,2007,M08,65.6
+Manufacturing,2007,M09,65.6
+Manufacturing,2007,M10,65.1
+Manufacturing,2007,M11,65.6
+Manufacturing,2007,M12,65.5
+Manufacturing,2008,M01,65.6
+Manufacturing,2008,M02,65.3
+Manufacturing,2008,M03,65.1
+Manufacturing,2008,M04,64.8
+Manufacturing,2008,M05,64.3
+Manufacturing,2008,M06,63.7
+Manufacturing,2008,M07,63.4
+Manufacturing,2008,M08,62.8
+Manufacturing,2008,M09,62.6
+Manufacturing,2008,M10,61.6
+Manufacturing,2008,M11,60.4
+Manufacturing,2008,M12,59.7
+Manufacturing,2009,M01,58.3
+Manufacturing,2009,M02,57.1
+Manufacturing,2009,M03,56.5
+Manufacturing,2009,M04,55.4
+Manufacturing,2009,M05,55.1
+Manufacturing,2009,M06,54.8
+Manufacturing,2009,M07,54.6
+Manufacturing,2009,M08,54.5
+Manufacturing,2009,M09,54.4
+Manufacturing,2009,M10,54.2
+Manufacturing,2009,M11,54.1
+Manufacturing,2009,M12,53.8
+Manufacturing,2010,M01,53.8
+Manufacturing,2010,M02,53.7
+Manufacturing,2010,M03,53.4
+Manufacturing,2010,M04,53.6
+Manufacturing,2010,M05,53.5
+Manufacturing,2010,M06,53.6
+Manufacturing,2010,M07,53.7
+Manufacturing,2010,M08,54.3
+Manufacturing,2010,M09,54.1
+Manufacturing,2010,M10,54.7
+Manufacturing,2010,M11,54.8
+Manufacturing,2010,M12,54.5
+Manufacturing,2011,M01,54.9
+Manufacturing,2011,M02,55.3
+Manufacturing,2011,M03,55.4
+Manufacturing,2011,M04,55.5
+Manufacturing,2011,M05,55.7
+Manufacturing,2011,M06,55.6
+Manufacturing,2011,M07,55.4
+Manufacturing,2011,M08,55.9
+Manufacturing,2011,M09,56.1
+Manufacturing,2011,M10,56.4
+Manufacturing,2011,M11,56.4
+Manufacturing,2011,M12,56.8
+Manufacturing,2012,M01,56.8
+Manufacturing,2012,M02,57
+Manufacturing,2012,M03,57.3
+Manufacturing,2012,M04,57.5
+Manufacturing,2012,M05,57.8
+Manufacturing,2012,M06,58.2
+Manufacturing,2012,M07,58.2
+Manufacturing,2012,M08,58.3
+Manufacturing,2012,M09,58.3
+Manufacturing,2012,M10,58.8
+Manufacturing,2012,M11,59.5
+Manufacturing,2012,M12,59.4
+Manufacturing,2013,M01,59.9
+Manufacturing,2013,M02,60.1
+Manufacturing,2013,M03,60.5
+Manufacturing,2013,M04,60.5
+Manufacturing,2013,M05,60.8
+Manufacturing,2013,M06,60.8
+Manufacturing,2013,M07,60.9
+Manufacturing,2013,M08,60.9
+Manufacturing,2013,M09,60.8
+Manufacturing,2013,M10,60.8
+Manufacturing,2013,M11,61
+Manufacturing,2013,M12,61.2
+Manufacturing,2014,M01,61.1
+Manufacturing,2014,M02,61.2
+Manufacturing,2014,M03,61.3
+Manufacturing,2014,M04,61.3
+Manufacturing,2014,M05,61.2
+Manufacturing,2014,M06,61.3
+Manufacturing,2014,M07,61.6
+Manufacturing,2014,M08,61.2
+Manufacturing,2014,M09,61.6
+Manufacturing,2014,M10,61.8
+Manufacturing,2014,M11,61.8
+Manufacturing,2014,M12,62.1
+Manufacturing,2015,M01,62.1
+Manufacturing,2015,M02,62.2
+Manufacturing,2015,M03,62.3
+Manufacturing,2015,M04,62.7
+Manufacturing,2015,M05,62.9
+Manufacturing,2015,M06,63.2
+Manufacturing,2015,M07,63.3
+Manufacturing,2015,M08,63.7
+Manufacturing,2015,M09,64.1
+Manufacturing,2015,M10,64.5
+Manufacturing,2015,M11,64.8
+Manufacturing,2015,M12,64.4
+Manufacturing,2016,M01,64.9
+Manufacturing,2016,M02,65.1
+Manufacturing,2016,M03,65.4
+Manufacturing,2016,M04,65.4
+Manufacturing,2016,M05,65.2
+Manufacturing,2016,M06,65.2
+Manufacturing,2016,M07,65.8
+Manufacturing,2016,M08,65.9
+Manufacturing,2016,M09,65.7
+Manufacturing,2016,M10,64.9
+Manufacturing,2016,M11,65.2
+Manufacturing,2016,M12,65.7
+Manufacturing,2017,M01,66.3
+Manufacturing,2017,M02,66.5
+Manufacturing,2017,M03,66.8
+Manufacturing,2017,M04,67
+Manufacturing,2017,M05,67.1
+Manufacturing,2017,M06,67.6
+Manufacturing,2017,M07,67.5
+Manufacturing,2017,M08,68.2
+Manufacturing,2017,M09,68.3
+Manufacturing,2017,M10,68.4
+Manufacturing,2017,M11,68.6
+Manufacturing,2017,M12,68.7
+Manufacturing,2018,M01,69
+Manufacturing,2018,M02,69.1
+Manufacturing,2018,M03,69.2
+Manufacturing,2018,M04,69.3
+Manufacturing,2018,M05,69.5
+Manufacturing,2018,M06,69.5
+Manufacturing,2018,M07,69.8
+Manufacturing,2018,M08,69.8
+Manufacturing,2018,M09,70
+Manufacturing,2018,M10,69.9
+Manufacturing,2018,M11,70.1
+Manufacturing,2018,M12,70.2
+Manufacturing,2019,M01,70.1
+Manufacturing,2019,M02,70.1
+Manufacturing,2019,M03,70.2
+Manufacturing,2019,M04,70.2
+Manufacturing,2019,M05,70.1
+Manufacturing,2019,M06,70.3
+Manufacturing,2019,M07,70.1
+Manufacturing,2019,M08,70.3
+Manufacturing,2019,M09,70.2
+Manufacturing,2019,M10,70
+Manufacturing,2019,M11,70.3
+Manufacturing,2019,M12,70.1
+Manufacturing,2020,M01,70
+Manufacturing,2020,M02,70.3
+Manufacturing,2020,M03,70.2
+Manufacturing,2020,M04,66.7
+Manufacturing,2020,M05,68
+Manufacturing,2020,M06,68.6
+Manufacturing,2020,M07,68.9
+Manufacturing,2020,M08,69.5
+Manufacturing,2020,M09,70
+Manufacturing,2020,M10,70.4
+Manufacturing,2020,M11,71
+Manufacturing,2020,M12,71.4
+Natural Resources and Logging,2000,M01,4.9
+Natural Resources and Logging,2000,M02,4.8
+Natural Resources and Logging,2000,M03,4.7
+Natural Resources and Logging,2000,M04,4.9
+Natural Resources and Logging,2000,M05,4.8
+Natural Resources and Logging,2000,M06,4.7
+Natural Resources and Logging,2000,M07,4.6
+Natural Resources and Logging,2000,M08,4.5
+Natural Resources and Logging,2000,M09,4.6
+Natural Resources and Logging,2000,M10,4.5
+Natural Resources and Logging,2000,M11,4.5
+Natural Resources and Logging,2000,M12,4.5
+Natural Resources and Logging,2001,M01,4.4
+Natural Resources and Logging,2001,M02,4.4
+Natural Resources and Logging,2001,M03,4.3
+Natural Resources and Logging,2001,M04,4.1
+Natural Resources and Logging,2001,M05,3.8
+Natural Resources and Logging,2001,M06,4
+Natural Resources and Logging,2001,M07,4.1
+Natural Resources and Logging,2001,M08,4.1
+Natural Resources and Logging,2001,M09,4
+Natural Resources and Logging,2001,M10,3.9
+Natural Resources and Logging,2001,M11,3.8
+Natural Resources and Logging,2001,M12,3.9
+Natural Resources and Logging,2002,M01,3.9
+Natural Resources and Logging,2002,M02,3.9
+Natural Resources and Logging,2002,M03,3.8
+Natural Resources and Logging,2002,M04,3.6
+Natural Resources and Logging,2002,M05,3.5
+Natural Resources and Logging,2002,M06,3.9
+Natural Resources and Logging,2002,M07,3.8
+Natural Resources and Logging,2002,M08,3.7
+Natural Resources and Logging,2002,M09,3.8
+Natural Resources and Logging,2002,M10,3.8
+Natural Resources and Logging,2002,M11,3.8
+Natural Resources and Logging,2002,M12,3.7
+Natural Resources and Logging,2003,M01,3.7
+Natural Resources and Logging,2003,M02,3.5
+Natural Resources and Logging,2003,M03,3.5
+Natural Resources and Logging,2003,M04,3.5
+Natural Resources and Logging,2003,M05,3.5
+Natural Resources and Logging,2003,M06,3.6
+Natural Resources and Logging,2003,M07,3.6
+Natural Resources and Logging,2003,M08,3.7
+Natural Resources and Logging,2003,M09,3.7
+Natural Resources and Logging,2003,M10,3.7
+Natural Resources and Logging,2003,M11,3.7
+Natural Resources and Logging,2003,M12,3.6
+Natural Resources and Logging,2004,M01,3.8
+Natural Resources and Logging,2004,M02,3.8
+Natural Resources and Logging,2004,M03,3.8
+Natural Resources and Logging,2004,M04,3.9
+Natural Resources and Logging,2004,M05,4
+Natural Resources and Logging,2004,M06,4
+Natural Resources and Logging,2004,M07,4
+Natural Resources and Logging,2004,M08,4
+Natural Resources and Logging,2004,M09,4
+Natural Resources and Logging,2004,M10,4
+Natural Resources and Logging,2004,M11,4
+Natural Resources and Logging,2004,M12,4
+Natural Resources and Logging,2005,M01,4.1
+Natural Resources and Logging,2005,M02,4
+Natural Resources and Logging,2005,M03,4.2
+Natural Resources and Logging,2005,M04,4.2
+Natural Resources and Logging,2005,M05,4.1
+Natural Resources and Logging,2005,M06,4
+Natural Resources and Logging,2005,M07,4
+Natural Resources and Logging,2005,M08,4.1
+Natural Resources and Logging,2005,M09,4.1
+Natural Resources and Logging,2005,M10,4.2
+Natural Resources and Logging,2005,M11,4.1
+Natural Resources and Logging,2005,M12,4.2
+Natural Resources and Logging,2006,M01,4.1
+Natural Resources and Logging,2006,M02,4.1
+Natural Resources and Logging,2006,M03,4.4
+Natural Resources and Logging,2006,M04,4.4
+Natural Resources and Logging,2006,M05,4.3
+Natural Resources and Logging,2006,M06,4.3
+Natural Resources and Logging,2006,M07,4.2
+Natural Resources and Logging,2006,M08,4.1
+Natural Resources and Logging,2006,M09,4.2
+Natural Resources and Logging,2006,M10,4.1
+Natural Resources and Logging,2006,M11,4.1
+Natural Resources and Logging,2006,M12,4.3
+Natural Resources and Logging,2007,M01,4.3
+Natural Resources and Logging,2007,M02,4.4
+Natural Resources and Logging,2007,M03,4.5
+Natural Resources and Logging,2007,M04,4.5
+Natural Resources and Logging,2007,M05,4.6
+Natural Resources and Logging,2007,M06,4.5
+Natural Resources and Logging,2007,M07,4.4
+Natural Resources and Logging,2007,M08,4.4
+Natural Resources and Logging,2007,M09,4.3
+Natural Resources and Logging,2007,M10,4.3
+Natural Resources and Logging,2007,M11,4.4
+Natural Resources and Logging,2007,M12,4.4
+Natural Resources and Logging,2008,M01,4.4
+Natural Resources and Logging,2008,M02,4.5
+Natural Resources and Logging,2008,M03,4.4
+Natural Resources and Logging,2008,M04,4.4
+Natural Resources and Logging,2008,M05,4.4
+Natural Resources and Logging,2008,M06,4.3
+Natural Resources and Logging,2008,M07,4.3
+Natural Resources and Logging,2008,M08,4.2
+Natural Resources and Logging,2008,M09,4.1
+Natural Resources and Logging,2008,M10,4
+Natural Resources and Logging,2008,M11,3.9
+Natural Resources and Logging,2008,M12,3.9
+Natural Resources and Logging,2009,M01,3.6
+Natural Resources and Logging,2009,M02,3.5
+Natural Resources and Logging,2009,M03,3.2
+Natural Resources and Logging,2009,M04,3
+Natural Resources and Logging,2009,M05,2.9
+Natural Resources and Logging,2009,M06,3.1
+Natural Resources and Logging,2009,M07,3.2
+Natural Resources and Logging,2009,M08,3.3
+Natural Resources and Logging,2009,M09,3.3
+Natural Resources and Logging,2009,M10,3.3
+Natural Resources and Logging,2009,M11,3.3
+Natural Resources and Logging,2009,M12,3.2
+Natural Resources and Logging,2010,M01,3.2
+Natural Resources and Logging,2010,M02,3.1
+Natural Resources and Logging,2010,M03,3.3
+Natural Resources and Logging,2010,M04,3.5
+Natural Resources and Logging,2010,M05,3.4
+Natural Resources and Logging,2010,M06,3.6
+Natural Resources and Logging,2010,M07,3.5
+Natural Resources and Logging,2010,M08,3.6
+Natural Resources and Logging,2010,M09,3.7
+Natural Resources and Logging,2010,M10,3.7
+Natural Resources and Logging,2010,M11,3.7
+Natural Resources and Logging,2010,M12,3.5
+Natural Resources and Logging,2011,M01,3.6
+Natural Resources and Logging,2011,M02,3.7
+Natural Resources and Logging,2011,M03,3.9
+Natural Resources and Logging,2011,M04,3.7
+Natural Resources and Logging,2011,M05,3.5
+Natural Resources and Logging,2011,M06,3.7
+Natural Resources and Logging,2011,M07,3.9
+Natural Resources and Logging,2011,M08,3.9
+Natural Resources and Logging,2011,M09,3.9
+Natural Resources and Logging,2011,M10,4
+Natural Resources and Logging,2011,M11,4.1
+Natural Resources and Logging,2011,M12,4.1
+Natural Resources and Logging,2012,M01,4.1
+Natural Resources and Logging,2012,M02,4.1
+Natural Resources and Logging,2012,M03,4
+Natural Resources and Logging,2012,M04,3.9
+Natural Resources and Logging,2012,M05,3.9
+Natural Resources and Logging,2012,M06,4.1
+Natural Resources and Logging,2012,M07,4
+Natural Resources and Logging,2012,M08,4
+Natural Resources and Logging,2012,M09,4
+Natural Resources and Logging,2012,M10,3.9
+Natural Resources and Logging,2012,M11,3.9
+Natural Resources and Logging,2012,M12,4
+Natural Resources and Logging,2013,M01,4
+Natural Resources and Logging,2013,M02,4
+Natural Resources and Logging,2013,M03,4.2
+Natural Resources and Logging,2013,M04,4.3
+Natural Resources and Logging,2013,M05,4.2
+Natural Resources and Logging,2013,M06,4
+Natural Resources and Logging,2013,M07,3.9
+Natural Resources and Logging,2013,M08,3.9
+Natural Resources and Logging,2013,M09,3.8
+Natural Resources and Logging,2013,M10,3.9
+Natural Resources and Logging,2013,M11,4
+Natural Resources and Logging,2013,M12,3.9
+Natural Resources and Logging,2014,M01,4
+Natural Resources and Logging,2014,M02,4.1
+Natural Resources and Logging,2014,M03,3.8
+Natural Resources and Logging,2014,M04,3.9
+Natural Resources and Logging,2014,M05,3.8
+Natural Resources and Logging,2014,M06,3.8
+Natural Resources and Logging,2014,M07,3.8
+Natural Resources and Logging,2014,M08,3.8
+Natural Resources and Logging,2014,M09,3.8
+Natural Resources and Logging,2014,M10,3.8
+Natural Resources and Logging,2014,M11,3.8
+Natural Resources and Logging,2014,M12,3.8
+Natural Resources and Logging,2015,M01,3.7
+Natural Resources and Logging,2015,M02,3.7
+Natural Resources and Logging,2015,M03,3.9
+Natural Resources and Logging,2015,M04,4
+Natural Resources and Logging,2015,M05,3.9
+Natural Resources and Logging,2015,M06,3.9
+Natural Resources and Logging,2015,M07,3.9
+Natural Resources and Logging,2015,M08,3.8
+Natural Resources and Logging,2015,M09,3.8
+Natural Resources and Logging,2015,M10,3.7
+Natural Resources and Logging,2015,M11,3.7
+Natural Resources and Logging,2015,M12,3.8
+Natural Resources and Logging,2016,M01,3.7
+Natural Resources and Logging,2016,M02,3.7
+Natural Resources and Logging,2016,M03,3.8
+Natural Resources and Logging,2016,M04,4.1
+Natural Resources and Logging,2016,M05,4
+Natural Resources and Logging,2016,M06,3.8
+Natural Resources and Logging,2016,M07,3.7
+Natural Resources and Logging,2016,M08,3.8
+Natural Resources and Logging,2016,M09,3.8
+Natural Resources and Logging,2016,M10,3.7
+Natural Resources and Logging,2016,M11,3.7
+Natural Resources and Logging,2016,M12,3.8
+Natural Resources and Logging,2017,M01,3.7
+Natural Resources and Logging,2017,M02,3.7
+Natural Resources and Logging,2017,M03,3.5
+Natural Resources and Logging,2017,M04,3.3
+Natural Resources and Logging,2017,M05,3.5
+Natural Resources and Logging,2017,M06,3.5
+Natural Resources and Logging,2017,M07,3.6
+Natural Resources and Logging,2017,M08,3.5
+Natural Resources and Logging,2017,M09,3.5
+Natural Resources and Logging,2017,M10,3.5
+Natural Resources and Logging,2017,M11,3.4
+Natural Resources and Logging,2017,M12,3.4
+Natural Resources and Logging,2018,M01,3.5
+Natural Resources and Logging,2018,M02,3.5
+Natural Resources and Logging,2018,M03,3.5
+Natural Resources and Logging,2018,M04,3.5
+Natural Resources and Logging,2018,M05,3.6
+Natural Resources and Logging,2018,M06,3.5
+Natural Resources and Logging,2018,M07,3.5
+Natural Resources and Logging,2018,M08,3.5
+Natural Resources and Logging,2018,M09,3.5
+Natural Resources and Logging,2018,M10,3.6
+Natural Resources and Logging,2018,M11,3.7
+Natural Resources and Logging,2018,M12,3.7
+Natural Resources and Logging,2019,M01,3.7
+Natural Resources and Logging,2019,M02,3.6
+Natural Resources and Logging,2019,M03,3.6
+Natural Resources and Logging,2019,M04,3.4
+Natural Resources and Logging,2019,M05,3.5
+Natural Resources and Logging,2019,M06,3.7
+Natural Resources and Logging,2019,M07,3.8
+Natural Resources and Logging,2019,M08,3.8
+Natural Resources and Logging,2019,M09,3.8
+Natural Resources and Logging,2019,M10,3.7
+Natural Resources and Logging,2019,M11,3.6
+Natural Resources and Logging,2019,M12,3.7
+Natural Resources and Logging,2020,M01,3.8
+Natural Resources and Logging,2020,M02,3.8
+Natural Resources and Logging,2020,M03,3.7
+Natural Resources and Logging,2020,M04,3.5
+Natural Resources and Logging,2020,M05,3.6
+Natural Resources and Logging,2020,M06,3.6
+Natural Resources and Logging,2020,M07,3.7
+Natural Resources and Logging,2020,M08,3.7
+Natural Resources and Logging,2020,M09,3.7
+Natural Resources and Logging,2020,M10,3.9
+Natural Resources and Logging,2020,M11,3.9
+Natural Resources and Logging,2020,M12,4
+Other Services,2000,M01,17.6
+Other Services,2000,M02,17.6
+Other Services,2000,M03,17.6
+Other Services,2000,M04,17.8
+Other Services,2000,M05,18
+Other Services,2000,M06,17.9
+Other Services,2000,M07,17.6
+Other Services,2000,M08,17.7
+Other Services,2000,M09,17.8
+Other Services,2000,M10,17.8
+Other Services,2000,M11,17.9
+Other Services,2000,M12,18.2
+Other Services,2001,M01,18.3
+Other Services,2001,M02,18.4
+Other Services,2001,M03,18.4
+Other Services,2001,M04,18.3
+Other Services,2001,M05,18.2
+Other Services,2001,M06,18.4
+Other Services,2001,M07,18
+Other Services,2001,M08,17.9
+Other Services,2001,M09,18
+Other Services,2001,M10,17.9
+Other Services,2001,M11,17.9
+Other Services,2001,M12,17.8
+Other Services,2002,M01,17.8
+Other Services,2002,M02,18
+Other Services,2002,M03,18.2
+Other Services,2002,M04,18
+Other Services,2002,M05,18
+Other Services,2002,M06,18
+Other Services,2002,M07,18.1
+Other Services,2002,M08,18.1
+Other Services,2002,M09,18
+Other Services,2002,M10,18.2
+Other Services,2002,M11,18.2
+Other Services,2002,M12,18.1
+Other Services,2003,M01,18.1
+Other Services,2003,M02,18
+Other Services,2003,M03,18.1
+Other Services,2003,M04,18.1
+Other Services,2003,M05,18.1
+Other Services,2003,M06,18.1
+Other Services,2003,M07,18
+Other Services,2003,M08,18.1
+Other Services,2003,M09,18.1
+Other Services,2003,M10,18.1
+Other Services,2003,M11,18.2
+Other Services,2003,M12,18.2
+Other Services,2004,M01,18.1
+Other Services,2004,M02,18
+Other Services,2004,M03,18.2
+Other Services,2004,M04,18.4
+Other Services,2004,M05,18.3
+Other Services,2004,M06,18.3
+Other Services,2004,M07,18.3
+Other Services,2004,M08,18.4
+Other Services,2004,M09,18.3
+Other Services,2004,M10,18.3
+Other Services,2004,M11,18.3
+Other Services,2004,M12,18.4
+Other Services,2005,M01,18.4
+Other Services,2005,M02,18.3
+Other Services,2005,M03,18.2
+Other Services,2005,M04,18.3
+Other Services,2005,M05,18.3
+Other Services,2005,M06,18.3
+Other Services,2005,M07,18.6
+Other Services,2005,M08,18.4
+Other Services,2005,M09,18.5
+Other Services,2005,M10,18.7
+Other Services,2005,M11,18.8
+Other Services,2005,M12,18.8
+Other Services,2006,M01,18.8
+Other Services,2006,M02,18.8
+Other Services,2006,M03,18.8
+Other Services,2006,M04,18.8
+Other Services,2006,M05,18.8
+Other Services,2006,M06,18.9
+Other Services,2006,M07,19.1
+Other Services,2006,M08,19.1
+Other Services,2006,M09,19.2
+Other Services,2006,M10,19.2
+Other Services,2006,M11,19.2
+Other Services,2006,M12,19.3
+Other Services,2007,M01,19.2
+Other Services,2007,M02,19.2
+Other Services,2007,M03,19.4
+Other Services,2007,M04,19.3
+Other Services,2007,M05,19.4
+Other Services,2007,M06,19.4
+Other Services,2007,M07,19.3
+Other Services,2007,M08,19.4
+Other Services,2007,M09,19.5
+Other Services,2007,M10,19.6
+Other Services,2007,M11,19.7
+Other Services,2007,M12,19.8
+Other Services,2008,M01,20
+Other Services,2008,M02,20.4
+Other Services,2008,M03,20.8
+Other Services,2008,M04,21.3
+Other Services,2008,M05,21.4
+Other Services,2008,M06,21.6
+Other Services,2008,M07,21.5
+Other Services,2008,M08,21.5
+Other Services,2008,M09,21.7
+Other Services,2008,M10,21.3
+Other Services,2008,M11,21.2
+Other Services,2008,M12,21.2
+Other Services,2009,M01,21.5
+Other Services,2009,M02,21.5
+Other Services,2009,M03,21.4
+Other Services,2009,M04,21.3
+Other Services,2009,M05,21.2
+Other Services,2009,M06,21.3
+Other Services,2009,M07,20.9
+Other Services,2009,M08,21.2
+Other Services,2009,M09,21.1
+Other Services,2009,M10,20.9
+Other Services,2009,M11,20.9
+Other Services,2009,M12,20.9
+Other Services,2010,M01,21.1
+Other Services,2010,M02,21.2
+Other Services,2010,M03,21.2
+Other Services,2010,M04,21
+Other Services,2010,M05,20.9
+Other Services,2010,M06,20.8
+Other Services,2010,M07,21
+Other Services,2010,M08,20.9
+Other Services,2010,M09,21
+Other Services,2010,M10,21.2
+Other Services,2010,M11,21.1
+Other Services,2010,M12,21.1
+Other Services,2011,M01,21
+Other Services,2011,M02,20.8
+Other Services,2011,M03,20.7
+Other Services,2011,M04,21.1
+Other Services,2011,M05,21.1
+Other Services,2011,M06,21
+Other Services,2011,M07,21.3
+Other Services,2011,M08,21.1
+Other Services,2011,M09,21.4
+Other Services,2011,M10,21.4
+Other Services,2011,M11,21.6
+Other Services,2011,M12,21.8
+Other Services,2012,M01,21.5
+Other Services,2012,M02,21.5
+Other Services,2012,M03,21.4
+Other Services,2012,M04,21.4
+Other Services,2012,M05,21.4
+Other Services,2012,M06,21.4
+Other Services,2012,M07,21.6
+Other Services,2012,M08,21.4
+Other Services,2012,M09,21.6
+Other Services,2012,M10,21.9
+Other Services,2012,M11,21.6
+Other Services,2012,M12,21.7
+Other Services,2013,M01,21.7
+Other Services,2013,M02,21.8
+Other Services,2013,M03,21.7
+Other Services,2013,M04,21.7
+Other Services,2013,M05,21.9
+Other Services,2013,M06,22
+Other Services,2013,M07,21.9
+Other Services,2013,M08,22.2
+Other Services,2013,M09,22.3
+Other Services,2013,M10,22.1
+Other Services,2013,M11,22.2
+Other Services,2013,M12,22.2
+Other Services,2014,M01,22.1
+Other Services,2014,M02,22.2
+Other Services,2014,M03,22.4
+Other Services,2014,M04,22.5
+Other Services,2014,M05,22.6
+Other Services,2014,M06,22.6
+Other Services,2014,M07,22.7
+Other Services,2014,M08,22.8
+Other Services,2014,M09,22.9
+Other Services,2014,M10,22.8
+Other Services,2014,M11,22.8
+Other Services,2014,M12,22.8
+Other Services,2015,M01,23.2
+Other Services,2015,M02,23.2
+Other Services,2015,M03,23.3
+Other Services,2015,M04,23.3
+Other Services,2015,M05,23.5
+Other Services,2015,M06,23.5
+Other Services,2015,M07,23.4
+Other Services,2015,M08,23.3
+Other Services,2015,M09,23.5
+Other Services,2015,M10,23.7
+Other Services,2015,M11,23.6
+Other Services,2015,M12,23.8
+Other Services,2016,M01,23.8
+Other Services,2016,M02,23.9
+Other Services,2016,M03,24
+Other Services,2016,M04,24
+Other Services,2016,M05,24.2
+Other Services,2016,M06,24.1
+Other Services,2016,M07,24.5
+Other Services,2016,M08,24.4
+Other Services,2016,M09,24.4
+Other Services,2016,M10,24.5
+Other Services,2016,M11,24.5
+Other Services,2016,M12,24.4
+Other Services,2017,M01,24.5
+Other Services,2017,M02,24.5
+Other Services,2017,M03,24.6
+Other Services,2017,M04,24.7
+Other Services,2017,M05,24.8
+Other Services,2017,M06,24.9
+Other Services,2017,M07,24.8
+Other Services,2017,M08,24.9
+Other Services,2017,M09,24.9
+Other Services,2017,M10,24.9
+Other Services,2017,M11,24.9
+Other Services,2017,M12,25
+Other Services,2018,M01,25.3
+Other Services,2018,M02,25.2
+Other Services,2018,M03,25.2
+Other Services,2018,M04,25.2
+Other Services,2018,M05,25.4
+Other Services,2018,M06,25.5
+Other Services,2018,M07,25.5
+Other Services,2018,M08,25.7
+Other Services,2018,M09,25.6
+Other Services,2018,M10,25.9
+Other Services,2018,M11,26
+Other Services,2018,M12,26.1
+Other Services,2019,M01,26.1
+Other Services,2019,M02,26.3
+Other Services,2019,M03,26.3
+Other Services,2019,M04,26.3
+Other Services,2019,M05,26.5
+Other Services,2019,M06,26.7
+Other Services,2019,M07,26.5
+Other Services,2019,M08,26.6
+Other Services,2019,M09,26.7
+Other Services,2019,M10,26.7
+Other Services,2019,M11,26.9
+Other Services,2019,M12,26.9
+Other Services,2020,M01,26.9
+Other Services,2020,M02,26.9
+Other Services,2020,M03,26.9
+Other Services,2020,M04,22.4
+Other Services,2020,M05,23.7
+Other Services,2020,M06,24.8
+Other Services,2020,M07,25
+Other Services,2020,M08,25.2
+Other Services,2020,M09,25.2
+Other Services,2020,M10,25.5
+Other Services,2020,M11,25.5
+Other Services,2020,M12,25.5
+Private Service Providing,2000,M01,332.8
+Private Service Providing,2000,M02,333.9
+Private Service Providing,2000,M03,335.1
+Private Service Providing,2000,M04,337.6
+Private Service Providing,2000,M05,337.7
+Private Service Providing,2000,M06,339.1
+Private Service Providing,2000,M07,340.8
+Private Service Providing,2000,M08,343.2
+Private Service Providing,2000,M09,344.5
+Private Service Providing,2000,M10,344.1
+Private Service Providing,2000,M11,345.1
+Private Service Providing,2000,M12,345.2
+Private Service Providing,2001,M01,346.6
+Private Service Providing,2001,M02,346.7
+Private Service Providing,2001,M03,347.9
+Private Service Providing,2001,M04,347.9
+Private Service Providing,2001,M05,347.4
+Private Service Providing,2001,M06,347.9
+Private Service Providing,2001,M07,346.7
+Private Service Providing,2001,M08,347.7
+Private Service Providing,2001,M09,346.7
+Private Service Providing,2001,M10,345.8
+Private Service Providing,2001,M11,346.5
+Private Service Providing,2001,M12,346.7
+Private Service Providing,2002,M01,347.1
+Private Service Providing,2002,M02,347.6
+Private Service Providing,2002,M03,347.2
+Private Service Providing,2002,M04,350.3
+Private Service Providing,2002,M05,350.4
+Private Service Providing,2002,M06,350.9
+Private Service Providing,2002,M07,351.7
+Private Service Providing,2002,M08,351.6
+Private Service Providing,2002,M09,352
+Private Service Providing,2002,M10,354.7
+Private Service Providing,2002,M11,354.2
+Private Service Providing,2002,M12,353.9
+Private Service Providing,2003,M01,355.8
+Private Service Providing,2003,M02,355.1
+Private Service Providing,2003,M03,355.6
+Private Service Providing,2003,M04,355.3
+Private Service Providing,2003,M05,355
+Private Service Providing,2003,M06,355.8
+Private Service Providing,2003,M07,355.7
+Private Service Providing,2003,M08,357.1
+Private Service Providing,2003,M09,357.5
+Private Service Providing,2003,M10,358.1
+Private Service Providing,2003,M11,359.2
+Private Service Providing,2003,M12,360.2
+Private Service Providing,2004,M01,360.7
+Private Service Providing,2004,M02,361.8
+Private Service Providing,2004,M03,363.7
+Private Service Providing,2004,M04,365.2
+Private Service Providing,2004,M05,366.8
+Private Service Providing,2004,M06,369.3
+Private Service Providing,2004,M07,369.1
+Private Service Providing,2004,M08,369.4
+Private Service Providing,2004,M09,369.7
+Private Service Providing,2004,M10,372.3
+Private Service Providing,2004,M11,373.3
+Private Service Providing,2004,M12,374.2
+Private Service Providing,2005,M01,376.9
+Private Service Providing,2005,M02,377.7
+Private Service Providing,2005,M03,378.2
+Private Service Providing,2005,M04,380.3
+Private Service Providing,2005,M05,380.6
+Private Service Providing,2005,M06,381.2
+Private Service Providing,2005,M07,384.6
+Private Service Providing,2005,M08,385.6
+Private Service Providing,2005,M09,387.3
+Private Service Providing,2005,M10,387.2
+Private Service Providing,2005,M11,389.2
+Private Service Providing,2005,M12,390.9
+Private Service Providing,2006,M01,392.1
+Private Service Providing,2006,M02,393.6
+Private Service Providing,2006,M03,395.2
+Private Service Providing,2006,M04,396.9
+Private Service Providing,2006,M05,397.7
+Private Service Providing,2006,M06,398.8
+Private Service Providing,2006,M07,400.2
+Private Service Providing,2006,M08,402.5
+Private Service Providing,2006,M09,403.6
+Private Service Providing,2006,M10,403.8
+Private Service Providing,2006,M11,405.4
+Private Service Providing,2006,M12,407.2
+Private Service Providing,2007,M01,408.5
+Private Service Providing,2007,M02,410
+Private Service Providing,2007,M03,412.2
+Private Service Providing,2007,M04,413
+Private Service Providing,2007,M05,414.3
+Private Service Providing,2007,M06,416.3
+Private Service Providing,2007,M07,415.2
+Private Service Providing,2007,M08,416.1
+Private Service Providing,2007,M09,416
+Private Service Providing,2007,M10,417.9
+Private Service Providing,2007,M11,419.9
+Private Service Providing,2007,M12,419.7
+Private Service Providing,2008,M01,416.8
+Private Service Providing,2008,M02,418.8
+Private Service Providing,2008,M03,419.4
+Private Service Providing,2008,M04,419.9
+Private Service Providing,2008,M05,420.5
+Private Service Providing,2008,M06,420
+Private Service Providing,2008,M07,420.4
+Private Service Providing,2008,M08,418.6
+Private Service Providing,2008,M09,417
+Private Service Providing,2008,M10,413.5
+Private Service Providing,2008,M11,409.6
+Private Service Providing,2008,M12,407.6
+Private Service Providing,2009,M01,404.3
+Private Service Providing,2009,M02,403.6
+Private Service Providing,2009,M03,399.8
+Private Service Providing,2009,M04,396.7
+Private Service Providing,2009,M05,396.7
+Private Service Providing,2009,M06,396.5
+Private Service Providing,2009,M07,394.6
+Private Service Providing,2009,M08,393.6
+Private Service Providing,2009,M09,394.5
+Private Service Providing,2009,M10,395.6
+Private Service Providing,2009,M11,394.7
+Private Service Providing,2009,M12,395
+Private Service Providing,2010,M01,392.4
+Private Service Providing,2010,M02,393.6
+Private Service Providing,2010,M03,394.2
+Private Service Providing,2010,M04,395
+Private Service Providing,2010,M05,395.5
+Private Service Providing,2010,M06,394.6
+Private Service Providing,2010,M07,395.9
+Private Service Providing,2010,M08,395.8
+Private Service Providing,2010,M09,395
+Private Service Providing,2010,M10,399.3
+Private Service Providing,2010,M11,399.2
+Private Service Providing,2010,M12,399.3
+Private Service Providing,2011,M01,400.1
+Private Service Providing,2011,M02,398.9
+Private Service Providing,2011,M03,398.4
+Private Service Providing,2011,M04,401.3
+Private Service Providing,2011,M05,401
+Private Service Providing,2011,M06,402
+Private Service Providing,2011,M07,404
+Private Service Providing,2011,M08,404.6
+Private Service Providing,2011,M09,406.3
+Private Service Providing,2011,M10,406.3
+Private Service Providing,2011,M11,407.1
+Private Service Providing,2011,M12,407.9
+Private Service Providing,2012,M01,406.4
+Private Service Providing,2012,M02,407.3
+Private Service Providing,2012,M03,408.3
+Private Service Providing,2012,M04,408.3
+Private Service Providing,2012,M05,409.6
+Private Service Providing,2012,M06,410.5
+Private Service Providing,2012,M07,410.7
+Private Service Providing,2012,M08,412
+Private Service Providing,2012,M09,414.5
+Private Service Providing,2012,M10,414.8
+Private Service Providing,2012,M11,415.9
+Private Service Providing,2012,M12,415.6
+Private Service Providing,2013,M01,415.3
+Private Service Providing,2013,M02,416.9
+Private Service Providing,2013,M03,417.9
+Private Service Providing,2013,M04,419
+Private Service Providing,2013,M05,420.5
+Private Service Providing,2013,M06,421.3
+Private Service Providing,2013,M07,421.6
+Private Service Providing,2013,M08,422.8
+Private Service Providing,2013,M09,422.7
+Private Service Providing,2013,M10,426.9
+Private Service Providing,2013,M11,427.2
+Private Service Providing,2013,M12,428.4
+Private Service Providing,2014,M01,429
+Private Service Providing,2014,M02,431.2
+Private Service Providing,2014,M03,432.3
+Private Service Providing,2014,M04,433.9
+Private Service Providing,2014,M05,434.2
+Private Service Providing,2014,M06,434.9
+Private Service Providing,2014,M07,434.6
+Private Service Providing,2014,M08,435.3
+Private Service Providing,2014,M09,435.1
+Private Service Providing,2014,M10,437.1
+Private Service Providing,2014,M11,437.7
+Private Service Providing,2014,M12,439.1
+Private Service Providing,2015,M01,440.7
+Private Service Providing,2015,M02,441.2
+Private Service Providing,2015,M03,442.9
+Private Service Providing,2015,M04,443.1
+Private Service Providing,2015,M05,444.9
+Private Service Providing,2015,M06,446.3
+Private Service Providing,2015,M07,448
+Private Service Providing,2015,M08,448.5
+Private Service Providing,2015,M09,451
+Private Service Providing,2015,M10,451.4
+Private Service Providing,2015,M11,452.5
+Private Service Providing,2015,M12,454.4
+Private Service Providing,2016,M01,454.5
+Private Service Providing,2016,M02,456.8
+Private Service Providing,2016,M03,458.2
+Private Service Providing,2016,M04,458.8
+Private Service Providing,2016,M05,459.4
+Private Service Providing,2016,M06,460.6
+Private Service Providing,2016,M07,463.3
+Private Service Providing,2016,M08,464.4
+Private Service Providing,2016,M09,466.3
+Private Service Providing,2016,M10,467.4
+Private Service Providing,2016,M11,469.1
+Private Service Providing,2016,M12,469.4
+Private Service Providing,2017,M01,470.3
+Private Service Providing,2017,M02,471.4
+Private Service Providing,2017,M03,473.7
+Private Service Providing,2017,M04,472.6
+Private Service Providing,2017,M05,474.3
+Private Service Providing,2017,M06,475.9
+Private Service Providing,2017,M07,475.3
+Private Service Providing,2017,M08,477
+Private Service Providing,2017,M09,478.7
+Private Service Providing,2017,M10,478.2
+Private Service Providing,2017,M11,479.2
+Private Service Providing,2017,M12,480.8
+Private Service Providing,2018,M01,483.2
+Private Service Providing,2018,M02,485.4
+Private Service Providing,2018,M03,486.3
+Private Service Providing,2018,M04,487.9
+Private Service Providing,2018,M05,489.5
+Private Service Providing,2018,M06,491.8
+Private Service Providing,2018,M07,492.4
+Private Service Providing,2018,M08,493.4
+Private Service Providing,2018,M09,493.2
+Private Service Providing,2018,M10,496.1
+Private Service Providing,2018,M11,496.7
+Private Service Providing,2018,M12,498.3
+Private Service Providing,2019,M01,499.7
+Private Service Providing,2019,M02,500.3
+Private Service Providing,2019,M03,501.1
+Private Service Providing,2019,M04,503.5
+Private Service Providing,2019,M05,505.2
+Private Service Providing,2019,M06,506
+Private Service Providing,2019,M07,507
+Private Service Providing,2019,M08,509.1
+Private Service Providing,2019,M09,508.1
+Private Service Providing,2019,M10,512
+Private Service Providing,2019,M11,514.2
+Private Service Providing,2019,M12,515.4
+Private Service Providing,2020,M01,516.6
+Private Service Providing,2020,M02,516.6
+Private Service Providing,2020,M03,516.5
+Private Service Providing,2020,M04,448.9
+Private Service Providing,2020,M05,473.7
+Private Service Providing,2020,M06,493.5
+Private Service Providing,2020,M07,496.9
+Private Service Providing,2020,M08,503.4
+Private Service Providing,2020,M09,506.8
+Private Service Providing,2020,M10,512.3
+Private Service Providing,2020,M11,515
+Private Service Providing,2020,M12,518.4
+Professional and Business Services,2000,M01,59
+Professional and Business Services,2000,M02,59.4
+Professional and Business Services,2000,M03,59.8
+Professional and Business Services,2000,M04,60.2
+Professional and Business Services,2000,M05,60.4
+Professional and Business Services,2000,M06,60.9
+Professional and Business Services,2000,M07,60.9
+Professional and Business Services,2000,M08,61.1
+Professional and Business Services,2000,M09,61.8
+Professional and Business Services,2000,M10,62.3
+Professional and Business Services,2000,M11,63
+Professional and Business Services,2000,M12,63.2
+Professional and Business Services,2001,M01,67.8
+Professional and Business Services,2001,M02,67.2
+Professional and Business Services,2001,M03,67.8
+Professional and Business Services,2001,M04,68
+Professional and Business Services,2001,M05,68.1
+Professional and Business Services,2001,M06,68
+Professional and Business Services,2001,M07,68.4
+Professional and Business Services,2001,M08,68.8
+Professional and Business Services,2001,M09,68
+Professional and Business Services,2001,M10,67.7
+Professional and Business Services,2001,M11,67.9
+Professional and Business Services,2001,M12,67.9
+Professional and Business Services,2002,M01,67.7
+Professional and Business Services,2002,M02,68
+Professional and Business Services,2002,M03,67.6
+Professional and Business Services,2002,M04,69.7
+Professional and Business Services,2002,M05,69.2
+Professional and Business Services,2002,M06,69.6
+Professional and Business Services,2002,M07,69.9
+Professional and Business Services,2002,M08,69.6
+Professional and Business Services,2002,M09,69.6
+Professional and Business Services,2002,M10,71.2
+Professional and Business Services,2002,M11,70.8
+Professional and Business Services,2002,M12,70.7
+Professional and Business Services,2003,M01,70.4
+Professional and Business Services,2003,M02,70.4
+Professional and Business Services,2003,M03,70.5
+Professional and Business Services,2003,M04,70.4
+Professional and Business Services,2003,M05,70
+Professional and Business Services,2003,M06,70.2
+Professional and Business Services,2003,M07,69.5
+Professional and Business Services,2003,M08,69.8
+Professional and Business Services,2003,M09,70.3
+Professional and Business Services,2003,M10,70.5
+Professional and Business Services,2003,M11,70.8
+Professional and Business Services,2003,M12,71.3
+Professional and Business Services,2004,M01,71.4
+Professional and Business Services,2004,M02,71.6
+Professional and Business Services,2004,M03,72.1
+Professional and Business Services,2004,M04,72.8
+Professional and Business Services,2004,M05,73.1
+Professional and Business Services,2004,M06,74
+Professional and Business Services,2004,M07,74.4
+Professional and Business Services,2004,M08,74.3
+Professional and Business Services,2004,M09,74.2
+Professional and Business Services,2004,M10,75.2
+Professional and Business Services,2004,M11,75.5
+Professional and Business Services,2004,M12,76.1
+Professional and Business Services,2005,M01,76.3
+Professional and Business Services,2005,M02,76.9
+Professional and Business Services,2005,M03,77.2
+Professional and Business Services,2005,M04,77.9
+Professional and Business Services,2005,M05,77.8
+Professional and Business Services,2005,M06,77.7
+Professional and Business Services,2005,M07,78.9
+Professional and Business Services,2005,M08,79.2
+Professional and Business Services,2005,M09,79.6
+Professional and Business Services,2005,M10,79.3
+Professional and Business Services,2005,M11,80.1
+Professional and Business Services,2005,M12,80.4
+Professional and Business Services,2006,M01,80.9
+Professional and Business Services,2006,M02,81.5
+Professional and Business Services,2006,M03,81.8
+Professional and Business Services,2006,M04,81.9
+Professional and Business Services,2006,M05,82.4
+Professional and Business Services,2006,M06,82.6
+Professional and Business Services,2006,M07,82.4
+Professional and Business Services,2006,M08,82.6
+Professional and Business Services,2006,M09,82.6
+Professional and Business Services,2006,M10,82.3
+Professional and Business Services,2006,M11,82.6
+Professional and Business Services,2006,M12,82.6
+Professional and Business Services,2007,M01,82.3
+Professional and Business Services,2007,M02,82.9
+Professional and Business Services,2007,M03,83.2
+Professional and Business Services,2007,M04,84
+Professional and Business Services,2007,M05,84.1
+Professional and Business Services,2007,M06,85
+Professional and Business Services,2007,M07,84.4
+Professional and Business Services,2007,M08,84.5
+Professional and Business Services,2007,M09,84.8
+Professional and Business Services,2007,M10,85
+Professional and Business Services,2007,M11,84.5
+Professional and Business Services,2007,M12,84.6
+Professional and Business Services,2008,M01,81.9
+Professional and Business Services,2008,M02,82.8
+Professional and Business Services,2008,M03,82.6
+Professional and Business Services,2008,M04,83.7
+Professional and Business Services,2008,M05,84
+Professional and Business Services,2008,M06,83.5
+Professional and Business Services,2008,M07,83.4
+Professional and Business Services,2008,M08,82.8
+Professional and Business Services,2008,M09,82.2
+Professional and Business Services,2008,M10,81.4
+Professional and Business Services,2008,M11,79.4
+Professional and Business Services,2008,M12,79.1
+Professional and Business Services,2009,M01,78.8
+Professional and Business Services,2009,M02,78
+Professional and Business Services,2009,M03,76.7
+Professional and Business Services,2009,M04,75.5
+Professional and Business Services,2009,M05,75.5
+Professional and Business Services,2009,M06,75.6
+Professional and Business Services,2009,M07,75.2
+Professional and Business Services,2009,M08,74.9
+Professional and Business Services,2009,M09,75.4
+Professional and Business Services,2009,M10,76.3
+Professional and Business Services,2009,M11,75.7
+Professional and Business Services,2009,M12,76.3
+Professional and Business Services,2010,M01,74.9
+Professional and Business Services,2010,M02,75
+Professional and Business Services,2010,M03,75.3
+Professional and Business Services,2010,M04,75.5
+Professional and Business Services,2010,M05,75.4
+Professional and Business Services,2010,M06,75
+Professional and Business Services,2010,M07,75.6
+Professional and Business Services,2010,M08,75.5
+Professional and Business Services,2010,M09,75.1
+Professional and Business Services,2010,M10,76.8
+Professional and Business Services,2010,M11,76.7
+Professional and Business Services,2010,M12,76.8
+Professional and Business Services,2011,M01,77.3
+Professional and Business Services,2011,M02,76.7
+Professional and Business Services,2011,M03,76.2
+Professional and Business Services,2011,M04,76.3
+Professional and Business Services,2011,M05,76.4
+Professional and Business Services,2011,M06,76.4
+Professional and Business Services,2011,M07,77
+Professional and Business Services,2011,M08,77.1
+Professional and Business Services,2011,M09,77.3
+Professional and Business Services,2011,M10,77.3
+Professional and Business Services,2011,M11,77.1
+Professional and Business Services,2011,M12,77.1
+Professional and Business Services,2012,M01,76.4
+Professional and Business Services,2012,M02,76.6
+Professional and Business Services,2012,M03,77
+Professional and Business Services,2012,M04,77.2
+Professional and Business Services,2012,M05,77.1
+Professional and Business Services,2012,M06,77.7
+Professional and Business Services,2012,M07,77.5
+Professional and Business Services,2012,M08,77.9
+Professional and Business Services,2012,M09,78.3
+Professional and Business Services,2012,M10,78.2
+Professional and Business Services,2012,M11,78.8
+Professional and Business Services,2012,M12,78
+Professional and Business Services,2013,M01,77.9
+Professional and Business Services,2013,M02,78.2
+Professional and Business Services,2013,M03,78.7
+Professional and Business Services,2013,M04,78.4
+Professional and Business Services,2013,M05,79.2
+Professional and Business Services,2013,M06,79.8
+Professional and Business Services,2013,M07,79.6
+Professional and Business Services,2013,M08,79.9
+Professional and Business Services,2013,M09,80.2
+Professional and Business Services,2013,M10,81.4
+Professional and Business Services,2013,M11,81.5
+Professional and Business Services,2013,M12,82
+Professional and Business Services,2014,M01,81.1
+Professional and Business Services,2014,M02,82.3
+Professional and Business Services,2014,M03,82.3
+Professional and Business Services,2014,M04,82.7
+Professional and Business Services,2014,M05,82
+Professional and Business Services,2014,M06,81.8
+Professional and Business Services,2014,M07,81
+Professional and Business Services,2014,M08,81.1
+Professional and Business Services,2014,M09,81.8
+Professional and Business Services,2014,M10,82.3
+Professional and Business Services,2014,M11,82.1
+Professional and Business Services,2014,M12,82.5
+Professional and Business Services,2015,M01,82.7
+Professional and Business Services,2015,M02,82.6
+Professional and Business Services,2015,M03,82.5
+Professional and Business Services,2015,M04,82.3
+Professional and Business Services,2015,M05,82.5
+Professional and Business Services,2015,M06,82.8
+Professional and Business Services,2015,M07,83.4
+Professional and Business Services,2015,M08,84
+Professional and Business Services,2015,M09,84.3
+Professional and Business Services,2015,M10,83.8
+Professional and Business Services,2015,M11,84.1
+Professional and Business Services,2015,M12,83.9
+Professional and Business Services,2016,M01,85.4
+Professional and Business Services,2016,M02,86
+Professional and Business Services,2016,M03,86.6
+Professional and Business Services,2016,M04,87.5
+Professional and Business Services,2016,M05,87.6
+Professional and Business Services,2016,M06,87.7
+Professional and Business Services,2016,M07,88.4
+Professional and Business Services,2016,M08,88.4
+Professional and Business Services,2016,M09,88.5
+Professional and Business Services,2016,M10,89.2
+Professional and Business Services,2016,M11,90
+Professional and Business Services,2016,M12,90
+Professional and Business Services,2017,M01,90.8
+Professional and Business Services,2017,M02,90.7
+Professional and Business Services,2017,M03,91.2
+Professional and Business Services,2017,M04,91
+Professional and Business Services,2017,M05,91.6
+Professional and Business Services,2017,M06,91.7
+Professional and Business Services,2017,M07,91.4
+Professional and Business Services,2017,M08,91.6
+Professional and Business Services,2017,M09,91.9
+Professional and Business Services,2017,M10,91.7
+Professional and Business Services,2017,M11,91.9
+Professional and Business Services,2017,M12,92.3
+Professional and Business Services,2018,M01,92.2
+Professional and Business Services,2018,M02,93.3
+Professional and Business Services,2018,M03,93.4
+Professional and Business Services,2018,M04,94
+Professional and Business Services,2018,M05,93.7
+Professional and Business Services,2018,M06,94.7
+Professional and Business Services,2018,M07,94.7
+Professional and Business Services,2018,M08,94.8
+Professional and Business Services,2018,M09,94.7
+Professional and Business Services,2018,M10,95.4
+Professional and Business Services,2018,M11,95.4
+Professional and Business Services,2018,M12,95.2
+Professional and Business Services,2019,M01,95.2
+Professional and Business Services,2019,M02,95.1
+Professional and Business Services,2019,M03,95.2
+Professional and Business Services,2019,M04,95.6
+Professional and Business Services,2019,M05,96.2
+Professional and Business Services,2019,M06,96.5
+Professional and Business Services,2019,M07,97.2
+Professional and Business Services,2019,M08,97.7
+Professional and Business Services,2019,M09,97.9
+Professional and Business Services,2019,M10,98.1
+Professional and Business Services,2019,M11,98.2
+Professional and Business Services,2019,M12,98.7
+Professional and Business Services,2020,M01,99.2
+Professional and Business Services,2020,M02,99.4
+Professional and Business Services,2020,M03,99.7
+Professional and Business Services,2020,M04,94.3
+Professional and Business Services,2020,M05,96.2
+Professional and Business Services,2020,M06,97.6
+Professional and Business Services,2020,M07,97.9
+Professional and Business Services,2020,M08,98.2
+Professional and Business Services,2020,M09,99
+Professional and Business Services,2020,M10,100.2
+Professional and Business Services,2020,M11,100.4
+Professional and Business Services,2020,M12,100.9
+Retail Trade,2000,M01,74.9
+Retail Trade,2000,M02,75
+Retail Trade,2000,M03,75.5
+Retail Trade,2000,M04,76.1
+Retail Trade,2000,M05,76.4
+Retail Trade,2000,M06,76.7
+Retail Trade,2000,M07,77.3
+Retail Trade,2000,M08,78.7
+Retail Trade,2000,M09,78.6
+Retail Trade,2000,M10,78.5
+Retail Trade,2000,M11,78.3
+Retail Trade,2000,M12,77.2
+Retail Trade,2001,M01,73.4
+Retail Trade,2001,M02,73.5
+Retail Trade,2001,M03,73.4
+Retail Trade,2001,M04,73
+Retail Trade,2001,M05,72.9
+Retail Trade,2001,M06,72.9
+Retail Trade,2001,M07,72.1
+Retail Trade,2001,M08,72.3
+Retail Trade,2001,M09,72.2
+Retail Trade,2001,M10,72
+Retail Trade,2001,M11,71.8
+Retail Trade,2001,M12,72
+Retail Trade,2002,M01,72.5
+Retail Trade,2002,M02,72.2
+Retail Trade,2002,M03,72.2
+Retail Trade,2002,M04,72.4
+Retail Trade,2002,M05,72.6
+Retail Trade,2002,M06,72.4
+Retail Trade,2002,M07,72.6
+Retail Trade,2002,M08,72.5
+Retail Trade,2002,M09,72.4
+Retail Trade,2002,M10,72.2
+Retail Trade,2002,M11,72.2
+Retail Trade,2002,M12,72.5
+Retail Trade,2003,M01,72.4
+Retail Trade,2003,M02,72.5
+Retail Trade,2003,M03,72.8
+Retail Trade,2003,M04,72.3
+Retail Trade,2003,M05,72.2
+Retail Trade,2003,M06,72.3
+Retail Trade,2003,M07,72.2
+Retail Trade,2003,M08,72.6
+Retail Trade,2003,M09,72.5
+Retail Trade,2003,M10,72.8
+Retail Trade,2003,M11,73
+Retail Trade,2003,M12,72.9
+Retail Trade,2004,M01,72.7
+Retail Trade,2004,M02,72.9
+Retail Trade,2004,M03,73
+Retail Trade,2004,M04,73.5
+Retail Trade,2004,M05,74
+Retail Trade,2004,M06,73.9
+Retail Trade,2004,M07,73.9
+Retail Trade,2004,M08,73.8
+Retail Trade,2004,M09,73.7
+Retail Trade,2004,M10,74.4
+Retail Trade,2004,M11,74.6
+Retail Trade,2004,M12,75.1
+Retail Trade,2005,M01,74.9
+Retail Trade,2005,M02,75.2
+Retail Trade,2005,M03,75.6
+Retail Trade,2005,M04,76
+Retail Trade,2005,M05,76.2
+Retail Trade,2005,M06,76.6
+Retail Trade,2005,M07,77
+Retail Trade,2005,M08,77.5
+Retail Trade,2005,M09,77.7
+Retail Trade,2005,M10,77.7
+Retail Trade,2005,M11,78.3
+Retail Trade,2005,M12,78.7
+Retail Trade,2006,M01,78.8
+Retail Trade,2006,M02,79
+Retail Trade,2006,M03,79.3
+Retail Trade,2006,M04,79.6
+Retail Trade,2006,M05,80
+Retail Trade,2006,M06,80.3
+Retail Trade,2006,M07,80.3
+Retail Trade,2006,M08,80.9
+Retail Trade,2006,M09,81.3
+Retail Trade,2006,M10,81.7
+Retail Trade,2006,M11,81.9
+Retail Trade,2006,M12,82.2
+Retail Trade,2007,M01,82.6
+Retail Trade,2007,M02,82.9
+Retail Trade,2007,M03,83.8
+Retail Trade,2007,M04,83.4
+Retail Trade,2007,M05,83.3
+Retail Trade,2007,M06,83.3
+Retail Trade,2007,M07,83.3
+Retail Trade,2007,M08,83.3
+Retail Trade,2007,M09,83.1
+Retail Trade,2007,M10,83.6
+Retail Trade,2007,M11,84.3
+Retail Trade,2007,M12,84.2
+Retail Trade,2008,M01,83.8
+Retail Trade,2008,M02,83.8
+Retail Trade,2008,M03,83.6
+Retail Trade,2008,M04,83.3
+Retail Trade,2008,M05,83.1
+Retail Trade,2008,M06,82.9
+Retail Trade,2008,M07,83
+Retail Trade,2008,M08,82.5
+Retail Trade,2008,M09,81.7
+Retail Trade,2008,M10,81.3
+Retail Trade,2008,M11,80.6
+Retail Trade,2008,M12,80.1
+Retail Trade,2009,M01,77.8
+Retail Trade,2009,M02,77.6
+Retail Trade,2009,M03,77.1
+Retail Trade,2009,M04,76.3
+Retail Trade,2009,M05,76.4
+Retail Trade,2009,M06,76.2
+Retail Trade,2009,M07,75.8
+Retail Trade,2009,M08,75.5
+Retail Trade,2009,M09,75.3
+Retail Trade,2009,M10,74.9
+Retail Trade,2009,M11,74.6
+Retail Trade,2009,M12,74.6
+Retail Trade,2010,M01,74.6
+Retail Trade,2010,M02,74.4
+Retail Trade,2010,M03,74.6
+Retail Trade,2010,M04,74.6
+Retail Trade,2010,M05,74.6
+Retail Trade,2010,M06,74.4
+Retail Trade,2010,M07,74.2
+Retail Trade,2010,M08,74.4
+Retail Trade,2010,M09,74
+Retail Trade,2010,M10,74.4
+Retail Trade,2010,M11,74.1
+Retail Trade,2010,M12,74.1
+Retail Trade,2011,M01,73.8
+Retail Trade,2011,M02,74
+Retail Trade,2011,M03,73.9
+Retail Trade,2011,M04,74.1
+Retail Trade,2011,M05,74.2
+Retail Trade,2011,M06,74.3
+Retail Trade,2011,M07,74.6
+Retail Trade,2011,M08,74.8
+Retail Trade,2011,M09,75.2
+Retail Trade,2011,M10,75.4
+Retail Trade,2011,M11,75.7
+Retail Trade,2011,M12,75.8
+Retail Trade,2012,M01,76.1
+Retail Trade,2012,M02,76.1
+Retail Trade,2012,M03,76.2
+Retail Trade,2012,M04,75.6
+Retail Trade,2012,M05,76.1
+Retail Trade,2012,M06,76.4
+Retail Trade,2012,M07,76.5
+Retail Trade,2012,M08,76.5
+Retail Trade,2012,M09,76.7
+Retail Trade,2012,M10,76.9
+Retail Trade,2012,M11,77.3
+Retail Trade,2012,M12,77.3
+Retail Trade,2013,M01,76.9
+Retail Trade,2013,M02,77.4
+Retail Trade,2013,M03,77.4
+Retail Trade,2013,M04,77.7
+Retail Trade,2013,M05,78
+Retail Trade,2013,M06,78.2
+Retail Trade,2013,M07,78.3
+Retail Trade,2013,M08,78.8
+Retail Trade,2013,M09,78.8
+Retail Trade,2013,M10,78.7
+Retail Trade,2013,M11,78.5
+Retail Trade,2013,M12,79
+Retail Trade,2014,M01,79
+Retail Trade,2014,M02,79.1
+Retail Trade,2014,M03,79.4
+Retail Trade,2014,M04,79.7
+Retail Trade,2014,M05,79.9
+Retail Trade,2014,M06,80.4
+Retail Trade,2014,M07,80.1
+Retail Trade,2014,M08,80.2
+Retail Trade,2014,M09,80.2
+Retail Trade,2014,M10,80.5
+Retail Trade,2014,M11,80.8
+Retail Trade,2014,M12,81
+Retail Trade,2015,M01,81.3
+Retail Trade,2015,M02,81.8
+Retail Trade,2015,M03,82.3
+Retail Trade,2015,M04,82.5
+Retail Trade,2015,M05,82.9
+Retail Trade,2015,M06,83.2
+Retail Trade,2015,M07,83.4
+Retail Trade,2015,M08,83.4
+Retail Trade,2015,M09,83.6
+Retail Trade,2015,M10,83.9
+Retail Trade,2015,M11,84.3
+Retail Trade,2015,M12,84.5
+Retail Trade,2016,M01,83.8
+Retail Trade,2016,M02,84.3
+Retail Trade,2016,M03,84.4
+Retail Trade,2016,M04,84.7
+Retail Trade,2016,M05,84.4
+Retail Trade,2016,M06,84.5
+Retail Trade,2016,M07,84.9
+Retail Trade,2016,M08,85.1
+Retail Trade,2016,M09,85.5
+Retail Trade,2016,M10,85.7
+Retail Trade,2016,M11,85.8
+Retail Trade,2016,M12,85.7
+Retail Trade,2017,M01,85.7
+Retail Trade,2017,M02,85.8
+Retail Trade,2017,M03,85.7
+Retail Trade,2017,M04,85.5
+Retail Trade,2017,M05,85.3
+Retail Trade,2017,M06,85.6
+Retail Trade,2017,M07,85.8
+Retail Trade,2017,M08,86
+Retail Trade,2017,M09,86
+Retail Trade,2017,M10,86.1
+Retail Trade,2017,M11,86.1
+Retail Trade,2017,M12,86.3
+Retail Trade,2018,M01,86.2
+Retail Trade,2018,M02,86.2
+Retail Trade,2018,M03,86.1
+Retail Trade,2018,M04,86
+Retail Trade,2018,M05,86.5
+Retail Trade,2018,M06,86.6
+Retail Trade,2018,M07,86.7
+Retail Trade,2018,M08,86.9
+Retail Trade,2018,M09,86.8
+Retail Trade,2018,M10,86.5
+Retail Trade,2018,M11,86.7
+Retail Trade,2018,M12,86.7
+Retail Trade,2019,M01,86.9
+Retail Trade,2019,M02,86.9
+Retail Trade,2019,M03,86.8
+Retail Trade,2019,M04,87.1
+Retail Trade,2019,M05,87.1
+Retail Trade,2019,M06,86.9
+Retail Trade,2019,M07,86.8
+Retail Trade,2019,M08,86.8
+Retail Trade,2019,M09,86.9
+Retail Trade,2019,M10,87.1
+Retail Trade,2019,M11,87.4
+Retail Trade,2019,M12,87.5
+Retail Trade,2020,M01,87.5
+Retail Trade,2020,M02,87.4
+Retail Trade,2020,M03,87.5
+Retail Trade,2020,M04,78.2
+Retail Trade,2020,M05,83.4
+Retail Trade,2020,M06,86.9
+Retail Trade,2020,M07,87
+Retail Trade,2020,M08,88.1
+Retail Trade,2020,M09,88.7
+Retail Trade,2020,M10,89.3
+Retail Trade,2020,M11,89.5
+Retail Trade,2020,M12,89.5
+Service Providing,2000,M01,439.8
+Service Providing,2000,M02,441.1
+Service Providing,2000,M03,442.4
+Service Providing,2000,M04,447.2
+Service Providing,2000,M05,450.4
+Service Providing,2000,M06,448.9
+Service Providing,2000,M07,450
+Service Providing,2000,M08,452.4
+Service Providing,2000,M09,452.7
+Service Providing,2000,M10,452.3
+Service Providing,2000,M11,453.7
+Service Providing,2000,M12,454.1
+Service Providing,2001,M01,454.4
+Service Providing,2001,M02,455.9
+Service Providing,2001,M03,457.4
+Service Providing,2001,M04,457.7
+Service Providing,2001,M05,457.5
+Service Providing,2001,M06,457.3
+Service Providing,2001,M07,457.1
+Service Providing,2001,M08,458.2
+Service Providing,2001,M09,457.4
+Service Providing,2001,M10,457.1
+Service Providing,2001,M11,457.8
+Service Providing,2001,M12,458.2
+Service Providing,2002,M01,459
+Service Providing,2002,M02,459.1
+Service Providing,2002,M03,459.1
+Service Providing,2002,M04,462
+Service Providing,2002,M05,462.5
+Service Providing,2002,M06,463.6
+Service Providing,2002,M07,463.8
+Service Providing,2002,M08,463.3
+Service Providing,2002,M09,463.5
+Service Providing,2002,M10,466.6
+Service Providing,2002,M11,466.9
+Service Providing,2002,M12,466.8
+Service Providing,2003,M01,468.7
+Service Providing,2003,M02,467.2
+Service Providing,2003,M03,468.4
+Service Providing,2003,M04,467
+Service Providing,2003,M05,468.1
+Service Providing,2003,M06,469.2
+Service Providing,2003,M07,468.9
+Service Providing,2003,M08,469.9
+Service Providing,2003,M09,470.6
+Service Providing,2003,M10,471.5
+Service Providing,2003,M11,472.4
+Service Providing,2003,M12,473.9
+Service Providing,2004,M01,473.5
+Service Providing,2004,M02,475.2
+Service Providing,2004,M03,477.1
+Service Providing,2004,M04,479.2
+Service Providing,2004,M05,480.8
+Service Providing,2004,M06,482.3
+Service Providing,2004,M07,483.3
+Service Providing,2004,M08,484.3
+Service Providing,2004,M09,484.6
+Service Providing,2004,M10,487.3
+Service Providing,2004,M11,488.5
+Service Providing,2004,M12,489.3
+Service Providing,2005,M01,491.8
+Service Providing,2005,M02,492.8
+Service Providing,2005,M03,493.3
+Service Providing,2005,M04,494.8
+Service Providing,2005,M05,495.1
+Service Providing,2005,M06,495.9
+Service Providing,2005,M07,499.7
+Service Providing,2005,M08,500.7
+Service Providing,2005,M09,503.4
+Service Providing,2005,M10,502.9
+Service Providing,2005,M11,505
+Service Providing,2005,M12,506.6
+Service Providing,2006,M01,508.8
+Service Providing,2006,M02,510
+Service Providing,2006,M03,511.5
+Service Providing,2006,M04,513.4
+Service Providing,2006,M05,514
+Service Providing,2006,M06,514.7
+Service Providing,2006,M07,516.6
+Service Providing,2006,M08,518.5
+Service Providing,2006,M09,519.4
+Service Providing,2006,M10,519.9
+Service Providing,2006,M11,521.4
+Service Providing,2006,M12,522.9
+Service Providing,2007,M01,524.2
+Service Providing,2007,M02,525.8
+Service Providing,2007,M03,527.9
+Service Providing,2007,M04,529.2
+Service Providing,2007,M05,530.5
+Service Providing,2007,M06,533
+Service Providing,2007,M07,532.2
+Service Providing,2007,M08,534.1
+Service Providing,2007,M09,534.2
+Service Providing,2007,M10,535
+Service Providing,2007,M11,537
+Service Providing,2007,M12,537.4
+Service Providing,2008,M01,535
+Service Providing,2008,M02,537.2
+Service Providing,2008,M03,538
+Service Providing,2008,M04,538.3
+Service Providing,2008,M05,539
+Service Providing,2008,M06,539
+Service Providing,2008,M07,540.4
+Service Providing,2008,M08,538.7
+Service Providing,2008,M09,537.1
+Service Providing,2008,M10,532.7
+Service Providing,2008,M11,529.4
+Service Providing,2008,M12,527.7
+Service Providing,2009,M01,524.8
+Service Providing,2009,M02,521.6
+Service Providing,2009,M03,519.4
+Service Providing,2009,M04,517.3
+Service Providing,2009,M05,516.1
+Service Providing,2009,M06,517.6
+Service Providing,2009,M07,513.9
+Service Providing,2009,M08,512.9
+Service Providing,2009,M09,512.1
+Service Providing,2009,M10,515
+Service Providing,2009,M11,513.9
+Service Providing,2009,M12,514.3
+Service Providing,2010,M01,510.1
+Service Providing,2010,M02,511.8
+Service Providing,2010,M03,513.1
+Service Providing,2010,M04,514.4
+Service Providing,2010,M05,517.4
+Service Providing,2010,M06,513.9
+Service Providing,2010,M07,515.4
+Service Providing,2010,M08,514.8
+Service Providing,2010,M09,513
+Service Providing,2010,M10,516.8
+Service Providing,2010,M11,516.2
+Service Providing,2010,M12,516.1
+Service Providing,2011,M01,516.4
+Service Providing,2011,M02,516.2
+Service Providing,2011,M03,515.8
+Service Providing,2011,M04,518.7
+Service Providing,2011,M05,518.5
+Service Providing,2011,M06,519.3
+Service Providing,2011,M07,522
+Service Providing,2011,M08,522.7
+Service Providing,2011,M09,523.5
+Service Providing,2011,M10,523
+Service Providing,2011,M11,523.8
+Service Providing,2011,M12,525
+Service Providing,2012,M01,522.7
+Service Providing,2012,M02,523.7
+Service Providing,2012,M03,524.3
+Service Providing,2012,M04,525.2
+Service Providing,2012,M05,526.8
+Service Providing,2012,M06,527.6
+Service Providing,2012,M07,527.9
+Service Providing,2012,M08,529.2
+Service Providing,2012,M09,532.3
+Service Providing,2012,M10,532.9
+Service Providing,2012,M11,534.1
+Service Providing,2012,M12,533.9
+Service Providing,2013,M01,533.9
+Service Providing,2013,M02,535.2
+Service Providing,2013,M03,535.9
+Service Providing,2013,M04,536.4
+Service Providing,2013,M05,538.5
+Service Providing,2013,M06,538.7
+Service Providing,2013,M07,538.2
+Service Providing,2013,M08,539.4
+Service Providing,2013,M09,539.7
+Service Providing,2013,M10,544.3
+Service Providing,2013,M11,544.6
+Service Providing,2013,M12,545.6
+Service Providing,2014,M01,547
+Service Providing,2014,M02,549.2
+Service Providing,2014,M03,550.7
+Service Providing,2014,M04,551.9
+Service Providing,2014,M05,551.6
+Service Providing,2014,M06,552.7
+Service Providing,2014,M07,552.9
+Service Providing,2014,M08,553.9
+Service Providing,2014,M09,553.2
+Service Providing,2014,M10,555.4
+Service Providing,2014,M11,556.3
+Service Providing,2014,M12,557.4
+Service Providing,2015,M01,559.3
+Service Providing,2015,M02,559.6
+Service Providing,2015,M03,561.5
+Service Providing,2015,M04,561.9
+Service Providing,2015,M05,564.4
+Service Providing,2015,M06,565.3
+Service Providing,2015,M07,567.2
+Service Providing,2015,M08,567.4
+Service Providing,2015,M09,570.5
+Service Providing,2015,M10,570.9
+Service Providing,2015,M11,572.2
+Service Providing,2015,M12,574.4
+Service Providing,2016,M01,574.3
+Service Providing,2016,M02,577
+Service Providing,2016,M03,578.9
+Service Providing,2016,M04,578.6
+Service Providing,2016,M05,579.9
+Service Providing,2016,M06,581.8
+Service Providing,2016,M07,585.5
+Service Providing,2016,M08,586.5
+Service Providing,2016,M09,588.5
+Service Providing,2016,M10,589.1
+Service Providing,2016,M11,590.7
+Service Providing,2016,M12,590.8
+Service Providing,2017,M01,593.2
+Service Providing,2017,M02,593.2
+Service Providing,2017,M03,595.9
+Service Providing,2017,M04,595.3
+Service Providing,2017,M05,597.5
+Service Providing,2017,M06,599.7
+Service Providing,2017,M07,598.5
+Service Providing,2017,M08,600.2
+Service Providing,2017,M09,602.3
+Service Providing,2017,M10,601.9
+Service Providing,2017,M11,603.1
+Service Providing,2017,M12,605.1
+Service Providing,2018,M01,607.4
+Service Providing,2018,M02,610
+Service Providing,2018,M03,611
+Service Providing,2018,M04,612.7
+Service Providing,2018,M05,614.2
+Service Providing,2018,M06,617
+Service Providing,2018,M07,617.6
+Service Providing,2018,M08,619.3
+Service Providing,2018,M09,618.4
+Service Providing,2018,M10,621.6
+Service Providing,2018,M11,622.3
+Service Providing,2018,M12,624.5
+Service Providing,2019,M01,625.1
+Service Providing,2019,M02,626.7
+Service Providing,2019,M03,627.6
+Service Providing,2019,M04,630
+Service Providing,2019,M05,631.7
+Service Providing,2019,M06,632.1
+Service Providing,2019,M07,632.9
+Service Providing,2019,M08,635.8
+Service Providing,2019,M09,635
+Service Providing,2019,M10,639.3
+Service Providing,2019,M11,641.7
+Service Providing,2019,M12,643.3
+Service Providing,2020,M01,644
+Service Providing,2020,M02,644.2
+Service Providing,2020,M03,644.3
+Service Providing,2020,M04,570.7
+Service Providing,2020,M05,592.2
+Service Providing,2020,M06,612.4
+Service Providing,2020,M07,621.2
+Service Providing,2020,M08,628.8
+Service Providing,2020,M09,630.3
+Service Providing,2020,M10,635.4
+Service Providing,2020,M11,638.1
+Service Providing,2020,M12,641.3
+Total Nonfarm,2000,M01,550.8
+Total Nonfarm,2000,M02,552
+Total Nonfarm,2000,M03,553.5
+Total Nonfarm,2000,M04,558.7
+Total Nonfarm,2000,M05,561.4
+Total Nonfarm,2000,M06,559.9
+Total Nonfarm,2000,M07,561
+Total Nonfarm,2000,M08,563.6
+Total Nonfarm,2000,M09,564.1
+Total Nonfarm,2000,M10,563.6
+Total Nonfarm,2000,M11,566
+Total Nonfarm,2000,M12,566.4
+Total Nonfarm,2001,M01,567.9
+Total Nonfarm,2001,M02,569.3
+Total Nonfarm,2001,M03,570.9
+Total Nonfarm,2001,M04,570.5
+Total Nonfarm,2001,M05,569.8
+Total Nonfarm,2001,M06,569.4
+Total Nonfarm,2001,M07,568.6
+Total Nonfarm,2001,M08,569.6
+Total Nonfarm,2001,M09,567.8
+Total Nonfarm,2001,M10,565.6
+Total Nonfarm,2001,M11,564.2
+Total Nonfarm,2001,M12,563.8
+Total Nonfarm,2002,M01,564.8
+Total Nonfarm,2002,M02,564.1
+Total Nonfarm,2002,M03,563.6
+Total Nonfarm,2002,M04,567
+Total Nonfarm,2002,M05,568.1
+Total Nonfarm,2002,M06,569.5
+Total Nonfarm,2002,M07,570
+Total Nonfarm,2002,M08,569.1
+Total Nonfarm,2002,M09,569.6
+Total Nonfarm,2002,M10,572.8
+Total Nonfarm,2002,M11,573.3
+Total Nonfarm,2002,M12,573.3
+Total Nonfarm,2003,M01,574.2
+Total Nonfarm,2003,M02,572
+Total Nonfarm,2003,M03,571.2
+Total Nonfarm,2003,M04,569.5
+Total Nonfarm,2003,M05,570.1
+Total Nonfarm,2003,M06,571.2
+Total Nonfarm,2003,M07,570.3
+Total Nonfarm,2003,M08,571.2
+Total Nonfarm,2003,M09,572.8
+Total Nonfarm,2003,M10,574.3
+Total Nonfarm,2003,M11,575.4
+Total Nonfarm,2003,M12,576.8
+Total Nonfarm,2004,M01,577.4
+Total Nonfarm,2004,M02,579.1
+Total Nonfarm,2004,M03,581.7
+Total Nonfarm,2004,M04,584.9
+Total Nonfarm,2004,M05,586.5
+Total Nonfarm,2004,M06,588.3
+Total Nonfarm,2004,M07,589.1
+Total Nonfarm,2004,M08,590.8
+Total Nonfarm,2004,M09,590.9
+Total Nonfarm,2004,M10,594.8
+Total Nonfarm,2004,M11,596.7
+Total Nonfarm,2004,M12,598.1
+Total Nonfarm,2005,M01,601
+Total Nonfarm,2005,M02,602.7
+Total Nonfarm,2005,M03,604.1
+Total Nonfarm,2005,M04,605.9
+Total Nonfarm,2005,M05,606.1
+Total Nonfarm,2005,M06,607
+Total Nonfarm,2005,M07,612.1
+Total Nonfarm,2005,M08,614
+Total Nonfarm,2005,M09,617.7
+Total Nonfarm,2005,M10,618
+Total Nonfarm,2005,M11,621.4
+Total Nonfarm,2005,M12,624.4
+Total Nonfarm,2006,M01,627.6
+Total Nonfarm,2006,M02,629.9
+Total Nonfarm,2006,M03,632.7
+Total Nonfarm,2006,M04,635.6
+Total Nonfarm,2006,M05,636.6
+Total Nonfarm,2006,M06,638.5
+Total Nonfarm,2006,M07,640.3
+Total Nonfarm,2006,M08,642
+Total Nonfarm,2006,M09,643
+Total Nonfarm,2006,M10,642.7
+Total Nonfarm,2006,M11,644.6
+Total Nonfarm,2006,M12,646
+Total Nonfarm,2007,M01,648
+Total Nonfarm,2007,M02,650.3
+Total Nonfarm,2007,M03,652.8
+Total Nonfarm,2007,M04,654.2
+Total Nonfarm,2007,M05,655.5
+Total Nonfarm,2007,M06,657.6
+Total Nonfarm,2007,M07,655.7
+Total Nonfarm,2007,M08,656.5
+Total Nonfarm,2007,M09,655.4
+Total Nonfarm,2007,M10,654.9
+Total Nonfarm,2007,M11,656.9
+Total Nonfarm,2007,M12,656.6
+Total Nonfarm,2008,M01,653.4
+Total Nonfarm,2008,M02,654.1
+Total Nonfarm,2008,M03,654.5
+Total Nonfarm,2008,M04,654.2
+Total Nonfarm,2008,M05,654.1
+Total Nonfarm,2008,M06,653
+Total Nonfarm,2008,M07,653.3
+Total Nonfarm,2008,M08,650.1
+Total Nonfarm,2008,M09,647.7
+Total Nonfarm,2008,M10,640.7
+Total Nonfarm,2008,M11,634.9
+Total Nonfarm,2008,M12,631.5
+Total Nonfarm,2009,M01,625.1
+Total Nonfarm,2009,M02,619
+Total Nonfarm,2009,M03,614.6
+Total Nonfarm,2009,M04,610.1
+Total Nonfarm,2009,M05,608.3
+Total Nonfarm,2009,M06,609.4
+Total Nonfarm,2009,M07,605.4
+Total Nonfarm,2009,M08,604.1
+Total Nonfarm,2009,M09,603
+Total Nonfarm,2009,M10,605.4
+Total Nonfarm,2009,M11,604.1
+Total Nonfarm,2009,M12,603.4
+Total Nonfarm,2010,M01,598.7
+Total Nonfarm,2010,M02,600.6
+Total Nonfarm,2010,M03,602
+Total Nonfarm,2010,M04,603.2
+Total Nonfarm,2010,M05,605.7
+Total Nonfarm,2010,M06,602.2
+Total Nonfarm,2010,M07,603.5
+Total Nonfarm,2010,M08,603.7
+Total Nonfarm,2010,M09,601.9
+Total Nonfarm,2010,M10,606
+Total Nonfarm,2010,M11,605.3
+Total Nonfarm,2010,M12,604.5
+Total Nonfarm,2011,M01,605.1
+Total Nonfarm,2011,M02,605
+Total Nonfarm,2011,M03,604.7
+Total Nonfarm,2011,M04,607.9
+Total Nonfarm,2011,M05,607.7
+Total Nonfarm,2011,M06,608.7
+Total Nonfarm,2011,M07,611.7
+Total Nonfarm,2011,M08,612.8
+Total Nonfarm,2011,M09,613.8
+Total Nonfarm,2011,M10,614.2
+Total Nonfarm,2011,M11,616.1
+Total Nonfarm,2011,M12,617.8
+Total Nonfarm,2012,M01,615.1
+Total Nonfarm,2012,M02,616.1
+Total Nonfarm,2012,M03,616.6
+Total Nonfarm,2012,M04,617.6
+Total Nonfarm,2012,M05,619.5
+Total Nonfarm,2012,M06,620.9
+Total Nonfarm,2012,M07,621.4
+Total Nonfarm,2012,M08,622.8
+Total Nonfarm,2012,M09,626.2
+Total Nonfarm,2012,M10,627.4
+Total Nonfarm,2012,M11,629.6
+Total Nonfarm,2012,M12,629.9
+Total Nonfarm,2013,M01,630.5
+Total Nonfarm,2013,M02,632.5
+Total Nonfarm,2013,M03,634
+Total Nonfarm,2013,M04,634.4
+Total Nonfarm,2013,M05,636.8
+Total Nonfarm,2013,M06,636.9
+Total Nonfarm,2013,M07,636.5
+Total Nonfarm,2013,M08,638
+Total Nonfarm,2013,M09,638.4
+Total Nonfarm,2013,M10,643.5
+Total Nonfarm,2013,M11,644.1
+Total Nonfarm,2013,M12,645.1
+Total Nonfarm,2014,M01,647.2
+Total Nonfarm,2014,M02,649.3
+Total Nonfarm,2014,M03,650.7
+Total Nonfarm,2014,M04,652.4
+Total Nonfarm,2014,M05,652
+Total Nonfarm,2014,M06,653.3
+Total Nonfarm,2014,M07,654.1
+Total Nonfarm,2014,M08,655.1
+Total Nonfarm,2014,M09,655
+Total Nonfarm,2014,M10,657.3
+Total Nonfarm,2014,M11,658.7
+Total Nonfarm,2014,M12,660.5
+Total Nonfarm,2015,M01,662.6
+Total Nonfarm,2015,M02,663.4
+Total Nonfarm,2015,M03,666.1
+Total Nonfarm,2015,M04,666.4
+Total Nonfarm,2015,M05,669.2
+Total Nonfarm,2015,M06,670.3
+Total Nonfarm,2015,M07,672.4
+Total Nonfarm,2015,M08,673
+Total Nonfarm,2015,M09,676.2
+Total Nonfarm,2015,M10,677.6
+Total Nonfarm,2015,M11,679.5
+Total Nonfarm,2015,M12,681.9
+Total Nonfarm,2016,M01,682.7
+Total Nonfarm,2016,M02,686.1
+Total Nonfarm,2016,M03,688.9
+Total Nonfarm,2016,M04,689.2
+Total Nonfarm,2016,M05,690.3
+Total Nonfarm,2016,M06,692.1
+Total Nonfarm,2016,M07,696.9
+Total Nonfarm,2016,M08,698.3
+Total Nonfarm,2016,M09,700.5
+Total Nonfarm,2016,M10,700
+Total Nonfarm,2016,M11,702.5
+Total Nonfarm,2016,M12,703.2
+Total Nonfarm,2017,M01,706.1
+Total Nonfarm,2017,M02,706.5
+Total Nonfarm,2017,M03,710.2
+Total Nonfarm,2017,M04,710.1
+Total Nonfarm,2017,M05,712.6
+Total Nonfarm,2017,M06,715.6
+Total Nonfarm,2017,M07,714.7
+Total Nonfarm,2017,M08,717.3
+Total Nonfarm,2017,M09,719.7
+Total Nonfarm,2017,M10,720
+Total Nonfarm,2017,M11,721.6
+Total Nonfarm,2017,M12,724
+Total Nonfarm,2018,M01,727
+Total Nonfarm,2018,M02,730.4
+Total Nonfarm,2018,M03,731.4
+Total Nonfarm,2018,M04,733.5
+Total Nonfarm,2018,M05,736
+Total Nonfarm,2018,M06,739.4
+Total Nonfarm,2018,M07,740.3
+Total Nonfarm,2018,M08,742.4
+Total Nonfarm,2018,M09,742
+Total Nonfarm,2018,M10,745.5
+Total Nonfarm,2018,M11,746.7
+Total Nonfarm,2018,M12,748.8
+Total Nonfarm,2019,M01,750.6
+Total Nonfarm,2019,M02,751.7
+Total Nonfarm,2019,M03,752.4
+Total Nonfarm,2019,M04,755.5
+Total Nonfarm,2019,M05,758.3
+Total Nonfarm,2019,M06,759
+Total Nonfarm,2019,M07,760
+Total Nonfarm,2019,M08,763.6
+Total Nonfarm,2019,M09,762.8
+Total Nonfarm,2019,M10,766.7
+Total Nonfarm,2019,M11,769.9
+Total Nonfarm,2019,M12,771.6
+Total Nonfarm,2020,M01,772.6
+Total Nonfarm,2020,M02,773.3
+Total Nonfarm,2020,M03,773.6
+Total Nonfarm,2020,M04,694.3
+Total Nonfarm,2020,M05,719.1
+Total Nonfarm,2020,M06,740.3
+Total Nonfarm,2020,M07,749.5
+Total Nonfarm,2020,M08,758
+Total Nonfarm,2020,M09,760.5
+Total Nonfarm,2020,M10,766.4
+Total Nonfarm,2020,M11,770.4
+Total Nonfarm,2020,M12,774.8
+Total Private,2000,M01,443.8
+Total Private,2000,M02,444.8
+Total Private,2000,M03,446.2
+Total Private,2000,M04,449.1
+Total Private,2000,M05,448.7
+Total Private,2000,M06,450.1
+Total Private,2000,M07,451.8
+Total Private,2000,M08,454.4
+Total Private,2000,M09,455.9
+Total Private,2000,M10,455.4
+Total Private,2000,M11,457.4
+Total Private,2000,M12,457.5
+Total Private,2001,M01,460.1
+Total Private,2001,M02,460.1
+Total Private,2001,M03,461.4
+Total Private,2001,M04,460.7
+Total Private,2001,M05,459.7
+Total Private,2001,M06,460
+Total Private,2001,M07,458.2
+Total Private,2001,M08,459.1
+Total Private,2001,M09,457.1
+Total Private,2001,M10,454.3
+Total Private,2001,M11,452.9
+Total Private,2001,M12,452.3
+Total Private,2002,M01,452.9
+Total Private,2002,M02,452.6
+Total Private,2002,M03,451.7
+Total Private,2002,M04,455.3
+Total Private,2002,M05,456
+Total Private,2002,M06,456.8
+Total Private,2002,M07,457.9
+Total Private,2002,M08,457.4
+Total Private,2002,M09,458.1
+Total Private,2002,M10,460.9
+Total Private,2002,M11,460.6
+Total Private,2002,M12,460.4
+Total Private,2003,M01,461.3
+Total Private,2003,M02,459.9
+Total Private,2003,M03,458.4
+Total Private,2003,M04,457.8
+Total Private,2003,M05,457
+Total Private,2003,M06,457.8
+Total Private,2003,M07,457.1
+Total Private,2003,M08,458.4
+Total Private,2003,M09,459.7
+Total Private,2003,M10,460.9
+Total Private,2003,M11,462.2
+Total Private,2003,M12,463.1
+Total Private,2004,M01,464.6
+Total Private,2004,M02,465.7
+Total Private,2004,M03,468.3
+Total Private,2004,M04,470.9
+Total Private,2004,M05,472.5
+Total Private,2004,M06,475.3
+Total Private,2004,M07,474.9
+Total Private,2004,M08,475.9
+Total Private,2004,M09,476
+Total Private,2004,M10,479.8
+Total Private,2004,M11,481.5
+Total Private,2004,M12,483
+Total Private,2005,M01,486.1
+Total Private,2005,M02,487.6
+Total Private,2005,M03,489
+Total Private,2005,M04,491.4
+Total Private,2005,M05,491.6
+Total Private,2005,M06,492.3
+Total Private,2005,M07,497
+Total Private,2005,M08,498.9
+Total Private,2005,M09,501.6
+Total Private,2005,M10,502.3
+Total Private,2005,M11,505.6
+Total Private,2005,M12,508.7
+Total Private,2006,M01,510.9
+Total Private,2006,M02,513.5
+Total Private,2006,M03,516.4
+Total Private,2006,M04,519.1
+Total Private,2006,M05,520.3
+Total Private,2006,M06,522.6
+Total Private,2006,M07,523.9
+Total Private,2006,M08,526
+Total Private,2006,M09,527.2
+Total Private,2006,M10,526.6
+Total Private,2006,M11,528.6
+Total Private,2006,M12,530.3
+Total Private,2007,M01,532.3
+Total Private,2007,M02,534.5
+Total Private,2007,M03,537.1
+Total Private,2007,M04,538
+Total Private,2007,M05,539.3
+Total Private,2007,M06,540.9
+Total Private,2007,M07,538.7
+Total Private,2007,M08,538.5
+Total Private,2007,M09,537.2
+Total Private,2007,M10,537.8
+Total Private,2007,M11,539.8
+Total Private,2007,M12,538.9
+Total Private,2008,M01,535.2
+Total Private,2008,M02,535.7
+Total Private,2008,M03,535.9
+Total Private,2008,M04,535.8
+Total Private,2008,M05,535.6
+Total Private,2008,M06,534
+Total Private,2008,M07,533.3
+Total Private,2008,M08,530
+Total Private,2008,M09,527.6
+Total Private,2008,M10,521.5
+Total Private,2008,M11,515.1
+Total Private,2008,M12,511.4
+Total Private,2009,M01,504.6
+Total Private,2009,M02,501
+Total Private,2009,M03,495
+Total Private,2009,M04,489.5
+Total Private,2009,M05,488.9
+Total Private,2009,M06,488.3
+Total Private,2009,M07,486.1
+Total Private,2009,M08,484.8
+Total Private,2009,M09,485.4
+Total Private,2009,M10,486
+Total Private,2009,M11,484.9
+Total Private,2009,M12,484.1
+Total Private,2010,M01,481
+Total Private,2010,M02,482.4
+Total Private,2010,M03,483.1
+Total Private,2010,M04,483.8
+Total Private,2010,M05,483.8
+Total Private,2010,M06,482.9
+Total Private,2010,M07,484
+Total Private,2010,M08,484.7
+Total Private,2010,M09,483.9
+Total Private,2010,M10,488.5
+Total Private,2010,M11,488.3
+Total Private,2010,M12,487.7
+Total Private,2011,M01,488.8
+Total Private,2011,M02,487.7
+Total Private,2011,M03,487.3
+Total Private,2011,M04,490.5
+Total Private,2011,M05,490.2
+Total Private,2011,M06,491.4
+Total Private,2011,M07,493.7
+Total Private,2011,M08,494.7
+Total Private,2011,M09,496.6
+Total Private,2011,M10,497.5
+Total Private,2011,M11,499.4
+Total Private,2011,M12,500.7
+Total Private,2012,M01,498.8
+Total Private,2012,M02,499.7
+Total Private,2012,M03,500.6
+Total Private,2012,M04,500.7
+Total Private,2012,M05,502.3
+Total Private,2012,M06,503.8
+Total Private,2012,M07,504.2
+Total Private,2012,M08,505.6
+Total Private,2012,M09,508.4
+Total Private,2012,M10,509.3
+Total Private,2012,M11,511.4
+Total Private,2012,M12,511.6
+Total Private,2013,M01,511.9
+Total Private,2013,M02,514.2
+Total Private,2013,M03,516
+Total Private,2013,M04,517
+Total Private,2013,M05,518.8
+Total Private,2013,M06,519.5
+Total Private,2013,M07,519.9
+Total Private,2013,M08,521.4
+Total Private,2013,M09,521.4
+Total Private,2013,M10,526.1
+Total Private,2013,M11,526.7
+Total Private,2013,M12,527.9
+Total Private,2014,M01,529.2
+Total Private,2014,M02,531.3
+Total Private,2014,M03,532.3
+Total Private,2014,M04,534.4
+Total Private,2014,M05,534.6
+Total Private,2014,M06,535.5
+Total Private,2014,M07,535.8
+Total Private,2014,M08,536.5
+Total Private,2014,M09,536.9
+Total Private,2014,M10,539
+Total Private,2014,M11,540.1
+Total Private,2014,M12,542.2
+Total Private,2015,M01,544
+Total Private,2015,M02,545
+Total Private,2015,M03,547.5
+Total Private,2015,M04,547.6
+Total Private,2015,M05,549.7
+Total Private,2015,M06,551.3
+Total Private,2015,M07,553.2
+Total Private,2015,M08,554.1
+Total Private,2015,M09,556.7
+Total Private,2015,M10,558.1
+Total Private,2015,M11,559.8
+Total Private,2015,M12,561.9
+Total Private,2016,M01,562.9
+Total Private,2016,M02,565.9
+Total Private,2016,M03,568.2
+Total Private,2016,M04,569.4
+Total Private,2016,M05,569.8
+Total Private,2016,M06,570.9
+Total Private,2016,M07,574.7
+Total Private,2016,M08,576.2
+Total Private,2016,M09,578.3
+Total Private,2016,M10,578.3
+Total Private,2016,M11,580.9
+Total Private,2016,M12,581.8
+Total Private,2017,M01,583.2
+Total Private,2017,M02,584.7
+Total Private,2017,M03,588
+Total Private,2017,M04,587.4
+Total Private,2017,M05,589.4
+Total Private,2017,M06,591.8
+Total Private,2017,M07,591.5
+Total Private,2017,M08,594.1
+Total Private,2017,M09,596.1
+Total Private,2017,M10,596.3
+Total Private,2017,M11,597.7
+Total Private,2017,M12,599.7
+Total Private,2018,M01,602.8
+Total Private,2018,M02,605.8
+Total Private,2018,M03,606.7
+Total Private,2018,M04,608.7
+Total Private,2018,M05,611.3
+Total Private,2018,M06,614.2
+Total Private,2018,M07,615.1
+Total Private,2018,M08,616.5
+Total Private,2018,M09,616.8
+Total Private,2018,M10,620
+Total Private,2018,M11,621.1
+Total Private,2018,M12,622.6
+Total Private,2019,M01,625.2
+Total Private,2019,M02,625.3
+Total Private,2019,M03,625.9
+Total Private,2019,M04,629
+Total Private,2019,M05,631.8
+Total Private,2019,M06,632.9
+Total Private,2019,M07,634.1
+Total Private,2019,M08,636.9
+Total Private,2019,M09,635.9
+Total Private,2019,M10,639.4
+Total Private,2019,M11,642.4
+Total Private,2019,M12,643.7
+Total Private,2020,M01,645.2
+Total Private,2020,M02,645.7
+Total Private,2020,M03,645.8
+Total Private,2020,M04,572.5
+Total Private,2020,M05,600.6
+Total Private,2020,M06,621.4
+Total Private,2020,M07,625.2
+Total Private,2020,M08,632.6
+Total Private,2020,M09,637
+Total Private,2020,M10,643.3
+Total Private,2020,M11,647.3
+Total Private,2020,M12,651.9
+"Trade, Transportation, and Utilities",2000,M01,118
+"Trade, Transportation, and Utilities",2000,M02,118.2
+"Trade, Transportation, and Utilities",2000,M03,118.5
+"Trade, Transportation, and Utilities",2000,M04,119.5
+"Trade, Transportation, and Utilities",2000,M05,119.8
+"Trade, Transportation, and Utilities",2000,M06,120.3
+"Trade, Transportation, and Utilities",2000,M07,121.1
+"Trade, Transportation, and Utilities",2000,M08,122.9
+"Trade, Transportation, and Utilities",2000,M09,122.6
+"Trade, Transportation, and Utilities",2000,M10,122.1
+"Trade, Transportation, and Utilities",2000,M11,121.8
+"Trade, Transportation, and Utilities",2000,M12,121.3
+"Trade, Transportation, and Utilities",2001,M01,117.4
+"Trade, Transportation, and Utilities",2001,M02,117.2
+"Trade, Transportation, and Utilities",2001,M03,117.3
+"Trade, Transportation, and Utilities",2001,M04,116.8
+"Trade, Transportation, and Utilities",2001,M05,116.7
+"Trade, Transportation, and Utilities",2001,M06,116.5
+"Trade, Transportation, and Utilities",2001,M07,115.1
+"Trade, Transportation, and Utilities",2001,M08,115.3
+"Trade, Transportation, and Utilities",2001,M09,115.2
+"Trade, Transportation, and Utilities",2001,M10,114.7
+"Trade, Transportation, and Utilities",2001,M11,114.5
+"Trade, Transportation, and Utilities",2001,M12,114.5
+"Trade, Transportation, and Utilities",2002,M01,115
+"Trade, Transportation, and Utilities",2002,M02,114.8
+"Trade, Transportation, and Utilities",2002,M03,114.6
+"Trade, Transportation, and Utilities",2002,M04,115
+"Trade, Transportation, and Utilities",2002,M05,115.3
+"Trade, Transportation, and Utilities",2002,M06,115
+"Trade, Transportation, and Utilities",2002,M07,114.9
+"Trade, Transportation, and Utilities",2002,M08,115.1
+"Trade, Transportation, and Utilities",2002,M09,114.9
+"Trade, Transportation, and Utilities",2002,M10,114.8
+"Trade, Transportation, and Utilities",2002,M11,114.9
+"Trade, Transportation, and Utilities",2002,M12,115
+"Trade, Transportation, and Utilities",2003,M01,115.1
+"Trade, Transportation, and Utilities",2003,M02,115
+"Trade, Transportation, and Utilities",2003,M03,115.1
+"Trade, Transportation, and Utilities",2003,M04,114.6
+"Trade, Transportation, and Utilities",2003,M05,114.3
+"Trade, Transportation, and Utilities",2003,M06,114.5
+"Trade, Transportation, and Utilities",2003,M07,114.7
+"Trade, Transportation, and Utilities",2003,M08,115.2
+"Trade, Transportation, and Utilities",2003,M09,114.9
+"Trade, Transportation, and Utilities",2003,M10,114.9
+"Trade, Transportation, and Utilities",2003,M11,115.2
+"Trade, Transportation, and Utilities",2003,M12,115.4
+"Trade, Transportation, and Utilities",2004,M01,115.3
+"Trade, Transportation, and Utilities",2004,M02,115.5
+"Trade, Transportation, and Utilities",2004,M03,115.9
+"Trade, Transportation, and Utilities",2004,M04,116.4
+"Trade, Transportation, and Utilities",2004,M05,117.1
+"Trade, Transportation, and Utilities",2004,M06,117.2
+"Trade, Transportation, and Utilities",2004,M07,117.4
+"Trade, Transportation, and Utilities",2004,M08,117.1
+"Trade, Transportation, and Utilities",2004,M09,117
+"Trade, Transportation, and Utilities",2004,M10,117.8
+"Trade, Transportation, and Utilities",2004,M11,118.1
+"Trade, Transportation, and Utilities",2004,M12,118.7
+"Trade, Transportation, and Utilities",2005,M01,119.1
+"Trade, Transportation, and Utilities",2005,M02,119.8
+"Trade, Transportation, and Utilities",2005,M03,120.3
+"Trade, Transportation, and Utilities",2005,M04,120.8
+"Trade, Transportation, and Utilities",2005,M05,120.9
+"Trade, Transportation, and Utilities",2005,M06,121.3
+"Trade, Transportation, and Utilities",2005,M07,122.1
+"Trade, Transportation, and Utilities",2005,M08,122.6
+"Trade, Transportation, and Utilities",2005,M09,123
+"Trade, Transportation, and Utilities",2005,M10,122.9
+"Trade, Transportation, and Utilities",2005,M11,123.6
+"Trade, Transportation, and Utilities",2005,M12,124.2
+"Trade, Transportation, and Utilities",2006,M01,124
+"Trade, Transportation, and Utilities",2006,M02,124.5
+"Trade, Transportation, and Utilities",2006,M03,124.9
+"Trade, Transportation, and Utilities",2006,M04,125.7
+"Trade, Transportation, and Utilities",2006,M05,126.1
+"Trade, Transportation, and Utilities",2006,M06,126.8
+"Trade, Transportation, and Utilities",2006,M07,126.4
+"Trade, Transportation, and Utilities",2006,M08,127.1
+"Trade, Transportation, and Utilities",2006,M09,127.7
+"Trade, Transportation, and Utilities",2006,M10,127.9
+"Trade, Transportation, and Utilities",2006,M11,128.6
+"Trade, Transportation, and Utilities",2006,M12,129.1
+"Trade, Transportation, and Utilities",2007,M01,130
+"Trade, Transportation, and Utilities",2007,M02,130.4
+"Trade, Transportation, and Utilities",2007,M03,131.5
+"Trade, Transportation, and Utilities",2007,M04,131.2
+"Trade, Transportation, and Utilities",2007,M05,131
+"Trade, Transportation, and Utilities",2007,M06,131.2
+"Trade, Transportation, and Utilities",2007,M07,131
+"Trade, Transportation, and Utilities",2007,M08,131.2
+"Trade, Transportation, and Utilities",2007,M09,130.9
+"Trade, Transportation, and Utilities",2007,M10,131.5
+"Trade, Transportation, and Utilities",2007,M11,132.4
+"Trade, Transportation, and Utilities",2007,M12,132.2
+"Trade, Transportation, and Utilities",2008,M01,131.7
+"Trade, Transportation, and Utilities",2008,M02,131.7
+"Trade, Transportation, and Utilities",2008,M03,131.6
+"Trade, Transportation, and Utilities",2008,M04,131.3
+"Trade, Transportation, and Utilities",2008,M05,131.2
+"Trade, Transportation, and Utilities",2008,M06,131
+"Trade, Transportation, and Utilities",2008,M07,131
+"Trade, Transportation, and Utilities",2008,M08,130.4
+"Trade, Transportation, and Utilities",2008,M09,129.4
+"Trade, Transportation, and Utilities",2008,M10,128.7
+"Trade, Transportation, and Utilities",2008,M11,127.8
+"Trade, Transportation, and Utilities",2008,M12,127.2
+"Trade, Transportation, and Utilities",2009,M01,124.4
+"Trade, Transportation, and Utilities",2009,M02,123.8
+"Trade, Transportation, and Utilities",2009,M03,122.9
+"Trade, Transportation, and Utilities",2009,M04,121.7
+"Trade, Transportation, and Utilities",2009,M05,121.6
+"Trade, Transportation, and Utilities",2009,M06,121
+"Trade, Transportation, and Utilities",2009,M07,120.3
+"Trade, Transportation, and Utilities",2009,M08,119.8
+"Trade, Transportation, and Utilities",2009,M09,119.9
+"Trade, Transportation, and Utilities",2009,M10,119.6
+"Trade, Transportation, and Utilities",2009,M11,119.3
+"Trade, Transportation, and Utilities",2009,M12,118.8
+"Trade, Transportation, and Utilities",2010,M01,119.3
+"Trade, Transportation, and Utilities",2010,M02,119.1
+"Trade, Transportation, and Utilities",2010,M03,119.1
+"Trade, Transportation, and Utilities",2010,M04,119.3
+"Trade, Transportation, and Utilities",2010,M05,119.5
+"Trade, Transportation, and Utilities",2010,M06,119.4
+"Trade, Transportation, and Utilities",2010,M07,119.3
+"Trade, Transportation, and Utilities",2010,M08,119.7
+"Trade, Transportation, and Utilities",2010,M09,118.8
+"Trade, Transportation, and Utilities",2010,M10,119.7
+"Trade, Transportation, and Utilities",2010,M11,119.4
+"Trade, Transportation, and Utilities",2010,M12,119.5
+"Trade, Transportation, and Utilities",2011,M01,119.2
+"Trade, Transportation, and Utilities",2011,M02,119.4
+"Trade, Transportation, and Utilities",2011,M03,119.4
+"Trade, Transportation, and Utilities",2011,M04,120
+"Trade, Transportation, and Utilities",2011,M05,120
+"Trade, Transportation, and Utilities",2011,M06,120
+"Trade, Transportation, and Utilities",2011,M07,120.7
+"Trade, Transportation, and Utilities",2011,M08,121.2
+"Trade, Transportation, and Utilities",2011,M09,121.7
+"Trade, Transportation, and Utilities",2011,M10,121.8
+"Trade, Transportation, and Utilities",2011,M11,122.1
+"Trade, Transportation, and Utilities",2011,M12,122.4
+"Trade, Transportation, and Utilities",2012,M01,123
+"Trade, Transportation, and Utilities",2012,M02,122.9
+"Trade, Transportation, and Utilities",2012,M03,123.2
+"Trade, Transportation, and Utilities",2012,M04,122.6
+"Trade, Transportation, and Utilities",2012,M05,123.3
+"Trade, Transportation, and Utilities",2012,M06,123.8
+"Trade, Transportation, and Utilities",2012,M07,124
+"Trade, Transportation, and Utilities",2012,M08,124
+"Trade, Transportation, and Utilities",2012,M09,124.5
+"Trade, Transportation, and Utilities",2012,M10,124.7
+"Trade, Transportation, and Utilities",2012,M11,125.2
+"Trade, Transportation, and Utilities",2012,M12,125.1
+"Trade, Transportation, and Utilities",2013,M01,124.9
+"Trade, Transportation, and Utilities",2013,M02,125.6
+"Trade, Transportation, and Utilities",2013,M03,125.5
+"Trade, Transportation, and Utilities",2013,M04,125.7
+"Trade, Transportation, and Utilities",2013,M05,126.1
+"Trade, Transportation, and Utilities",2013,M06,126.4
+"Trade, Transportation, and Utilities",2013,M07,126.6
+"Trade, Transportation, and Utilities",2013,M08,126.8
+"Trade, Transportation, and Utilities",2013,M09,127
+"Trade, Transportation, and Utilities",2013,M10,127.2
+"Trade, Transportation, and Utilities",2013,M11,127
+"Trade, Transportation, and Utilities",2013,M12,127.5
+"Trade, Transportation, and Utilities",2014,M01,128
+"Trade, Transportation, and Utilities",2014,M02,128
+"Trade, Transportation, and Utilities",2014,M03,128.4
+"Trade, Transportation, and Utilities",2014,M04,129.1
+"Trade, Transportation, and Utilities",2014,M05,129.2
+"Trade, Transportation, and Utilities",2014,M06,129.8
+"Trade, Transportation, and Utilities",2014,M07,129.7
+"Trade, Transportation, and Utilities",2014,M08,129.7
+"Trade, Transportation, and Utilities",2014,M09,129.8
+"Trade, Transportation, and Utilities",2014,M10,130.2
+"Trade, Transportation, and Utilities",2014,M11,130.8
+"Trade, Transportation, and Utilities",2014,M12,131.1
+"Trade, Transportation, and Utilities",2015,M01,131.6
+"Trade, Transportation, and Utilities",2015,M02,132
+"Trade, Transportation, and Utilities",2015,M03,132.6
+"Trade, Transportation, and Utilities",2015,M04,132.8
+"Trade, Transportation, and Utilities",2015,M05,133.3
+"Trade, Transportation, and Utilities",2015,M06,133.7
+"Trade, Transportation, and Utilities",2015,M07,134
+"Trade, Transportation, and Utilities",2015,M08,133.9
+"Trade, Transportation, and Utilities",2015,M09,134.3
+"Trade, Transportation, and Utilities",2015,M10,134.7
+"Trade, Transportation, and Utilities",2015,M11,135.3
+"Trade, Transportation, and Utilities",2015,M12,135.7
+"Trade, Transportation, and Utilities",2016,M01,134.8
+"Trade, Transportation, and Utilities",2016,M02,135.5
+"Trade, Transportation, and Utilities",2016,M03,135.7
+"Trade, Transportation, and Utilities",2016,M04,136
+"Trade, Transportation, and Utilities",2016,M05,135.6
+"Trade, Transportation, and Utilities",2016,M06,135.6
+"Trade, Transportation, and Utilities",2016,M07,136.2
+"Trade, Transportation, and Utilities",2016,M08,136.6
+"Trade, Transportation, and Utilities",2016,M09,137.2
+"Trade, Transportation, and Utilities",2016,M10,137.3
+"Trade, Transportation, and Utilities",2016,M11,137.5
+"Trade, Transportation, and Utilities",2016,M12,137.4
+"Trade, Transportation, and Utilities",2017,M01,137
+"Trade, Transportation, and Utilities",2017,M02,137.3
+"Trade, Transportation, and Utilities",2017,M03,137.3
+"Trade, Transportation, and Utilities",2017,M04,137.3
+"Trade, Transportation, and Utilities",2017,M05,137.6
+"Trade, Transportation, and Utilities",2017,M06,137.9
+"Trade, Transportation, and Utilities",2017,M07,138.1
+"Trade, Transportation, and Utilities",2017,M08,138.3
+"Trade, Transportation, and Utilities",2017,M09,138.4
+"Trade, Transportation, and Utilities",2017,M10,138.8
+"Trade, Transportation, and Utilities",2017,M11,138.9
+"Trade, Transportation, and Utilities",2017,M12,139.6
+"Trade, Transportation, and Utilities",2018,M01,139.8
+"Trade, Transportation, and Utilities",2018,M02,140.2
+"Trade, Transportation, and Utilities",2018,M03,140.1
+"Trade, Transportation, and Utilities",2018,M04,140.3
+"Trade, Transportation, and Utilities",2018,M05,141.1
+"Trade, Transportation, and Utilities",2018,M06,141.3
+"Trade, Transportation, and Utilities",2018,M07,141.6
+"Trade, Transportation, and Utilities",2018,M08,142.2
+"Trade, Transportation, and Utilities",2018,M09,142.1
+"Trade, Transportation, and Utilities",2018,M10,141.8
+"Trade, Transportation, and Utilities",2018,M11,142
+"Trade, Transportation, and Utilities",2018,M12,142.1
+"Trade, Transportation, and Utilities",2019,M01,142.8
+"Trade, Transportation, and Utilities",2019,M02,142.6
+"Trade, Transportation, and Utilities",2019,M03,142.7
+"Trade, Transportation, and Utilities",2019,M04,143.5
+"Trade, Transportation, and Utilities",2019,M05,143.7
+"Trade, Transportation, and Utilities",2019,M06,143.7
+"Trade, Transportation, and Utilities",2019,M07,143.4
+"Trade, Transportation, and Utilities",2019,M08,144
+"Trade, Transportation, and Utilities",2019,M09,144.2
+"Trade, Transportation, and Utilities",2019,M10,144.4
+"Trade, Transportation, and Utilities",2019,M11,145.1
+"Trade, Transportation, and Utilities",2019,M12,145.3
+"Trade, Transportation, and Utilities",2020,M01,145.9
+"Trade, Transportation, and Utilities",2020,M02,145.5
+"Trade, Transportation, and Utilities",2020,M03,145.7
+"Trade, Transportation, and Utilities",2020,M04,133.3
+"Trade, Transportation, and Utilities",2020,M05,139.2
+"Trade, Transportation, and Utilities",2020,M06,143.3
+"Trade, Transportation, and Utilities",2020,M07,144.1
+"Trade, Transportation, and Utilities",2020,M08,145.8
+"Trade, Transportation, and Utilities",2020,M09,146.9
+"Trade, Transportation, and Utilities",2020,M10,147.9
+"Trade, Transportation, and Utilities",2020,M11,149.6
+"Trade, Transportation, and Utilities",2020,M12,151.4
+Transportation and Utilities,2000,M01,19.1
+Transportation and Utilities,2000,M02,19.3
+Transportation and Utilities,2000,M03,19.2
+Transportation and Utilities,2000,M04,19.3
+Transportation and Utilities,2000,M05,19.3
+Transportation and Utilities,2000,M06,19.5
+Transportation and Utilities,2000,M07,19.6
+Transportation and Utilities,2000,M08,19.9
+Transportation and Utilities,2000,M09,19.6
+Transportation and Utilities,2000,M10,19.4
+Transportation and Utilities,2000,M11,19.4
+Transportation and Utilities,2000,M12,20
+Transportation and Utilities,2001,M01,19.9
+Transportation and Utilities,2001,M02,19.7
+Transportation and Utilities,2001,M03,19.9
+Transportation and Utilities,2001,M04,19.9
+Transportation and Utilities,2001,M05,19.9
+Transportation and Utilities,2001,M06,19.8
+Transportation and Utilities,2001,M07,19.7
+Transportation and Utilities,2001,M08,19.7
+Transportation and Utilities,2001,M09,19.7
+Transportation and Utilities,2001,M10,19.3
+Transportation and Utilities,2001,M11,19.3
+Transportation and Utilities,2001,M12,19.2
+Transportation and Utilities,2002,M01,19.2
+Transportation and Utilities,2002,M02,19.3
+Transportation and Utilities,2002,M03,19.2
+Transportation and Utilities,2002,M04,19.3
+Transportation and Utilities,2002,M05,19.4
+Transportation and Utilities,2002,M06,19.3
+Transportation and Utilities,2002,M07,19.2
+Transportation and Utilities,2002,M08,19.4
+Transportation and Utilities,2002,M09,19.4
+Transportation and Utilities,2002,M10,19.5
+Transportation and Utilities,2002,M11,19.4
+Transportation and Utilities,2002,M12,19.4
+Transportation and Utilities,2003,M01,19.7
+Transportation and Utilities,2003,M02,19.5
+Transportation and Utilities,2003,M03,19.6
+Transportation and Utilities,2003,M04,19.2
+Transportation and Utilities,2003,M05,19.1
+Transportation and Utilities,2003,M06,19.2
+Transportation and Utilities,2003,M07,19.4
+Transportation and Utilities,2003,M08,19.4
+Transportation and Utilities,2003,M09,19.4
+Transportation and Utilities,2003,M10,19.4
+Transportation and Utilities,2003,M11,19.4
+Transportation and Utilities,2003,M12,19.5
+Transportation and Utilities,2004,M01,19.5
+Transportation and Utilities,2004,M02,19.5
+Transportation and Utilities,2004,M03,19.7
+Transportation and Utilities,2004,M04,19.7
+Transportation and Utilities,2004,M05,19.8
+Transportation and Utilities,2004,M06,19.8
+Transportation and Utilities,2004,M07,19.7
+Transportation and Utilities,2004,M08,19.5
+Transportation and Utilities,2004,M09,19.5
+Transportation and Utilities,2004,M10,19.5
+Transportation and Utilities,2004,M11,19.6
+Transportation and Utilities,2004,M12,19.7
+Transportation and Utilities,2005,M01,19.5
+Transportation and Utilities,2005,M02,19.8
+Transportation and Utilities,2005,M03,19.8
+Transportation and Utilities,2005,M04,19.8
+Transportation and Utilities,2005,M05,19.8
+Transportation and Utilities,2005,M06,19.9
+Transportation and Utilities,2005,M07,20.3
+Transportation and Utilities,2005,M08,20.3
+Transportation and Utilities,2005,M09,20.3
+Transportation and Utilities,2005,M10,20.2
+Transportation and Utilities,2005,M11,20.3
+Transportation and Utilities,2005,M12,20.4
+Transportation and Utilities,2006,M01,20.4
+Transportation and Utilities,2006,M02,20.5
+Transportation and Utilities,2006,M03,20.6
+Transportation and Utilities,2006,M04,20.8
+Transportation and Utilities,2006,M05,20.8
+Transportation and Utilities,2006,M06,21
+Transportation and Utilities,2006,M07,20.9
+Transportation and Utilities,2006,M08,21
+Transportation and Utilities,2006,M09,21
+Transportation and Utilities,2006,M10,20.8
+Transportation and Utilities,2006,M11,21
+Transportation and Utilities,2006,M12,21.2
+Transportation and Utilities,2007,M01,21.4
+Transportation and Utilities,2007,M02,21.4
+Transportation and Utilities,2007,M03,21.5
+Transportation and Utilities,2007,M04,21.5
+Transportation and Utilities,2007,M05,21.6
+Transportation and Utilities,2007,M06,21.7
+Transportation and Utilities,2007,M07,21.6
+Transportation and Utilities,2007,M08,21.6
+Transportation and Utilities,2007,M09,21.6
+Transportation and Utilities,2007,M10,21.8
+Transportation and Utilities,2007,M11,21.9
+Transportation and Utilities,2007,M12,21.7
+Transportation and Utilities,2008,M01,21.6
+Transportation and Utilities,2008,M02,21.6
+Transportation and Utilities,2008,M03,21.7
+Transportation and Utilities,2008,M04,21.8
+Transportation and Utilities,2008,M05,21.9
+Transportation and Utilities,2008,M06,21.9
+Transportation and Utilities,2008,M07,22
+Transportation and Utilities,2008,M08,21.9
+Transportation and Utilities,2008,M09,21.7
+Transportation and Utilities,2008,M10,21.6
+Transportation and Utilities,2008,M11,21.5
+Transportation and Utilities,2008,M12,21.5
+Transportation and Utilities,2009,M01,21.3
+Transportation and Utilities,2009,M02,21.1
+Transportation and Utilities,2009,M03,20.9
+Transportation and Utilities,2009,M04,20.8
+Transportation and Utilities,2009,M05,20.7
+Transportation and Utilities,2009,M06,20.4
+Transportation and Utilities,2009,M07,20.3
+Transportation and Utilities,2009,M08,20.4
+Transportation and Utilities,2009,M09,20.6
+Transportation and Utilities,2009,M10,20.7
+Transportation and Utilities,2009,M11,20.7
+Transportation and Utilities,2009,M12,20.4
+Transportation and Utilities,2010,M01,20.5
+Transportation and Utilities,2010,M02,20.6
+Transportation and Utilities,2010,M03,20.4
+Transportation and Utilities,2010,M04,20.5
+Transportation and Utilities,2010,M05,20.6
+Transportation and Utilities,2010,M06,20.7
+Transportation and Utilities,2010,M07,20.9
+Transportation and Utilities,2010,M08,20.8
+Transportation and Utilities,2010,M09,20.7
+Transportation and Utilities,2010,M10,20.8
+Transportation and Utilities,2010,M11,20.9
+Transportation and Utilities,2010,M12,20.9
+Transportation and Utilities,2011,M01,20.9
+Transportation and Utilities,2011,M02,21
+Transportation and Utilities,2011,M03,21.1
+Transportation and Utilities,2011,M04,21.3
+Transportation and Utilities,2011,M05,21.1
+Transportation and Utilities,2011,M06,21
+Transportation and Utilities,2011,M07,21.3
+Transportation and Utilities,2011,M08,21.4
+Transportation and Utilities,2011,M09,21.4
+Transportation and Utilities,2011,M10,21.2
+Transportation and Utilities,2011,M11,21.2
+Transportation and Utilities,2011,M12,21.3
+Transportation and Utilities,2012,M01,21.5
+Transportation and Utilities,2012,M02,21.4
+Transportation and Utilities,2012,M03,21.4
+Transportation and Utilities,2012,M04,21.4
+Transportation and Utilities,2012,M05,21.4
+Transportation and Utilities,2012,M06,21.5
+Transportation and Utilities,2012,M07,21.5
+Transportation and Utilities,2012,M08,21.6
+Transportation and Utilities,2012,M09,21.7
+Transportation and Utilities,2012,M10,21.7
+Transportation and Utilities,2012,M11,21.6
+Transportation and Utilities,2012,M12,21.6
+Transportation and Utilities,2013,M01,21.6
+Transportation and Utilities,2013,M02,21.6
+Transportation and Utilities,2013,M03,21.6
+Transportation and Utilities,2013,M04,21.4
+Transportation and Utilities,2013,M05,21.5
+Transportation and Utilities,2013,M06,21.5
+Transportation and Utilities,2013,M07,21.4
+Transportation and Utilities,2013,M08,21.4
+Transportation and Utilities,2013,M09,21.3
+Transportation and Utilities,2013,M10,21.6
+Transportation and Utilities,2013,M11,21.7
+Transportation and Utilities,2013,M12,21.7
+Transportation and Utilities,2014,M01,22
+Transportation and Utilities,2014,M02,22.1
+Transportation and Utilities,2014,M03,21.9
+Transportation and Utilities,2014,M04,22.3
+Transportation and Utilities,2014,M05,22.2
+Transportation and Utilities,2014,M06,22.2
+Transportation and Utilities,2014,M07,22.4
+Transportation and Utilities,2014,M08,22.6
+Transportation and Utilities,2014,M09,22.7
+Transportation and Utilities,2014,M10,22.7
+Transportation and Utilities,2014,M11,22.9
+Transportation and Utilities,2014,M12,23
+Transportation and Utilities,2015,M01,23.2
+Transportation and Utilities,2015,M02,23.1
+Transportation and Utilities,2015,M03,23.3
+Transportation and Utilities,2015,M04,23.4
+Transportation and Utilities,2015,M05,23.4
+Transportation and Utilities,2015,M06,23.4
+Transportation and Utilities,2015,M07,23.4
+Transportation and Utilities,2015,M08,23.3
+Transportation and Utilities,2015,M09,23.4
+Transportation and Utilities,2015,M10,23.5
+Transportation and Utilities,2015,M11,23.6
+Transportation and Utilities,2015,M12,23.7
+Transportation and Utilities,2016,M01,23.5
+Transportation and Utilities,2016,M02,23.6
+Transportation and Utilities,2016,M03,23.6
+Transportation and Utilities,2016,M04,23.7
+Transportation and Utilities,2016,M05,23.6
+Transportation and Utilities,2016,M06,23.5
+Transportation and Utilities,2016,M07,23.6
+Transportation and Utilities,2016,M08,23.6
+Transportation and Utilities,2016,M09,23.8
+Transportation and Utilities,2016,M10,23.8
+Transportation and Utilities,2016,M11,23.8
+Transportation and Utilities,2016,M12,23.9
+Transportation and Utilities,2017,M01,23.6
+Transportation and Utilities,2017,M02,23.8
+Transportation and Utilities,2017,M03,23.8
+Transportation and Utilities,2017,M04,24
+Transportation and Utilities,2017,M05,24.3
+Transportation and Utilities,2017,M06,24.3
+Transportation and Utilities,2017,M07,24.3
+Transportation and Utilities,2017,M08,24.3
+Transportation and Utilities,2017,M09,24.2
+Transportation and Utilities,2017,M10,24.5
+Transportation and Utilities,2017,M11,24.6
+Transportation and Utilities,2017,M12,24.8
+Transportation and Utilities,2018,M01,24.8
+Transportation and Utilities,2018,M02,25.1
+Transportation and Utilities,2018,M03,25.1
+Transportation and Utilities,2018,M04,25.3
+Transportation and Utilities,2018,M05,25.5
+Transportation and Utilities,2018,M06,25.5
+Transportation and Utilities,2018,M07,25.6
+Transportation and Utilities,2018,M08,25.8
+Transportation and Utilities,2018,M09,25.8
+Transportation and Utilities,2018,M10,25.5
+Transportation and Utilities,2018,M11,25.6
+Transportation and Utilities,2018,M12,25.6
+Transportation and Utilities,2019,M01,25.9
+Transportation and Utilities,2019,M02,25.6
+Transportation and Utilities,2019,M03,25.7
+Transportation and Utilities,2019,M04,26
+Transportation and Utilities,2019,M05,26.2
+Transportation and Utilities,2019,M06,26.3
+Transportation and Utilities,2019,M07,26.2
+Transportation and Utilities,2019,M08,26.5
+Transportation and Utilities,2019,M09,26.6
+Transportation and Utilities,2019,M10,26.6
+Transportation and Utilities,2019,M11,26.8
+Transportation and Utilities,2019,M12,27
+Transportation and Utilities,2020,M01,27.3
+Transportation and Utilities,2020,M02,27
+Transportation and Utilities,2020,M03,27
+Transportation and Utilities,2020,M04,25.1
+Transportation and Utilities,2020,M05,25.6
+Transportation and Utilities,2020,M06,26.1
+Transportation and Utilities,2020,M07,26.7
+Transportation and Utilities,2020,M08,27
+Transportation and Utilities,2020,M09,27.3
+Transportation and Utilities,2020,M10,27.6
+Transportation and Utilities,2020,M11,29
+Transportation and Utilities,2020,M12,30.6
+Wholesale Trade,2000,M01,24
+Wholesale Trade,2000,M02,23.9
+Wholesale Trade,2000,M03,23.8
+Wholesale Trade,2000,M04,24.1
+Wholesale Trade,2000,M05,24.1
+Wholesale Trade,2000,M06,24.1
+Wholesale Trade,2000,M07,24.2
+Wholesale Trade,2000,M08,24.3
+Wholesale Trade,2000,M09,24.4
+Wholesale Trade,2000,M10,24.2
+Wholesale Trade,2000,M11,24.1
+Wholesale Trade,2000,M12,24.1
+Wholesale Trade,2001,M01,24.1
+Wholesale Trade,2001,M02,24
+Wholesale Trade,2001,M03,24
+Wholesale Trade,2001,M04,23.9
+Wholesale Trade,2001,M05,23.9
+Wholesale Trade,2001,M06,23.8
+Wholesale Trade,2001,M07,23.3
+Wholesale Trade,2001,M08,23.3
+Wholesale Trade,2001,M09,23.3
+Wholesale Trade,2001,M10,23.4
+Wholesale Trade,2001,M11,23.4
+Wholesale Trade,2001,M12,23.3
+Wholesale Trade,2002,M01,23.3
+Wholesale Trade,2002,M02,23.3
+Wholesale Trade,2002,M03,23.2
+Wholesale Trade,2002,M04,23.3
+Wholesale Trade,2002,M05,23.3
+Wholesale Trade,2002,M06,23.3
+Wholesale Trade,2002,M07,23.1
+Wholesale Trade,2002,M08,23.2
+Wholesale Trade,2002,M09,23.1
+Wholesale Trade,2002,M10,23.1
+Wholesale Trade,2002,M11,23.3
+Wholesale Trade,2002,M12,23.1
+Wholesale Trade,2003,M01,23
+Wholesale Trade,2003,M02,23
+Wholesale Trade,2003,M03,22.7
+Wholesale Trade,2003,M04,23.1
+Wholesale Trade,2003,M05,23
+Wholesale Trade,2003,M06,23
+Wholesale Trade,2003,M07,23.1
+Wholesale Trade,2003,M08,23.2
+Wholesale Trade,2003,M09,23
+Wholesale Trade,2003,M10,22.7
+Wholesale Trade,2003,M11,22.8
+Wholesale Trade,2003,M12,23
+Wholesale Trade,2004,M01,23.1
+Wholesale Trade,2004,M02,23.1
+Wholesale Trade,2004,M03,23.2
+Wholesale Trade,2004,M04,23.2
+Wholesale Trade,2004,M05,23.3
+Wholesale Trade,2004,M06,23.5
+Wholesale Trade,2004,M07,23.8
+Wholesale Trade,2004,M08,23.8
+Wholesale Trade,2004,M09,23.8
+Wholesale Trade,2004,M10,23.9
+Wholesale Trade,2004,M11,23.9
+Wholesale Trade,2004,M12,23.9
+Wholesale Trade,2005,M01,24.7
+Wholesale Trade,2005,M02,24.8
+Wholesale Trade,2005,M03,24.9
+Wholesale Trade,2005,M04,25
+Wholesale Trade,2005,M05,24.9
+Wholesale Trade,2005,M06,24.8
+Wholesale Trade,2005,M07,24.8
+Wholesale Trade,2005,M08,24.8
+Wholesale Trade,2005,M09,25
+Wholesale Trade,2005,M10,25
+Wholesale Trade,2005,M11,25
+Wholesale Trade,2005,M12,25.1
+Wholesale Trade,2006,M01,24.8
+Wholesale Trade,2006,M02,25
+Wholesale Trade,2006,M03,25
+Wholesale Trade,2006,M04,25.3
+Wholesale Trade,2006,M05,25.3
+Wholesale Trade,2006,M06,25.5
+Wholesale Trade,2006,M07,25.2
+Wholesale Trade,2006,M08,25.2
+Wholesale Trade,2006,M09,25.4
+Wholesale Trade,2006,M10,25.4
+Wholesale Trade,2006,M11,25.7
+Wholesale Trade,2006,M12,25.7
+Wholesale Trade,2007,M01,26
+Wholesale Trade,2007,M02,26.1
+Wholesale Trade,2007,M03,26.2
+Wholesale Trade,2007,M04,26.3
+Wholesale Trade,2007,M05,26.1
+Wholesale Trade,2007,M06,26.2
+Wholesale Trade,2007,M07,26.1
+Wholesale Trade,2007,M08,26.3
+Wholesale Trade,2007,M09,26.2
+Wholesale Trade,2007,M10,26.1
+Wholesale Trade,2007,M11,26.2
+Wholesale Trade,2007,M12,26.3
+Wholesale Trade,2008,M01,26.3
+Wholesale Trade,2008,M02,26.3
+Wholesale Trade,2008,M03,26.3
+Wholesale Trade,2008,M04,26.2
+Wholesale Trade,2008,M05,26.2
+Wholesale Trade,2008,M06,26.2
+Wholesale Trade,2008,M07,26
+Wholesale Trade,2008,M08,26
+Wholesale Trade,2008,M09,26
+Wholesale Trade,2008,M10,25.8
+Wholesale Trade,2008,M11,25.7
+Wholesale Trade,2008,M12,25.6
+Wholesale Trade,2009,M01,25.3
+Wholesale Trade,2009,M02,25.1
+Wholesale Trade,2009,M03,24.9
+Wholesale Trade,2009,M04,24.6
+Wholesale Trade,2009,M05,24.5
+Wholesale Trade,2009,M06,24.4
+Wholesale Trade,2009,M07,24.2
+Wholesale Trade,2009,M08,23.9
+Wholesale Trade,2009,M09,24
+Wholesale Trade,2009,M10,24
+Wholesale Trade,2009,M11,24
+Wholesale Trade,2009,M12,23.8
+Wholesale Trade,2010,M01,24.2
+Wholesale Trade,2010,M02,24.1
+Wholesale Trade,2010,M03,24.1
+Wholesale Trade,2010,M04,24.2
+Wholesale Trade,2010,M05,24.3
+Wholesale Trade,2010,M06,24.3
+Wholesale Trade,2010,M07,24.2
+Wholesale Trade,2010,M08,24.5
+Wholesale Trade,2010,M09,24.1
+Wholesale Trade,2010,M10,24.5
+Wholesale Trade,2010,M11,24.4
+Wholesale Trade,2010,M12,24.5
+Wholesale Trade,2011,M01,24.5
+Wholesale Trade,2011,M02,24.4
+Wholesale Trade,2011,M03,24.4
+Wholesale Trade,2011,M04,24.6
+Wholesale Trade,2011,M05,24.7
+Wholesale Trade,2011,M06,24.7
+Wholesale Trade,2011,M07,24.8
+Wholesale Trade,2011,M08,25
+Wholesale Trade,2011,M09,25.1
+Wholesale Trade,2011,M10,25.2
+Wholesale Trade,2011,M11,25.2
+Wholesale Trade,2011,M12,25.3
+Wholesale Trade,2012,M01,25.4
+Wholesale Trade,2012,M02,25.4
+Wholesale Trade,2012,M03,25.6
+Wholesale Trade,2012,M04,25.6
+Wholesale Trade,2012,M05,25.8
+Wholesale Trade,2012,M06,25.9
+Wholesale Trade,2012,M07,26
+Wholesale Trade,2012,M08,25.9
+Wholesale Trade,2012,M09,26.1
+Wholesale Trade,2012,M10,26.1
+Wholesale Trade,2012,M11,26.3
+Wholesale Trade,2012,M12,26.2
+Wholesale Trade,2013,M01,26.4
+Wholesale Trade,2013,M02,26.6
+Wholesale Trade,2013,M03,26.5
+Wholesale Trade,2013,M04,26.6
+Wholesale Trade,2013,M05,26.6
+Wholesale Trade,2013,M06,26.7
+Wholesale Trade,2013,M07,26.9
+Wholesale Trade,2013,M08,26.6
+Wholesale Trade,2013,M09,26.9
+Wholesale Trade,2013,M10,26.9
+Wholesale Trade,2013,M11,26.8
+Wholesale Trade,2013,M12,26.8
+Wholesale Trade,2014,M01,27
+Wholesale Trade,2014,M02,26.8
+Wholesale Trade,2014,M03,27.1
+Wholesale Trade,2014,M04,27.1
+Wholesale Trade,2014,M05,27.1
+Wholesale Trade,2014,M06,27.2
+Wholesale Trade,2014,M07,27.2
+Wholesale Trade,2014,M08,26.9
+Wholesale Trade,2014,M09,26.9
+Wholesale Trade,2014,M10,27
+Wholesale Trade,2014,M11,27.1
+Wholesale Trade,2014,M12,27.1
+Wholesale Trade,2015,M01,27.1
+Wholesale Trade,2015,M02,27.1
+Wholesale Trade,2015,M03,27
+Wholesale Trade,2015,M04,26.9
+Wholesale Trade,2015,M05,27
+Wholesale Trade,2015,M06,27.1
+Wholesale Trade,2015,M07,27.2
+Wholesale Trade,2015,M08,27.2
+Wholesale Trade,2015,M09,27.3
+Wholesale Trade,2015,M10,27.3
+Wholesale Trade,2015,M11,27.4
+Wholesale Trade,2015,M12,27.5
+Wholesale Trade,2016,M01,27.5
+Wholesale Trade,2016,M02,27.6
+Wholesale Trade,2016,M03,27.7
+Wholesale Trade,2016,M04,27.6
+Wholesale Trade,2016,M05,27.6
+Wholesale Trade,2016,M06,27.6
+Wholesale Trade,2016,M07,27.7
+Wholesale Trade,2016,M08,27.9
+Wholesale Trade,2016,M09,27.9
+Wholesale Trade,2016,M10,27.8
+Wholesale Trade,2016,M11,27.9
+Wholesale Trade,2016,M12,27.8
+Wholesale Trade,2017,M01,27.7
+Wholesale Trade,2017,M02,27.7
+Wholesale Trade,2017,M03,27.8
+Wholesale Trade,2017,M04,27.8
+Wholesale Trade,2017,M05,28
+Wholesale Trade,2017,M06,28
+Wholesale Trade,2017,M07,28
+Wholesale Trade,2017,M08,28
+Wholesale Trade,2017,M09,28.2
+Wholesale Trade,2017,M10,28.2
+Wholesale Trade,2017,M11,28.2
+Wholesale Trade,2017,M12,28.5
+Wholesale Trade,2018,M01,28.8
+Wholesale Trade,2018,M02,28.9
+Wholesale Trade,2018,M03,28.9
+Wholesale Trade,2018,M04,29
+Wholesale Trade,2018,M05,29.1
+Wholesale Trade,2018,M06,29.2
+Wholesale Trade,2018,M07,29.3
+Wholesale Trade,2018,M08,29.5
+Wholesale Trade,2018,M09,29.5
+Wholesale Trade,2018,M10,29.8
+Wholesale Trade,2018,M11,29.7
+Wholesale Trade,2018,M12,29.8
+Wholesale Trade,2019,M01,30
+Wholesale Trade,2019,M02,30.1
+Wholesale Trade,2019,M03,30.2
+Wholesale Trade,2019,M04,30.4
+Wholesale Trade,2019,M05,30.4
+Wholesale Trade,2019,M06,30.5
+Wholesale Trade,2019,M07,30.4
+Wholesale Trade,2019,M08,30.7
+Wholesale Trade,2019,M09,30.7
+Wholesale Trade,2019,M10,30.7
+Wholesale Trade,2019,M11,30.9
+Wholesale Trade,2019,M12,30.8
+Wholesale Trade,2020,M01,31.1
+Wholesale Trade,2020,M02,31.1
+Wholesale Trade,2020,M03,31.2
+Wholesale Trade,2020,M04,30
+Wholesale Trade,2020,M05,30.2
+Wholesale Trade,2020,M06,30.3
+Wholesale Trade,2020,M07,30.4
+Wholesale Trade,2020,M08,30.7
+Wholesale Trade,2020,M09,30.9
+Wholesale Trade,2020,M10,31
+Wholesale Trade,2020,M11,31.1
+Wholesale Trade,2020,M12,31.3
